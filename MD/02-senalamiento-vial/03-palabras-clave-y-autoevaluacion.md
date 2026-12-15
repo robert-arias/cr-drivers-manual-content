@@ -2,10 +2,71 @@
 
 ## Palabras clave
 
-Agujas ferroviarias: Barreras que descienden en los cruces ferroviarios para impedir el paso de vehículos cuando un tren se aproxima. Semáforo ferroviario: Señal luminosa de una sola luz roja que advierte la proximidad de un tren en cruces ferroviarios La luz parpadeante indica precaución, mientras que la lu: fija indica la necesidad de detenerse. Semáforo peatonal: Semáforo de dos luces que regula el paso de peatones. Semáforo vehicular: Dispositivo de señalización luminosa con tres colores, el cual regula el paso de vehículos y peatones. Semáforo: Dispositivo de señalización vial que regula el flujo de vehículos y peatones mediante luces de diferentes colores. Señal sonora: Advertencia acústica utilizada para alerta: sobre situaciones de riesgo, como la presencia de trenes 0 de vehículos de emergencia. Señales de información: Señales que brindan datos útiles sobre direcciones, servicios, y otros puntos de interés.
+**Agujas ferroviarias:** Barreras que descienden en los cruces ferroviarios para impedir el paso de vehículos cuando un tren se aproxima.
 
-señales de prevención: Adverte . NOIA 0 o OS ORIO VIA obre condiciones, ñoles de reg] ión: S señal Ñ 9 amentación: Senales que mdican obliga ones, PLORIDICIONES O Normativas especificas señales de tránsito: Indicaciones visuales en la carretera - na regular el tránsito señales horizontales: Señales pintadas directamente sobre 2 calzada, como lineas y simbolos. Señales luminosas transitorias: Dispositivos luminosos utiizados en la carretera para advertir sobre obras, peligros y situaciones de resgo. Incluyen paneles informativos y señales móviles con luces rojas o amarillas. Señales luminosas: Señales que utilizan luces para indicar íerentes estados o instrucciones (ejemplo, semáforos). Señales temporales: Señales utilizadas de manera provi:onal en situaciones especiales como obras o accidentes. Señales verticales: Señales ubic -«jras verticales al borde de la carretera. xima: Límite de velocidad establecido para guridad en diferentes tipos de vías. adas en postes o estrucVelocidad má sorantizar la se
+**Semáforo ferroviario:** Señal luminosa de una sola luz roja que advierte la proximidad de un tren en cruces ferroviarios. La luz parpadeante indica precaución, mientras que la luz fija indica la necesidad de detenerse.
 
-* Respuestas al final de las capítulos Lea la siguiente historia y preste atención a los (conos que representan la señal correspondiente. LA RUTA DE LEONEL: UNA AVENTURA EN LA CIUDAD Leonel decidió salir temprano para evitar el tránsito pesado. Subió a su automóvil y se dirigió a la intersección más concurrida de la ciudad. Al llegar, observó que el semáforo y estaba en verde, así que continuó su trayecto con cautela, manteniéndose atento a cualquier cambio. velocidad a 25 km/h, ya que la señal de límite de velocidad en esta área le recordaba la importancia de la seguridad de los niños. Al pasar por la zona, notó la existencia de una bahía de buses Pf Yala izquierda y se mantuvo en el carril derecho, respetando las líneas blancas que marcaban el límite de su carril. Mientras seguía, una señal de curva peligrosa Sy |) apareció a lo lejos. Leonel disminuyó la velocidad y tomó la curva con cuidado. En ese momento, escuchó una señal sonora que provenía de una sirena de emergencia. Se dio cuenta de que tenía que estar alerta, ya que una ambulancia estaba cerca. Un poco más adelante, un panel luminoso .”. = con una flecha ámbar parpodeante le sugirió que cambiara de carril debido a trabajos en la vía. Leonel
+**Semáforo peatonal:** Semáforo de dos luces que regula el paso de peatones.
 
-se Movó hada el cari s ori ade cuado. manteniéndose atento alas señales en +1 o entomao. 3 Al llegar a y ¡ q na mtersección, Leonel vio una señal de ceda el paso Y ; detuvo y esperó a que el tránsito se despejara antes de continuar. Á su zquierda. notó unas líneas amarillas que le indicaban que no podía adelantar debido a la visibilidad reducida por la curva. Finalmente, al acercarse a otra intersección, vio una señal vertical que indicaba la prioridad de paso (S Respetó las señales y esperó pacientemente su turno para cruzar. Cuando finalmente tuvo luz verde, siguió su camino con una sensación de seguridad y de satisfacción. Cada señal y advertencia en su trayecto ayudaron a Leonel a tener una experiencia de conducción segura y eficiente, asegurando que su viaje por la ciudad fuera tanto agradable como protegido. En la siguiente tabla, anote a la par de cada Ícono el nombre de la señal que representa y su utilidad
+**Semáforo vehicular:** Dispositivo de señalización luminosa con tres colores, el cual regula el paso de vehículos y peatones.
+
+**Semáforo:** Dispositivo de señalización vial que regula el flujo de vehículos y peatones mediante luces de diferentes colores.
+
+**Señal sonora:** Advertencia acústica utilizada para alertar sobre situaciones de riesgo, como la presencia de trenes o de vehículos de emergencia.
+
+**Señales de información:** Señales que brindan datos útiles sobre direcciones, servicios, y otros puntos de interés.
+
+**Señales de prevención:** Advertencias sobre condiciones peligrosas en la vía.
+
+**Señales de reglamentación:** Señales que indican obligaciones, prohibiciones o normativas específicas.
+
+**Señales de tránsito:** Indicaciones visuales en la carretera para regular el tránsito
+
+**Señales horizontales:** Señales pintadas directamente sobre la calzada, como líneas y símbolos.
+
+**Señales luminosas transitorias:** Dispositivos luminosos utilizados en la carretera para advertir sobre obras, peligros o situaciones de riesgo. Incluyen paneles informativos y señales móviles con luces rojas o amarillas.
+
+**Señales luminosas:** Señales que utilizan luces para indicar diferentes estados o instrucciones (ejemplo, semáforos).
+
+**Señales temporales:** Señales utilizadas de manera provisional en situaciones especiales como obras o accidentes.
+
+**Señales verticales:** Señales ubicadas en postes o estructuras verticales al borde de la carretera.
+
+**Velocidad máxima:** Límite de velocidad establecido para garantizar la seguridad en diferentes tipos de vías.
+
+## Ejercicio de autoevaluación
+
+\* Respuestas al final de los capítulos.
+
+**Lea la siguiente historia y preste atención a los íconos que representan la señal correspondiente.**
+
+### La ruta de Leonel: una aventura en la ciudad
+
+Leonel decidió salir temprano para evitar el tránsito pesado. Subió a su automóvil y se dirigió a la intersección más concurrida de la ciudad. Al llegar, observó que el semáforo [Imagen] estaba en verde, así que continuó su trayecto con cautela, manteniéndose atento a cualquier cambio.
+
+A medida que avanzaba, se encontró con una zona escolar [Imagen]. Redujo su velocidad a 25 km/h, ya que la señal de límite de velocidad en esta área le recordaba la importancia de la seguridad de los niños. Al pasar por la zona, notó la existencia de una bahía de buses [Imagen] a la izquierda y se mantuvo en el carril derecho, respetando las líneas blancas [Imagen] que marcaban el límite de su carril.
+
+Mientras seguía, una señal de curva peligrosa [Imagen] apareció a lo lejos. Leonel disminuyó la velocidad y tomó la curva con cuidado. En ese momento, escuchó una señal sonora [Imagen] que provenía de una sirena de emergencia. Se dio cuenta de que tenía que estar alerta, ya que una ambulancia estaba cerca.
+
+Un poco más adelante, un panel luminoso [Imagen] con una flecha ámbar parpadeante le sugirió que cambiara de carril debido a trabajos en la vía. Leonel se movió hacia el carril adecuado, manteniéndose atento a las señales en su entorno.
+
+Al llegar a una intersección, Leonel vio una señal de ceda el paso [Imagen]. Se detuvo y esperó a que el tránsito se despejara antes de continuar. A su izquierda, notó unas líneas amarillas [Imagen] que le indicaban que no podía adelantar debido a la visibilidad reducida por la curva.
+
+Finalmente, al acercarse a otra intersección, vio una señal vertical que indicaba la prioridad de paso [Imagen]. Respetó las señales y esperó pacientemente su turno para cruzar. Cuando finalmente tuvo luz verde, siguió su camino con una sensación de seguridad y de satisfacción.
+
+Cada señal y advertencia en su trayecto ayudaron a Leonel a tener una experiencia de conducción segura y eficiente, asegurando que su viaje por la ciudad fuera tanto agradable como protegido.
+
+**En la siguiente tabla, anote a la par de cada ícono el nombre de la señal que representa y su utilidad**
+
+| Señal | Nombre | Función |
+| --- | --- | --- |
+| [Imagen] | | |
+| [Imagen] | | |
+| [Imagen] | | |
+| [Imagen] | | |
+| [Imagen] | | |
+| [Imagen] | | |
+| [Imagen] | | |
+| [Imagen] | | |
+| [Imagen] | | |
+| [Imagen] | | |

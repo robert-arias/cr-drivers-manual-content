@@ -1,47 +1,92 @@
 # Palabras Clave y Ejercicio de Autoevaluación
 
-Estructura que sostiene los componentes principales de un vehículo, proporcionando estabilidad y soporte La conducción bajo los efectos de sustancias ilícitas puede generar una sensación Si el conductor no llega a un acuerdo con la otra persona involucrada en el accidente, para reportar el accidente, debe llamar al En caso de que alguna persona involucrada en el accidente vial esté lesionada, es fundamental, si no se tiene entrenamiento en primeros auxilios, no intentar ¿Tes UE TRANSITO
+## Palabras clave
 
-e gtante a torductor
+**Alcohol:** Sustancia psicodepresora que reduce las aptitudes para realizar actividades complejas, como conducir, afectando la capacidad de reacción, la capacidad de concentración y de reacción, comprometiendo la seguridad al conducir.
 
-### 10. Enla columna izquierda $6
+**Chasis:** La estructura principal de un vehículo, sobre la cual se ensamblan todos los demás componentes.
 
-y en la columna Coloque dentro PerricLa ' FALSO O VERDADERO | . FALSO O VERDA o enel porétesis según e rque Lea las siguientes preguntas Y a verdadero o a folso. persona involucrada en el accidente si se pp
+**Cinturón de seguridad:** Un arnés diseñado para sujetar al conductor y a los pasajeros de un vehículo en caso de colisión o de frenado brusco.
 
-### 6. ¿Es correcto enfrentar 0 la otro
+**Deslumbramiento:** Dificultad para ver debido a una fuente de luz intensa, la cual puede afectar la capacidad de conducir con seguridad.
 
-alterado? ( ) Verdadero. ( ) Falso. 7. ¿La conducción de un automóvil es una octiv idad que solo requi € quiere hat í Ísicas? lg ( ) verdadero. ( ) Folso. ¿8l estrés y la fatiga pueden afectar la capacidad de reacción de un coridias
+**Elementos de seguridad activa:** Sistemas diseñados para prevenir accidentes, como el ABS y el control de estabilidad.
 
-### 11. En la columna:
+**Estrés térmico:** Sensación de calor extremo y deshidratación que pueden afectar negativamente el rendimiento del conductor.
 
-presentan olg , 9. ¿Elcibog de un automóvil se activa automáticamente en caso de coljé
+**Estrés:** Reacción fisiológica y psicológica del organismo ante situaciones percibidas como amenazantes o desafiantes. Se manifiesta en tres fases: alarma, resistencia y agotamiento, y puede afectar negativamente la capacidad de conducción.
 
-pued Junas acciones en caso de accidente me
+**Fatiga:** Sensación de cansancio extremo que afecta tanto el rendimiento físico como mental. En la conducción, puede manifestarse como fatiga física (resultado de intensa actividad) o como fatiga mental (asociada a estrés emocional o a trabajo intelectual).
 
-### 12. En la columna izquier Yale
+**Hidroplaneamiento:** Fenómeno que ocurre cuando los neumáticos pierden contacto con la carretera debido a una capa de agua, causando pérdida de control.
 
-. na izquierda encontrara zq iones adecuadas. Coloque dentro des en lo columno derecha encontrará las situac paréntesis el número que relacione ambas columnas. Acción Situación adecuada No intervenir ni manipular ( ) 1. Si se puede llegar a un acuerdo a la víctima. sin intervención de las autoridades
+**Hidroplaneo:** Pérdida de adherencia de la llanta debido a una capa de agua entre la llanta y la carretera, aumentando el riesgo de accidentes.
 
-### 2. Para documentar
+**Percepción del riesgo:** Capacidad para entender y para evaluar las posibles consecuencias de las acciones al conducir, incluyendo el potencial de causar un accidente y la severidad de sus secuelas. Una percepción distorsionada puede llevar a decisiones inseguras.
 
-Tomar fotografías de ( ) los daños materiales. la escena del accidente. Mantener la calma y dialogar ( ) 3. Si no tenemos entrenamiento con la otra persona involucrada. en primeros auxilios.
+**Seguridad pasiva del vehículo:** Todos los elementos de un vehículo diseñados para proteger a los ocupantes en caso de accidente, sin requerir ninguna acción por parte del conductor.
 
-Normas y Consecuencias en la Ley de Tránsito: Seguridad y Regulaciones Con y
+**Seguridad vial:** Conjunto de normas y medidas destinadas a prevenir accidentes de tránsito.
 
-Normas y Consecuencias en la Ley de Tránsito: Seguridad y Regulaciones
+**Sistemas de retención infantil (SRI):** Dispositivos especiales para asegurar a los niños en un vehículo, brindándoles protección adecuada según su edad y su peso.
 
-## Introducción
+## Ejercicio de autoevaluación
 
-En este capítulo, se exploran las leyes vigentes relacionadas con la movilidad y la seguridad vial en el país. La Ley de Tránsito por Vías Públicas Terrestres y Seguridad Vial, junto con otras normativas complementarias como la Ley de Movilidad y Seguridad Ciclista y la Ley de Movilidad Peatonal, constituyen el marco legal que regula el comportamiento de todas las personas usuarias de las vías. Además, se detalla el sistema de sanciones, el cual incluye tanto medidas administrativas como penales. El propósito de este capítulo es proporcionar una comprensión integral de cómo estas leyes buscan promover una movilidad segura y eficiente, y cómo las infracciones a las normas de tránsito son sancionadas.
+\* Respuestas al final de los capítulos.
 
-## Objetivo general
+### Complete
 
-Analizar el alcance de las leyes vige ntes relacionadas con la movilidad y la seguridad vial en el país. el tipo de sanciones y las medidas penales asociadas.
+**Lea las siguientes oraciones o preguntas y complete con las palabras adecuadas, según lo estudiado.**
 
-## Objetivos específicos
+1. Dispositivo que sujeta al ocupante del vehículo para prevenir lesiones en caso de accidente ______________________.
+2. Estructura que sostiene los componentes principales de un vehículo, proporcionando estabilidad y soporte ______________________.
+3. La conducción bajo los efectos de sustancias ilícitas puede generar una sensación de ______________________.
+4. Si el conductor no llega a un acuerdo con la otra persona involucrada en el accidente, para reportar el accidente, debe llamar al ______________________.
+5. En caso de que alguna persona involucrada en el accidente vial esté lesionada, es fundamental, si no se tiene entrenamiento en primeros auxilios, no intentar ______________________.
 
-Distinguir las leyes vigentes en movilidad y seguridad vial en Costa Rica. Distinguir las medidas penales que por conducción temeraria se aplican en Costa Rica. Identificar el tipo de sanciones y las multas aplicables de acuerdo con la movilidad y seguridad vial en Costa Rica.
+### Falso o verdadero
 
-## Objetivo general
+**Lea las siguientes preguntas y marque una X en el paréntesis, según corresponda a verdadero o a falso.**
 
-Analizar el 4 nalizar el alc l la se ada al, de las leyes vigentes relacionadas con la movilidese y 059 vial en el país, el tipo de sanciones y las medidas penale, asociadas z Distinguir las leyes vigentes en movilidad y seguridad vial en Costa Rica. Distinguir las medidas penales que por conducción temeraria se aplican en Costa Rica. identificar el tipo de sanciones y las multas aplicables de acuerdo con la movilidad y seguridad vial en Costa Rica.
+6. ¿Es correcto enfrentar a la otra persona involucrada en el accidente si se muestra alterada?
+
+   ( ) Verdadero. ( ) Falso.
+
+7. ¿La conducción de un automóvil es una actividad que solo requiere habilidades físicas?
+
+   ( ) Verdadero. ( ) Falso.
+
+8. ¿El estrés y la fatiga pueden afectar la capacidad de reacción de un conductor?
+
+   ( ) Verdadero. ( ) Falso.
+
+9. ¿El airbag de un automóvil se activa automáticamente en caso de colisión, ofreciendo protección adicional al ocupante y reduciendo el riesgo de lesiones graves?
+
+   ( ) Verdadero. ( ) Falso.
+
+### Asocie
+
+10. En la columna izquierda se presentan los tipos de sistemas de retención infantil (SRI) y en la columna derecha se presentan las edades aproximadas para su utilización. Coloque dentro del paréntesis el número que relacione ambas columnas.
+
+| Tipos SRI | | Edades |
+| --- | --- | --- |
+| Portabebé. | ( ) | 1. De 4 a 6 años. |
+| Silla | ( ) | 2. De 6 a 12 años. |
+| Asiento sin respaldar. | ( ) | 3. De 0 meses a 1 año. |
+| Asiento con respaldar. | ( ) | 4. De 1 a 4 años. |
+
+11. En la columna izquierda se presentan descripciones y en la columna derecha se presentan algunos factores de riesgo. Coloque dentro del paréntesis el número que relacione ambas columnas.
+
+| Descripción | | Riesgo |
+| --- | --- | --- |
+| Pueden experimentar disminución en la visión, en las articulaciones y en la capacidad cognitiva, afectando la conducción. | ( ) | 1. Adolescentes. |
+| Influencia que puede llevar a la distorsión de la percepción y del juicio a los jóvenes al conducir. | ( ) | 2. Personas adultas mayores. |
+| Poseen mayor tendencia a manejar a velocidad excesiva y a subestimar situaciones peligrosas. | ( ) | 3. Presión de grupo. |
+
+12. En la columna izquierda encontrará algunas acciones en caso de accidente vial y en la columna derecha encontrará las situaciones adecuadas. Coloque dentro del paréntesis el número que relacione ambas columnas.
+
+| Acción | | Situación adecuada |
+| --- | --- | --- |
+| No intervenir ni manipular a la víctima. | ( ) | 1. Si se puede llegar a un acuerdo sin intervención de las autoridades. |
+| Tomar fotografías de la escena del accidente. | ( ) | 2. Para documentar los daños materiales. |
+| Mantener la calma y dialogar con la otra persona involucrada. | ( ) | 3. Si no tenemos entrenamiento en primeros auxilios. |

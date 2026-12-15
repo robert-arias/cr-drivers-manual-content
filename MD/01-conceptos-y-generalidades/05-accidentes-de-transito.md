@@ -29,14 +29,17 @@ En cuanto a las colisiones o choques, los más comunes son:
 
 Es la invasión de carril izquierdo al realizar un adelantamiento, es la principal causa para que ocurra este choque.
 
+> [Imagen]
+
 ### 2. Colisión Trasera
 
 Es muy común, sucede por no guardar la distancia, por distracción del conductor o por exceso de velocidad que no permite frenar a tiempo.
 
+> [Imagen]
+
 ### 3. Colisión Lateral
 
-Sucede cuando un vehículo colisiona por el costado izquierdo o derecho a otro vehículo, al momento de realizar la maniobra. RES DE RIESGO
-
+Sucede cuando un vehículo colisiona por el costado izquierdo o derecho a otro vehículo, al momento de realizar la maniobra.
 
 > [Imagen]
 
@@ -49,3 +52,22 @@ La **Declaración de Accidente Menor (DAM)** es un procedimiento simplificado di
 Esta herramienta permite a los conductores resolver la situación de forma ágil y evitar congestionamientos, especialmente en zonas urbanas o durante las horas pico.
 
 Para **descargar el formulario DAM** y conocer las condiciones específicas para su aplicación, le recomendamos visitar el sitio web oficial del **Instituto Nacional de Seguros (INS)**.
+
+## Actividad de aprendizaje 1
+
+\* Respuestas al final de los capítulos.
+
+### Caso sobre factores de riesgo
+
+Julián estaba conduciendo por una carretera en una tarde lluviosa. La carretera, con numerosos baches y sin señalización adecuada, se volvía aún más peligrosa debido a la lluvia. Aunque la visibilidad era limitada, Julián decidió mantener una velocidad de 80 km/h, superior al límite de velocidad recomendado para esas condiciones. Aunque llevaba puesto el cinturón de seguridad, él no había preparado su vehículo de forma adecuada para el clima, pues aunque tenía claro que sus neumáticos estaban sumamente desgastados, aun así, no los había cambiado.
+
+Mientras Julián intentaba evitar un bache, perdió el control de su auto y resbaló sobre el asfalto mojado. El vehículo patinó sobre el asfalto mojado, giró varias veces y terminó chocando con una barrera de seguridad. Afortunadamente, otro conductor que pasaba por el lugar vio el accidente y se detuvo para llamar a los servicios de emergencia. Julián fue trasladado al hospital, donde se le diagnosticaron varias contusiones y su vehículo tuvo algunos daños serios en la carrocería.
+
+**Luego de leer la situación anterior, reflexione sobre las situaciones de riesgo sufridas por Julián y describa lo que sucedió en cada aspecto:**
+
+**Identifique**
+
+1. Posibles factores de riesgo
+2. Acciones que pudieron prevenir el accidente
+3. Consecuencias
+4. Medidas a tomar

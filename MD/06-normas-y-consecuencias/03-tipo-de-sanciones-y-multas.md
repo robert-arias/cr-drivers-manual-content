@@ -1,11 +1,118 @@
 # Tipo de Sanciones y Multas
 
-o tierra. e Conducir un vehículo modificado e Irrespetar las señales de tránsito fijas. o adaptado. verticales u horizontales, y las indicacio” nes de la autoridad de tránsito. Continua en la siguiente pag
+La ley de tránsito puede ser aplicada por la Policía de Tránsito, los inspectores de Tránsito municipales y los policías con potestades de tránsito de Fuerza Pública, a toda persona que conduce: automóvil, vehículos de transporte de carga, de transporte público, motocicletas e incluso bicicletas, si se irrespetan las reglas para la movilidad segura y sostenible en las vías del país.
 
-CT dape l iris de Otome ue el vehículo circule si ¡ it y retrorreflectivos aos Asposti Irrespetar las prioridades Je paso, 58: gún lo establecido en el artículo 105 de esta ley. MAR sore uso del carril + También está prohibido superar los 30 centr cuio de la ley). Km/h sobre el límite. Infringir las normas de adelantamiento (artículo 108 de la presente ley). Infringir las reglas sobre maniobras de e Circular con vehículo sin las luces regiaretroceso (artículo 109 de la presente mentarias encendidas, desde las seis de ley). la tarde hasta las seis de la mañana, 2 en ocasiones en que se dificulte la vis:bilidad. Circular en las aceras con vehículos au- e No está permitido adelantar a otros tomotores. vehículos cuando la ley lo prohíbe. Esto incluye adelantar a vehículos de emergencia que tienen prioridad y a vehículos que se han detenido frente a un paso peatonal. Infringir las normas de estacionamiento * Utilización de teléfono móvil, así como (artículo 110 de esta ley). de cualquier otro medio o sistema de comunicación mientras se conduce, salvo que no se empleen las manos. aralacir- * Ingresar a una intersección, a pesar de lo 106 de disponer de luz verde o derecho de vía para ello, si el congestionamiento vehu cular produce que dicha maniobra obstruya la libre circulación. incumplir las indicaciones P culación en rotondas (artícu la presente ley). Contndo ena saguiente pIgIna
+En cuanto a estas tres leyes, cada una comprende una serie de normas que, en caso de ser incumplidas, aplicarán algún tipo de multa o sanción. Veamos en detalle cada una de estas leyes.
 
-Detenerse sobre el señalamiento F.-,zontal, excepto en la señal de alto. dor de la visibilidad sea insuficiente par: realizar la maniobra de avance. ve utilizar comturen de ecaumdad No se puede conducir más rápido de io cen el cinturon de seguridad. que permite la ley. Esto significa que no se deben exceder los 25 km/h sobre el límite de velocidad cerca de escuelas con estudiantes, hospitales, centros para adultos mayores o lugares donde haya eventos masivos que estén bien señalizados. Permitir que tos acompañantes no utili Circular a una velocidad inferior a la minima establecida en el tramo respectivo, con el propósito comprobado de congestionar o entorpecer el libre flujo vehicular. No ceder el paso a peatones en los sitios que el señalamiento vial así lo indique. Evadir el control o la señal de alto en el derecho de vía ferroviario, así como a quien estacione u obstruya, con cualquier tipo de vehículo, el derecho de via ferroviario. Utilizar la bocina y otros dispositivos so- e vehículo precedente Causar congestionamiento vial al reducir la velocidad para observar un accidente o cualquier otro evento. Exceso de pasajeros, según la capaci- e dad máxima del vehículo. Si desea conocer las demás acciones que son sancionadas. consulte la ley.
+## Sanciones Administrativas de la Ley de Tránsito
 
-) Sanciones penales por conducción temeraria ACCIONES Conguen a mas de 150 km/h Conducir bajo los efectos del alcohol Porticipar en competencias ilegales (piques). Conducción temerario. Además de multas y puntos, los infractores serán arrestados. Serán enviados a la celda del Ol] más cercana, con un informe de la Fiscalía. Pueden permanecer en la celda hasta 96 horas mientras se procesan los datos y se abre un expediente judicial. El infractor se enfrentará a un juicio que puede resultar en penas de córcel. Código penal (artículo 261 bis): Pena de prisión de 1 a 3 años para quienes conduzcan con una concentración de alcohol superior a las siguientes: e 0,50 g/0,25 mg en conductores novatos o profesionales. e 0.759/0,38 mg en cualquier conductor. e Igual pena para quienes conduzcan bajo la influencia de drogas tóxicas o sustancias alteradoras. INFRACCIONES Canaocrers gararisirot ras rayitas y medidas pensles, Las personas Jetenidas en flagrancia scr. arres : tadas al momerto de cometer el delito Sonciones administra tivas y arresto. Juicio por conaucc:or temeraria. Continua en lu siguiente pagina
+Las sanciones o multas de orden administrativo, son aquellas que aplican directamente la Policía de Tránsito, inspectores de Tránsito municipales o de Fuerza Pública a cualquier persona que conduce y haya sido detectada cometiendo alguna infracción.
 
-Casera de puntas e AM orvetrciae corto . . AAA OO O LONLIMA ON e —Buasicteatimpo ta mientos Y tamentar la seguridad aa Nas riammación sobre este tema En el capítulo 1). ALOÍYErn 277 TT, Las infracciones de tránsito no solo se re tas. también pueden tener otras CONSECULNCIOS. LM acumulación de puntos en la licencia de conducir = comas Si una persona comete infracciones, puede reducir 227: dad de puntos acumulados al realizar trabajo corran 231 e o al tomar un curso de educación vial, lo cual le cer” 22 descontar la mitad de los puntos por cada mfracc:or Si se acumulan todos los puntos permitidos. la persona perderá todas sus licencias de conducir y no podra mane: ¡ar durante un año. Sin embargo, si puede demostrar que necesita conducir para su trabajo, este tiempo se puede reducir a seis meses. Si vuelve a acumular todos los puntos en el futuro. RO podra conducir durante dos años desde que se confirme la sanción. y esta situación se repetirá si renmcide nuevamente.
+Las multas se clasifican en cinco categorías:
+
+- Categoría A: acumula 6 puntos.
+- Categoría B: acumula 4 puntos.
+- Categoría C: No acumula puntos.
+- Categoría D: No acumula puntos.
+- Categoría E: No acumula puntos.
+
+Es importante conocer esas conductas que ponen en mayor riesgo la conducción y que son sancionadas como categoría A y B.
+
+### Categoría A: 6 puntos
+
+Esta es una descripción de las conductas de riesgo al conducir y sus respectivas sanciones según cada categoría y la consecuente acumulación de puntos.
+
+**Conducción bajo influencia del alcohol:**
+
+**Para cualquier conductor:**
+
+- Concentración de alcohol en sangre superior a 0,50 g y hasta 0,75 g por litro.
+- En aire espirado, superior a 0,25 mg y hasta 0,38 mg.
+
+**Conductores profesionales o con licencia de menos de 3 años:**
+
+- Alcohol en sangre superior a 0,20 g y hasta 0,50 g.
+- En aire espirado, superior a 0,10 mg hasta 0,25 mg.
+
+**Exceso de velocidad:**
+
+- Circulación en vías públicas a más de 120 km/h (excluyendo competencias ilegales).
+
+**Licencia suspendida:**
+
+Conducir con licencia que haya sido suspendida por infracciones a la ley.
+
+**Maniobras peligrosas:**
+
+- Adelantar en curvas, intersecciones, cruces de ferrocarril, puentes, túneles y pasos a desnivel.- Invadir carriles separados por línea de barrera continua (con excepciones).
+- Infringir prohibiciones de giros en U y giros a la izquierda donde está señalizado.
+
+**Negarse a pruebas de alcoholimetría:**
+
+- No acatar el requisito de someterse a pruebas de alcoholimetría.
+
+**Contaminación:**
+
+- Producir ruido o emisiones contaminantes que excedan los límites establecidos por la ley.
+
+### Categoría B: acumula 4 puntos
+
+Estas serían algunas de las situaciones:
+
+**Uso de dispositivos de seguridad:**
+
+- Conductor que permite que menores de 12 años con estatura menor a 1,45 m no utilicen dispositivos de seguridad.
+
+**Irrespeto a señales de alto:**
+
+- Conductor que no respeta la señal de alto en intersecciones.
+- Conductor que ignora la señal de alto en luz roja de un semáforo, salvo excepciones del artículo 104.
+
+**Placas de vehículos:**
+
+- Conductor que circula con placas pertenecientes a otro vehículo, o con placas alteradas o falsas.
+
+**Exceso de velocidad:**
+
+- Conductor que supera en más de 40 km/h el límite máximo establecido, a menos que haya una sanción mayor.
+
+**Daño a dispositivos de alerta ferroviaria:**
+
+- Conductor que, al ignorar la señal de alto en el derecho de vía ferroviario, daña los dispositivos de alerta y de prevención.
+
+En el caso de las demás categorías, se mencionarán las conductas más relevantes en el tema de la conducción de vehículo que ponen en riesgo la seguridad vial:
+
+| DEMÁS CATEGORÍAS DE CONDUCCIÓN QUE GENERAN RIESGOS | |
+|---|---|
+| Circular un vehículo con exceso de carga. | Trasladar pasajeros fuera de la cabina, en la cajuela o cajón del vehículo. A excepción del transporte de trabajadores: para actividades agrícolas, mantenimiento de servicios públicos, atención de emergencias y el traslado de personas en carreteras cantonales de lastre o tierra. |
+| Conducir un vehículo modificado o adaptado. | Irrespetar las señales de tránsito fijas, verticales u horizontales, y las indicaciones de la autoridad de tránsito. |
+| Que el vehículo circule sin los dispositivos retrorreflectivos exigidos. | Irrespetar las prioridades de paso, según lo establecido en el artículo 105 de esta ley. |
+| Incumplir las reglas sobre uso del carril central (artículo 107 de la ley). | También está prohibido superar los 30 km/h sobre el límite. Infringir las normas de adelantamiento (artículo 108 de la presente ley). |
+| Infringir las reglas sobre maniobras de retroceso (artículo 109 de la presente ley). | Circular con vehículo sin las luces reglamentarias encendidas, desde las seis de la tarde hasta las seis de la mañana, o en ocasiones en que se dificulte la visibilidad. |
+| Circular en las aceras con vehículos automotores. | No está permitido adelantar a otros vehículos cuando la ley lo prohíbe. Esto incluye adelantar a vehículos de emergencia que tienen prioridad y a vehículos que se han detenido frente a un paso peatonal. |
+| Infringir las normas de estacionamiento (artículo 110 de esta ley). | Utilización de teléfono móvil, así como de cualquier otro medio o sistema de comunicación mientras se conduce, salvo que no se empleen las manos. |
+| Incumplir las indicaciones para la circulación en rotondas (artículo 106 de la presente ley). | Ingresar a una intersección, a pesar de disponer de luz verde o derecho de vía para ello, si el congestionamiento vehicular produce que dicha maniobra obstruya la libre circulación. |
+| No utilizar el cinturón de seguridad. | Detenerse sobre el señalamiento horizontal, excepto en la señal de alto, donde la visibilidad sea insuficiente para realizar la maniobra de avance. |
+| Permitir que los acompañantes no utilicen el cinturón de seguridad. | No se puede conducir más rápido de lo que permite la ley. Esto significa que no se deben exceder los 25 km/h sobre el límite de velocidad cerca de escuelas con estudiantes, hospitales, centros para adultos mayores o lugares donde haya eventos masivos que estén bien señalizados. |
+| No ceder el paso a peatones en los sitios que el señalamiento vial así lo indique. | Circular a una velocidad inferior a la mínima establecida en el tramo respectivo, con el propósito comprobado de congestionar o entorpecer el libre flujo vehicular. |
+| Utilizar la bocina y otros dispositivos sonoros para apresurar al conductor del vehículo precedente. | Evadir el control o la señal de alto en el derecho de vía ferroviario, así como a quien estacione u obstruya, con cualquier tipo de vehículo, el derecho de vía ferroviario. |
+| Exceso de pasajeros, según la capacidad máxima del vehículo. | Causar congestionamiento vial al reducir la velocidad para observar un accidente o cualquier otro evento. |
+
+Si desea conocer las demás acciones que son sancionadas, consulte la ley.
+
+## Sanciones penales por conducción temeraria
+
+| ACCIONES | INFRACCIONES |
+|---|---|
+| • Conducir a más de 150 km/h.<br>• Conducir bajo los efectos del alcohol.<br>• Participar en competencias ilegales (piques).<br>• Conducción temeraria. | • Sanciones administrativas, multas y medidas penales. |
+| • Además de multas y puntos, los infractores serán arrestados.<br>• Serán enviados a la celda del OIJ más cercana, con un informe de la Fiscalía.<br>• Pueden permanecer en la celda hasta 96 horas mientras se procesan los datos y se abre un expediente judicial. | • Las personas detenidas en flagrancia son arrestadas al momento de cometer el delito.<br>• Sanciones administrativas y arresto. |
+| • El infractor se enfrentará a un juicio que puede resultar en penas de cárcel.<br>• Código penal (artículo 261 bis):<br>• Pena de prisión de 1 a 3 años para quienes conduzcan con una concentración de alcohol superior a las siguientes:<br>&nbsp;&nbsp;&nbsp;&nbsp;◦ 0,50 g / 0,25 mg en conductores novatos o profesionales.<br>&nbsp;&nbsp;&nbsp;&nbsp;◦ 0,75 g / 0,38 mg en cualquier conductor.<br>&nbsp;&nbsp;&nbsp;&nbsp;◦ Igual pena para quienes conduzcan bajo la influencia de drogas tóxicas o sustancias alteradoras. | • Juicio por conducción temeraria. |
+| • Acumulación de puntos por infracciones cometidas como mecanismo de control.<br>• Busca corregir comportamientos y fomentar la seguridad vial (Más información sobre este tema en el capítulo 1). | • Sistema de puntos. |
+
+Las infracciones de tránsito no solo se resuelven con multas, también pueden tener otras consecuencias, como la acumulación de puntos en la licencia de conducir.
+
+Si una persona comete infracciones, puede reducir la cantidad de puntos acumulados al realizar trabajo comunitario o al tomar un curso de educación vial, lo cual le permitirá descontar la mitad de los puntos por cada infracción.
+
+Si se acumulan todos los puntos permitidos, la persona perderá todas sus licencias de conducir y no podrá manejar durante un año. Sin embargo, si puede demostrar que necesita conducir para su trabajo, este tiempo se puede reducir a seis meses.
+
+Si vuelve a acumular todos los puntos en el futuro, no podrá conducir durante dos años desde que se confirme la sanción, y esta situación se repetirá si reincide nuevamente.

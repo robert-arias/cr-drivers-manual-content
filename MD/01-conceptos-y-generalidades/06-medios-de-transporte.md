@@ -21,8 +21,8 @@ Camiones de bomberos, ambulancias, patrullas, motocicletas policiales.
 
 > [Imagen]
 
-Camiones, camiones articulados, grúas, plataformas, furgonetas.
-**Función**: Transporte de bienes o materiales, ya sean pesados, livianos, o bien peligrosos
+Camiones, camiones articulados, grúas, plataformas, furgonetas, cisternas.
+**Función**: Transporte de bienes o materiales, ya sean pesados, livianos, o bien peligrosos.
 
 ##### Transporte Público
 
@@ -35,7 +35,7 @@ Buses, microbuses, busetas, taxis.
 
 > [Imagen]
 
-Motos, bicimotos, scooters, cuadraciclos, triciclos (transportan máximo 2 personas).
+Motos, bicimotos, *scooters*, cuadraciclos, triciclos (transportan máximo 2 personas).
 Carro (transporta hasta 8 personas, según su capacidad). Vehículos eléctricos o híbridos.
 **Función**: Transporte de personas (de uso personal).
 
@@ -63,9 +63,7 @@ Transporte que no se desplaza por sí mismo, ni utiliza motor para su movilizaci
 
 > [Imagen]
 
-Bicicletas: Dos o mas ruedas impulsadas por tracción humana o asistida y accionado mediante pedales, cuya velocidad máxima de asistencia al pedaleo no supera los 25km/h
+Bicicletas: Dos o mas ruedas impulsadas por tracción humana o asistida y accionado mediante pedales, cuya velocidad máxima de asistencia al pedaleo no supera los 25km/h.
 **Función**: Trasladarse de un lugar a otro por sitios ya establecidos para su uso.
-
----
 
 Debido a su diversidad, es importante conocerlos, pues esto le ayudará a tomar decisiones informadas para prevenir accidentes en el entorno vial.

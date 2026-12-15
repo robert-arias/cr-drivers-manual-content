@@ -1,7 +1,42 @@
 # Los Frenos y su Importancia
 
-AAA Los Frenos y su importancia Entender el funcionamiento dej freno d sistemas más avanzados como el ABS, adecuadamente, es fundamental para g seguro y eficiente en distintas condicion continuación, podrá conocer los tipos de y sus características más importantes: e mano y hasta los y cuándo utilizarlos arantizar un manejo es de conducción. A VENTAJAS DE LOS SISTEMAS ABS . COMO COMPLEMENTO Al FRENADO:
+Entender el funcionamiento del freno de mano y hasta los sistemas más avanzados como el ABS, y cuándo utilizarlos adecuadamente, es fundamental para garantizar un manejo seguro y eficiente en distintas condiciones de conducción. A continuación, podrá conocer los tipos de frenos de automóvil y sus características más importantes:
 
-Tipos de Transmisión y su Uso Correcr, La transmisión es el sistema de un vehículo que les. potercia del motor a las ruedas. permitiendo que e. tomóvil se mueva. Su función es ajustar la velorio la potencia según lo que se necesite. Hay varios “e de transmisión, todas ayudan a controlar el vehíc,+, | optimizar su rendimiento. Permite controlar la velocidad, adaptar la potencia del pr... a las ruedas, facilitar el arranque, optimizar el consurre -. combustible y mejorar la aceleración y el rendimiente Además, en las transmisiones automáticas, proporc e: comodidad al eliminar la necesidad de cambios manus lo cual reduce la fatiga en situaciones de tráfico. Tarc : protege el motor al gestionar las revoluciones y evitar dor: por sobrecalentamiento. ¿Qué es una transmisión manual? Es un sistema que requiere un embrague y un peca! -: acción. ¿Cómo se realiza el cambio de marcha en una transm: sión manual? El conductor acciona el pedal del embrague y utiliza la:* lanca de marchas para realizar el cambio manualment: ¿Cuál es la ventaja de la transmisión manual? Permite al conductor tener un mayor control sobre la“ locidad de desplazamiento y una mejor transmisión 0** fuerza entre la llanta y la calzada.
+> [Imagen]
 
-¿Que es una transmisión automática? ccoo de tanaaaido que ata un estereo pea cs aer de un embraque pora tcabhzar les cambie: ¿Que beneficios ofrece la transmisión automática al
+**FRENO DE MANO:**
+
+- También conocido como freno de estacionamiento.
+- Se utiliza para mantener el vehículo estacionado sin moverse.
+- Se acciona mediante una palanca, botón o pedal, y actua sobre el eje trasero del vehículo.
+- Se debe verificar que no esté accionado al iniciar la marcha, lo cual puede comprobarse mediante la luz testigo en el tablero.
+
+**FRENO DE DISCO:**
+
+- Opera por fricción entre las pastillas de frenado y un disco que gira con el eje de las ruedas.
+- El disco está expuesto al aire, lo que permite una mejor ventilación y mayor eficacia en el frenado.
+- Menos propensos a fatiga por altas temperaturas.
+- Son más comunes en el eje delantero y preferidos por su mejor rendimiento.
+
+**FRENO DE TAMBOR:**
+
+- Los componentes del freno están dentro de un tambor que gira con el eje de las ruedas.
+- Al accionar el pedal, las zapatas presionan contra el tambor, generando fricción y deteniendo el vehículo.
+- Los frenos de tambor tienen menor ventilación, lo que puede reducir su eficacia al calentarse.
+- En rutas donde se utilizan mucho los frenos, es recomendable usar el motor para reducir la velocidad.
+
+**SISTEMA ABS:**
+
+- Sistema de frenos antibloqueo que mejora la seguridad activa del vehículo.
+- Permite frenar y cambiar de trayectoria sin bloquear las ruedas.
+- El frenado es más suave y se evita el derrape.
+- En vehículos sin ABS, se debe regular la presión del pedal para evitar el bloqueo de las ruedas.
+
+**VENTAJAS DE LOS SISTEMAS ABS COMO COMPLEMENTO AL FRENADO:**
+
+- Permite un mayor agarre sobre la calzada.
+- Los neumáticos son más fuertes al desgaste.
+- Distancia de frenada de corto alcance.
+- Se puede manipular el vehículo en el momento de la frenada.
+- Permite una mayor estabilidad de marcha.
+- Reduce la probabilidad de tener un accidente.

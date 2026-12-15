@@ -1,13 +1,10 @@
 # Atención y Percepción del Entorno y Riesgos Potenciales
 
-Atención y Percepción del Entom ] Riesgos Potenciales. | Al conducir, es fundamental prestar atención atod tQ | rodea Ja vía. Hay que conducir de manera preventé > cual implica. proyectar la vi 0
-
-CONDUCCIÓN SEGURA
+Al conducir, es fundamental prestar atención a todo lo que rodea la vía. Hay que conducir de manera preventiva y perceptiva, lo cual implica proyectar la vista al menos 100 metros hacia adelante, abarcando no solo el carril en donde se circula, sino todo el entorno:
 
 > [Imagen]
 
-Estado de la Persona que va a Conducir E Es esencial evaluar cómo se siente la persona antes de conducir. Hay que estar en pleno control de las capacidadeg físicas, emocionales y psicológicas. Si tiene algún padecj: miento médico que requiera el uso de medicamentos parg su control, no conduzca si no lo está tomando conforma la recomendación médica. No se deben consumir susta cias que puedan afectar la capacidad de percepción y de reacción al conducir. Revise siempre el prospecto de pe medicamentos que utilice, en caso que no se recomie « A la conducción de vehículos, no lo haga por ningún motiwg Un error en la carretera puede tener graves consecuen Planificación de la Ruta Antes de un viaje largo, es importante conocer la ruta sidere si es de montaña o costa, el estado del clima. presencia de camiones o caminos difíciles. Si es conduce principiante, evite viajes nocturnos o trayectos complicado Planificar bien le ayudará a viajar de forma segura y ev sorpresas. Para viajes diarios, como ir al trabajo, planifta; las horas de salida y las rutas alternas para evitar e tra y ahorrar tiempo y combustible. Tipos de Pasajeros y su Seguridad. La seguridad de los pasajeros es responsabilidad del ductor. Todos deben usar cinturón de seguridad, inclus los asientos traseros. Las personas menores de: 1: deben viajar en dispositivos de retención infantil.-ades El buen comportamiento dentro del vehículo escle la seguridad vial.
-
-Mascotas y su Correcta U del Veh bicación Dentro Las mascotas deben viajar de forma segura, Nunca deben ir en los regazos del conductor, ya que pueden interferir con el control del vehículo. Los gatos deben viajar en jaulas y los perros con cinturones especiales en los asientos traseros. Una mascota suelta puede ser un peligro en caso de frenada o de accidente. Dentro del Vehículo. El equipaje debe ir en maletero (cajuela): No'6 del vehículo, > lespadio! in
-
-> [Imagen]
+- **A.** Observar los otros carriles para anticipar las maniobras de los demás conductores, ya sea que vayan en su mismo sentido, en el contrario, o ingresen desde una intersección.
+- **B.** En zonas con peatones o ciclistas, mantenerse alerta y preparado para frenar, reducir la velocidad o esquivar si alguien realiza una acción inesperada.
+- **C.** En carreteras abiertas, preste atención a la posible presencia de animales o a objetos como ramas, rocas o huecos que puedan convertirse en obstáculos y causar un accidente. Además, las carreteras con pozos o inundadas, no se recomienda circular y en caso de charcos en las vías, reduzca la velocidad.
+- **D.** También vigile posibles sustancias en la vía, como combustible o aceite derramado, las cuales puedan hacerle perder el control del vehículo.

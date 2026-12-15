@@ -1,21 +1,117 @@
 # Dispositivos de Iluminación en los Vehículos
 
-apoyo visual y sonoro. uwy jun]
+Es necesario siempre poder contar con los requerimientos necesarios para ver y ser vistos en carretera. Es por esto que el vehículo deberá estar dotado de elementos luminosos y que reflejen la luz, para la conducción segura.
 
-Dispositivos de Iluminación en los Vehículos ¿$ necesario sempre poder contar con los requenmientos, Pecesarios Para Vet y ser vistos en carretera. Fx por esto que el vehiculo deberá estar dotado de clementos luminosos y Que reflejen la luz. para la conducción segura. Les sistemas de alumbrado permitirán, entonces, ver la car:ctera y el entorno en la oscuridad, dar a conocer nuestra posición y también alertar a otros usuarios de la vía sobre man:obras a realizar: por ejemplo, girar a la derecha o izquierda. frenado, estar en posición de estacionamiento en una zona no apta para ello, dar marcha atrás, desplazarse o una velocidad inferior por circunstancias de emergencia e iluminar zonas de identificación del automotor. La señalización óptica (catadióptrica) será relevante para reflejar la luz y alertar la posición de un vehículo cuando las luces no están funcionando. En vista que las luces vehiculares propician la comunicación con los demás usuarios de las vías, estas deben estar siempre en buen estado para garantizar que el mensaje que se pretenda dar con ellas, llego sin distorsiones a las demás personas. Normas generales sobre el uso de las luces del vehículo Cada tipo de luz cumple una función específica que permite ol conductor y a otros usuarios de la vía visualizar el vehícu lo, conocer sus movimientos y actuar de manera adecuada para evitar incidentes. Esta información es esencial para utilizar correctamente cada sistema de iluminación, tanto en condiciones normales como en situaciones especiales de conducción.
+Los sistemas de alumbrado permitirán, entonces, ver la carretera y el entorno en la oscuridad, dar a conocer nuestra posición y también alertar a otros usuarios de la vía sobre maniobras a realizar: por ejemplo, girar a la derecha o izquierda, frenado, estar en posición de estacionamiento en una zona no apta para ello, dar marcha atrás, desplazarse a una velocidad inferior por circunstancias de emergencia e iluminar zonas de identificación del automotor.
 
-VEHICULO Existen luces para ver otras haces dispositivos los distintos dispositivos de du mindarsan y ble presentes en los seguridad en la vía. para Or, bo Ara SOS de dummación A contin vehiculos para garantizar MIES D Luz alta (larga) Todo vehículo debe tener dos o cuatro luces altas blancas o amarillas. Proyectan luz para ver hasta 100m durante la noche o bajo condiciones normales. Deben usarse con precaución para no deslumbrar a otros conductores. Luz baja (corta) Los vehículos deben tener dos luces bajas blancas o amarillas. Permiten ver hasta 30m durante la noche o en con diciones de baja visibilidad. Uso obligatorio entre las 6:00 p. m. y las 6:00 a. m o en condiciones de poca visibilidad. Luz antiniebla (halógenos) Los vehículos pueden tener dos o cuatro luces antiniebla blancas o amarillas. Uso permitido solo en condiciones climáticas ad versas.
+La señalización óptica (catadióptrica) será relevante para reflejar la luz y alertar la posición de un vehículo cuando las luces no están funcionando. En vista que las luces vehiculares propician la comunicación con los demás usuarios de las vías, estas deben estar siempre en buen estado para garantizar que el mensaje que se pretenda dar con ellas, llegue sin distorsiones a las demás personas.
 
-Luces de posición Se encienden con la luz alta. baja o antiniebla indican el ancho y la posición del vehiculo desde son de color blanco o amarillo adelante y TOJaS atrás. Luz de estacionamiento Utiliza las luces de posición en modo especial para mdicar que el vehículo está estacionado al lado derecho o izquierdo de la vía. Luz de placa Debe iluminar la placa trasera completamente con luz blanca. Minimo una luz que garantice la visibilidad de la placa. La luz de placa no debe orientarse para iluminar hacia atrás del vehículo. Luz de frenado Deben ser dos o cuatro luces rojas en la parte tra sera del vehículo. Alertan a otros conductores que el vehículo está frenando. Deben tener una tercera luz de freno ubicada en la parte central del parabrisas trasero. uwy
+## Normas generales sobre el uso de las luces del vehículo
 
-jun] Luz direccionales Permiten indicar cambios de dirección a tr. usuarios. Dos luces delanteras y dos traseras, de color blanre, amarillo o naranja adelante; y naranja o rojo atras Deben ser visibles desde 100m. Luces intermitentes de emergencia Usan las luces direccionales para alertar que el vehículo está detenido o circula a menor velocidad debido a una situación especial. Indicador de estacionamiento en zonas no habituales. Luz de retroceso (marcha atrás o retreversa) Indica la maniobra de reversa. Ilumina la vía para facilitar la visibilidad al dar marcha atrás. Dispositivos catadióptricos (reflectivos) Dispositivos que reflejan la luz para hacer visible el vehículo cuando está apagado. Son de color rojo y están ubicados en la parte trasera. Ayudan a que el vehículo sea visto bajo iluminación ajena. uente pag Continua en la $19
+Cada tipo de luz cumple una función específica que permite al conductor y a otros usuarios de la vía visualizar el vehículo, conocer sus movimientos y actuar de manera adecuada para evitar incidentes. Esta información es esencial para utilizar correctamente cada sistema de iluminación, tanto en condiciones normales como en situaciones especiales de conducción.
 
-) Luz de circulacion diurna e. Mejora la visibilidad del Vehículo q > O dur | | Ote el dí e Reduce el riesgo de accido Ñ | ntes en un 5%. e. Sel vehiculo no tiene Ostas li usar luces bajas durante el dí "Comiendo “Lc UMBRADO Luces de alumbrado interior +. Se enciende manualmente para iluminación dentro del vehículo. e Automáticamente se activa al abrir puertas, apagándose después de cerrar para la comodidad y seguridad de los ocupantes. Las Llantas Le llanta es una cubierta que recubre las ruedas de los vehículos, formada por su parte exterior de caucho vulcanizado y una estructura interna metálica o de nailon, en forma de anillo hueco, la cual se sujeta al aro y contiene “ire a presión. En algunos casos, aún existen llantas con “Eumático, que es una cámara de hule para mantener el “se dentro de la llanta.
+Existen luces para ver, otras luces para ser vistos y otros dispositivos de iluminación. A continuación, se estudiarán los distintos dispositivos de iluminación y sus características presentes en los vehículos para garantizar la visibilidad y seguridad en la vía.
 
-MEDIDA TESTIGO e Esuntoco de gomo de Funciones de las Llantas Last coo py DION amics ole mentas QUe APO Al e tua soportan la corqa del transporte, rare. y tavectona y velocidad del vehículo, garantia O OVv COME evtracción ante cualquier CONCICIÓN Meteor Mé ín importante enla aber... Matambiér, tienen una fUncIÓN IMPp Je compactos producto de las irregulandades de lau lr. Características de las Llantas ¿as llantas tienen varias características, en las cuales he, que prestar atención. ESTADO DEL ARO El aro es una pieza metálica Que sostiene la llanta para que conserve su forma al rodar. Se recomienda verificar su estado en busca de abolladuras, grietas y reventaduras. Si se detecta alguna de estas condiciones, se debe considerar el reemplazo o reporación, ya que puede provocar un accidente a alta velocidad o en terrenos irregulares. CAPACIDAD DE INFLADO Y DE CARGA Se encuentra en una de las paredes de la llanta e indica la capacidad máxima de carga (en kg) y la presión de aire máxima. Es recomendable verificar periódicamente la presión para evitar un desgaste ir egular y y an dela llanta, Y Gumentar la vida útil Se sugiere Ojustor la el peso del vehículo, consultar y un Presión según 9, Se recomienda distribuidor capacitado.
+### Luces para ver y su uso correcto
 
-de gigas E estado de las Llantas por Desgaste pee bertes no tienen una cantidad de día: > ESPeauficos para anar su vda útil, ya que depende: de la cantidad de CGEMotos ECOrMIdos. presión de las lentas. tipo de terreno mue recorren, entro otros. Pueden presentar los siguiente: «pos ac desgaste. TIPOS DE ' DESGASTE EN LAS LLANTAS DESGATE NORMAL DESGASTE IRREGULAR o ie cio La banda de rodadura llega al nivel EN EL CENTRO DE LA BANDA e del testigo de forma uniforme en Se debe a que la llanta se utilizó AE toda su superficie, se considera el la mayoria del tiempo a una desgaste adecuado. presión de inflado superior a lo recomendado. DESGASTE IRREGULAR EN LOS LADOS Se debe a que ta llanta se utilizó la mayoria del tiempo a UNO presión de inflado inferior a lo recomendado. pao] dee
+#### Luz alta (larga)
 
-Una vez detallados algunos de los tipos de degdfl presentan las llantas, se dictan las siguientes reci ciones para realizar el cambio de llantas:
+> [Imagen]
 
-Tipos de Llantas y sus Aplicaciones Los llantas presentan características específicas que les, * nacen adecuadas para distintos terrenos y condiciones, ae conducción. Es fundamental elegir la llanta adecuada para garantizar un rendimiento óptimo y una segiítidad en aarculación. Al respecto, la siguiente información puede serle de mucha utilidad. POR SU TIFO DE CONSTRUCCION.
+- Todo vehículo debe tener dos o cuatro luces altas blancas o amarillas.
+- Proyectan luz para ver hasta 100m durante la noche o bajo condiciones normales.
+- Deben usarse con precaución para no deslumbrar a otros conductores.
+
+#### Luz baja (corta)
+
+> [Imagen]
+
+- Los vehículos deben tener dos luces bajas blancas o amarillas.
+- Permiten ver hasta 30m durante la noche o en condiciones de baja visibilidad.
+- Uso obligatorio entre las 6:00 p. m. y las 6:00 a. m. o en condiciones de poca visibilidad.
+
+#### Luz antiniebla (halógenos)
+
+> [Imagen]
+
+- Los vehículos pueden tener dos o cuatro luces antiniebla blancas o amarillas.
+- Uso permitido solo en condiciones climáticas adversas.
+
+### Luces para ser vistos y su uso correcto
+
+#### Luces de posición
+
+> [Imagen]
+
+- Se encienden con la luz alta, baja o antiniebla.
+- Indican el ancho y la posición del vehículo desde 150m.
+- Son de color blanco o amarillo adelante y rojas atrás.
+
+#### Luz de estacionamiento
+
+> [Imagen]
+
+- Utiliza las luces de posición en modo especial para indicar que el vehículo está estacionado al lado derecho o izquierdo de la vía.
+
+#### Luz de placa
+
+> [Imagen]
+
+- Debe iluminar la placa trasera completamente con luz blanca.
+- Mínimo una luz que garantice la visibilidad de la placa.
+- La luz de placa no debe orientarse para iluminar hacia atrás del vehículo.
+
+#### Luz de frenado
+
+> [Imagen]
+
+- Deben ser dos o cuatro luces rojas en la parte trasera del vehículo.
+- Alertan a otros conductores que el vehículo está frenando.
+- Deben tener una tercera luz de freno ubicada en la parte central del parabrisas trasero.
+
+#### Luz direccionales
+
+> [Imagen]
+
+- Permiten indicar cambios de dirección a otros usuarios.
+- Dos luces delanteras y dos traseras, de color blanco, amarillo o naranja adelante; y naranja o rojo atrás.
+- Deben ser visibles desde 100m.
+
+#### Luces intermitentes de emergencia
+
+> [Imagen]
+
+- Usan las luces direccionales para alertar que el vehículo está detenido o circula a menor velocidad debido a una situación especial.
+- Indicador de estacionamiento en zonas no habituales.
+
+#### Luz de retroceso (marcha atrás o reversa)
+
+> [Imagen]
+
+- Indica la maniobra de reversa.
+- Ilumina la vía para facilitar la visibilidad al dar marcha atrás.
+
+#### Dispositivos catadióptricos (reflectivos)
+
+> [Imagen]
+
+- Dispositivos que reflejan la luz para hacer visible el vehículo cuando está apagado.
+- Son de color rojo y están ubicados en la parte trasera.
+- Ayudan a que el vehículo sea visto bajo iluminación ajena.
+
+#### Luz de circulación diurna
+
+> [Imagen]
+
+- Mejora la visibilidad del vehículo durante el día.
+- Reduce el riesgo de accidentes en un 5%.
+- Si el vehículo no tiene estas luces, se recomienda usar luces bajas durante el día.
+
+### Otros dispositivos de alumbrado
+
+#### Luces de alumbrado interior
+
+> [Imagen]
+
+- Se enciende manualmente para iluminación dentro del vehículo.
+- Automáticamente se activa al abrir puertas, apagándose después de cerrar para la comodidad y seguridad de los ocupantes.
