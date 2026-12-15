@@ -1,20 +1,20 @@
 # Tipo de Sanciones y Multas
 
-La ley de tránsito puede ser aplicada por la Policía de Tránsito, los inspectores de Tránsito municipales y los policías con potestades de tránsito de Fuerza Pública, a toda persona que conduce: automóvil, vehículos de transporte de carga, de transporte público, motocicletas e incluso bicicletas, si se irrespetan las reglas para la movilidad segura y sostenible en las vías del país.
+<Keep>La ley de tránsito puede ser aplicada por la Policía de Tránsito, los inspectores de Tránsito municipales y los policías con potestades de tránsito de Fuerza Pública, a toda persona que conduce: automóvil, vehículos de transporte de carga, de transporte público, motocicletas e incluso bicicletas</Keep>, si se irrespetan las reglas para la movilidad segura y sostenible en las vías del país<Keep>.</Keep>
 
 En cuanto a estas tres leyes, cada una comprende una serie de normas que, en caso de ser incumplidas, aplicarán algún tipo de multa o sanción. Veamos en detalle cada una de estas leyes.
 
 ## Sanciones Administrativas de la Ley de Tránsito
 
-Las sanciones o multas de orden administrativo, son aquellas que aplican directamente la Policía de Tránsito, inspectores de Tránsito municipales o de Fuerza Pública a cualquier persona que conduce y haya sido detectada cometiendo alguna infracción.
+<Keep>Las sanciones o multas de orden administrativo, son aquellas que aplican directamente la Policía de Tránsito, inspectores de Tránsito municipales o de Fuerza Pública a cualquier persona que conduce y haya sido detectada cometiendo alguna infracción.</Keep>
 
-Las multas se clasifican en cinco categorías:
+<Keep>Las multas se clasifican en cinco categorías:</Keep>
 
-- Categoría A: acumula 6 puntos.
-- Categoría B: acumula 4 puntos.
-- Categoría C: No acumula puntos.
-- Categoría D: No acumula puntos.
-- Categoría E: No acumula puntos.
+- <Keep>Categoría A: acumula 6 puntos.</Keep>
+- <Keep>Categoría B: acumula 4 puntos.</Keep>
+- <Keep>Categoría C: No acumula puntos.</Keep>
+- <Keep>Categoría D: No acumula puntos.</Keep>
+- <Keep>Categoría E: No acumula puntos.</Keep>
 
 Es importante conocer esas conductas que ponen en mayor riesgo la conducción y que son sancionadas como categoría A y B.
 
@@ -22,63 +22,64 @@ Es importante conocer esas conductas que ponen en mayor riesgo la conducción y 
 
 Esta es una descripción de las conductas de riesgo al conducir y sus respectivas sanciones según cada categoría y la consecuente acumulación de puntos.
 
-**Conducción bajo influencia del alcohol:**
+<Keep>**Conducción bajo influencia del alcohol:**</Keep>
 
-**Para cualquier conductor:**
+<Keep>**Para cualquier conductor:**</Keep>
 
-- Concentración de alcohol en sangre superior a 0,50 g y hasta 0,75 g por litro.
-- En aire espirado, superior a 0,25 mg y hasta 0,38 mg.
+- <Keep>Concentración de alcohol en sangre superior a 0,50 g y hasta 0,75 g por litro.</Keep>
+- <Keep>En aire espirado, superior a 0,25 mg y hasta 0,38 mg.</Keep>
 
-**Conductores profesionales o con licencia de menos de 3 años:**
+<Keep>**Conductores profesionales o con licencia de menos de 3 años:**</Keep>
 
-- Alcohol en sangre superior a 0,20 g y hasta 0,50 g.
-- En aire espirado, superior a 0,10 mg hasta 0,25 mg.
+- <Keep>Alcohol en sangre superior a 0,20 g y hasta 0,50 g.</Keep>
+- <Keep>En aire espirado, superior a 0,10 mg hasta 0,25 mg.</Keep>
 
-**Exceso de velocidad:**
+<Keep>**Exceso de velocidad:**</Keep>
 
-- Circulación en vías públicas a más de 120 km/h (excluyendo competencias ilegales).
+- <Keep>Circulación en vías públicas a más de 120 km/h (excluyendo competencias ilegales).</Keep>
 
-**Licencia suspendida:**
+<Keep>**Licencia suspendida:**</Keep>
 
-Conducir con licencia que haya sido suspendida por infracciones a la ley.
+<Keep>Conducir con licencia que haya sido suspendida por infracciones a la ley.</Keep>
 
-**Maniobras peligrosas:**
+<Keep>**Maniobras peligrosas:**</Keep>
 
-- Adelantar en curvas, intersecciones, cruces de ferrocarril, puentes, túneles y pasos a desnivel.- Invadir carriles separados por línea de barrera continua (con excepciones).
-- Infringir prohibiciones de giros en U y giros a la izquierda donde está señalizado.
+- <Keep>Adelantar en curvas, intersecciones, cruces de ferrocarril, puentes, túneles y pasos a desnivel.</Keep>
+- <Keep>Invadir carriles separados por línea de barrera continua (con excepciones).</Keep>
+- <Keep>Infringir prohibiciones de giros en U y giros a la izquierda donde está señalizado.</Keep>
 
-**Negarse a pruebas de alcoholimetría:**
+<Keep>**Negarse a pruebas de alcoholimetría:**</Keep>
 
-- No acatar el requisito de someterse a pruebas de alcoholimetría.
+- <Keep>No acatar el requisito de someterse a pruebas de alcoholimetría.</Keep>
 
-**Contaminación:**
+<Keep>**Contaminación:**</Keep>
 
-- Producir ruido o emisiones contaminantes que excedan los límites establecidos por la ley.
+- <Keep>Producir ruido o emisiones contaminantes que excedan los límites establecidos por la ley.</Keep>
 
 ### Categoría B: acumula 4 puntos
 
 Estas serían algunas de las situaciones:
 
-**Uso de dispositivos de seguridad:**
+<Keep>**Uso de dispositivos de seguridad:**</Keep>
 
-- Conductor que permite que menores de 12 años con estatura menor a 1,45 m no utilicen dispositivos de seguridad.
+- <Keep>Conductor que permite que menores de 12 años con estatura menor a 1,45 m no utilicen dispositivos de seguridad.</Keep>
 
-**Irrespeto a señales de alto:**
+<Keep>**Irrespeto a señales de alto:**</Keep>
 
-- Conductor que no respeta la señal de alto en intersecciones.
-- Conductor que ignora la señal de alto en luz roja de un semáforo, salvo excepciones del artículo 104.
+- <Keep>Conductor que no respeta la señal de alto en intersecciones.</Keep>
+- <Keep>Conductor que ignora la señal de alto en luz roja de un semáforo, salvo excepciones del artículo 104.</Keep>
 
-**Placas de vehículos:**
+<Keep>**Placas de vehículos:**</Keep>
 
-- Conductor que circula con placas pertenecientes a otro vehículo, o con placas alteradas o falsas.
+- <Keep>Conductor que circula con placas pertenecientes a otro vehículo, o con placas alteradas o falsas.</Keep>
 
-**Exceso de velocidad:**
+<Keep>**Exceso de velocidad:**</Keep>
 
-- Conductor que supera en más de 40 km/h el límite máximo establecido, a menos que haya una sanción mayor.
+- <Keep>Conductor que supera en más de 40 km/h el límite máximo establecido, a menos que haya una sanción mayor.</Keep>
 
-**Daño a dispositivos de alerta ferroviaria:**
+<Keep>**Daño a dispositivos de alerta ferroviaria:**</Keep>
 
-- Conductor que, al ignorar la señal de alto en el derecho de vía ferroviario, daña los dispositivos de alerta y de prevención.
+- <Keep>Conductor que, al ignorar la señal de alto en el derecho de vía ferroviario, daña los dispositivos de alerta y de prevención.</Keep>
 
 En el caso de las demás categorías, se mencionarán las conductas más relevantes en el tema de la conducción de vehículo que ponen en riesgo la seguridad vial:
 
@@ -111,8 +112,8 @@ Si desea conocer las demás acciones que son sancionadas, consulte la ley.
 
 Las infracciones de tránsito no solo se resuelven con multas, también pueden tener otras consecuencias, como la acumulación de puntos en la licencia de conducir.
 
-Si una persona comete infracciones, puede reducir la cantidad de puntos acumulados al realizar trabajo comunitario o al tomar un curso de educación vial, lo cual le permitirá descontar la mitad de los puntos por cada infracción.
+<Keep>Si una persona comete infracciones, puede reducir la cantidad de puntos acumulados al realizar trabajo comunitario o al tomar un curso de educación vial, lo cual le permitirá descontar la mitad de los puntos por cada infracción.</Keep>
 
-Si se acumulan todos los puntos permitidos, la persona perderá todas sus licencias de conducir y no podrá manejar durante un año. Sin embargo, si puede demostrar que necesita conducir para su trabajo, este tiempo se puede reducir a seis meses.
+<Keep>Si se acumulan todos los puntos permitidos, la persona perderá todas sus licencias de conducir y no podrá manejar durante un año. Sin embargo, si puede demostrar que necesita conducir para su trabajo, este tiempo se puede reducir a seis meses.</Keep>
 
-Si vuelve a acumular todos los puntos en el futuro, no podrá conducir durante dos años desde que se confirme la sanción, y esta situación se repetirá si reincide nuevamente.
+<Keep>Si vuelve a acumular todos los puntos en el futuro, no podrá conducir durante dos años desde que se confirme la sanción, y esta situación se repetirá si reincide nuevamente.</Keep>

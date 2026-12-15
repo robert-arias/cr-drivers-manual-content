@@ -12,7 +12,7 @@ Además, se exploran situaciones especiales, como la conducción nocturna, la ci
 
 ## Objetivo General
 
-Fomentar habilidades y conocimientos necesarios para realizar maniobras de conducción y circulación seguras en carretera.
+<Keep>Fomentar habilidades y conocimientos necesarios para realizar maniobras de conducción y circulación seguras en carretera.</Keep>
 
 ## Objetivos Específicos
 

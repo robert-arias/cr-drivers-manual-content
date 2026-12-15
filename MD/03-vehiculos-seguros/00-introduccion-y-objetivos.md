@@ -14,7 +14,7 @@ Tal es el tema central de este capítulo, en donde se mencionan los aspectos bá
 
 ## Objetivo general
 
-Reconocer los principales mandos del vehículo y su funcionamiento para una conducción segura y minimizar el riesgo de accidentes
+<Keep>Reconocer los principales mandos del vehículo y su funcionamiento para una conducción segura y minimizar el riesgo de accidentes</Keep>
 
 ## Objetivos específicos
 

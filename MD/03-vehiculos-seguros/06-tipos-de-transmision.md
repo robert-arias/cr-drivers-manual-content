@@ -1,49 +1,49 @@
 # Tipos de Transmisión y su Uso Correcto
 
-La transmisión es el sistema de un vehículo que lleva la potencia del motor a las ruedas, permitiendo que el automóvil se mueva. Su función es ajustar la velocidad y la potencia según lo que se necesite. Hay varios tipos de transmisión, todas ayudan a controlar el vehículo y a optimizar su rendimiento.
+<Keep>La transmisión es el sistema de un vehículo que lleva la potencia del motor a las ruedas, permitiendo que el automóvil se mueva. Su función es ajustar la velocidad y la potencia según lo que se necesite.</Keep> Hay varios tipos de transmisión, todas ayudan a controlar el vehículo y a optimizar su rendimiento.
 
-**¿Para qué sirve la transmisión en un automóvil?**
+<Keep>**¿Para qué sirve la transmisión en un automóvil?**</Keep>
 
-Permite controlar la velocidad, adaptar la potencia del motor a las ruedas, facilitar el arranque, optimizar el consumo de combustible y mejorar la aceleración y el rendimiento.
+<Keep>Permite controlar la velocidad, adaptar la potencia del motor a las ruedas, facilitar el arranque, optimizar el consumo de combustible y mejorar la aceleración y el rendimiento.</Keep>
 
 Además, en las transmisiones automáticas, proporciona comodidad al eliminar la necesidad de cambios manuales, lo cual reduce la fatiga en situaciones de tráfico. También protege el motor al gestionar las revoluciones y evitar daños por sobrecalentamiento.
 
-**¿Qué es una transmisión manual?**
+<Keep>**¿Qué es una transmisión manual?**</Keep>
 
-Es un sistema que requiere un embrague y un pedal de acción.
+<Keep>Es un sistema que requiere un embrague y un pedal de acción.</Keep>
 
 **¿Cómo se realiza el cambio de marcha en una transmisión manual?**
 
 El conductor acciona el pedal del embrague y utiliza la palanca de marchas para realizar el cambio manualmente.
 
-**¿Cuál es la ventaja de la transmisión manual?**
+<Keep>**¿Cuál es la ventaja de la transmisión manual?**</Keep>
 
-Permite al conductor tener un mayor control sobre la velocidad de desplazamiento y una mejor transmisión de la fuerza entre la llanta y la calzada.
+<Keep>Permite al conductor tener un mayor control sobre la velocidad de desplazamiento y una mejor transmisión de la fuerza entre la llanta y la calzada.</Keep>
 
-**¿Qué es una transmisión automática?**
+<Keep>**¿Qué es una transmisión automática?**</Keep>
 
-Es un tipo de transmisión que utiliza un convertidor de par, en lugar de un embrague para realizar los cambios.
+<Keep>Es un tipo de transmisión que utiliza un convertidor de par, en lugar de un embrague para realizar los cambios.</Keep>
 
-**¿Qué beneficios ofrece la transmisión automática al conductor?**
+<Keep>**¿Qué beneficios ofrece la transmisión automática al conductor?**</Keep>
 
-Permite que el conductor mantenga mayor atención en la conducción y en el entorno, además de facilitar el control del vehículo en situaciones de tráfico con frecuentes paradas y arranques.
+<Keep>Permite que el conductor mantenga mayor atención en la conducción y en el entorno</Keep>, además de facilitar el control del vehículo en situaciones de tráfico con frecuentes paradas y arranques<Keep>.</Keep>
 
-**¿Cuál es la ventaja de la transmisión CVT?**
+<Keep>**¿Cuál es la ventaja de la transmisión CVT?**</Keep>
 
-Permite marchas infinitas, lo que optimiza la eficiencia del motor.
+<Keep>Permite marchas infinitas, lo que optimiza la eficiencia del motor.</Keep>
 
-**¿Cuándo se utiliza la transmisión CVT?**
+<Keep>**¿Cuándo se utiliza la transmisión CVT?**</Keep>
 
-En situaciones como la conducción en ciudad, donde permite cambios suaves de marcha, pues la aceleración eficiente ajusta automáticamente la velocidad para mejorar el rendimiento. También ayuda a ahorrar gasolina al mantener el motor en su mejor rango de funcionamiento y es común en vehículos híbridos y eléctricos para facilitar la transición entre energías. En carreteras, ofrece una conducción cómoda sin cambios bruscos, haciendo que la experiencia de manejo sea más suave y eficiente.
+<Keep>En situaciones como la conducción en ciudad, donde permite cambios suaves de marcha</Keep>, pues la aceleración eficiente ajusta automáticamente la velocidad para mejorar el rendimiento<Keep>. También ayuda a ahorrar gasolina</Keep> al mantener el motor en su mejor rango de funcionamiento <Keep>y es común en vehículos híbridos y eléctricos</Keep> para facilitar la transición entre energías<Keep>.</Keep> En carreteras, ofrece una conducción cómoda sin cambios bruscos, haciendo que la experiencia de manejo sea más suave y eficiente.
 
-**¿Qué caracteriza a una transmisión semiautomática?**
+<Keep>**¿Qué caracteriza a una transmisión semiautomática?**</Keep>
 
-Es similar a una caja de cambios manual, pero cuenta con un dispositivo electromecánico que activa el embrague y realiza los cambios automáticamente.
+<Keep>Es similar a una caja de cambios manual, pero cuenta con un dispositivo electromecánico que activa el embrague y realiza los cambios automáticamente.</Keep>
 
 **¿Cómo varía el tiempo de respuesta en una transmisión semiautomática?**
 
 El tiempo de respuesta del cambio de marcha depende de la tecnología utilizada en el dispositivo.
 
-**¿Qué tipo de configuración puede tener una transmisión semiautomática?**
+<Keep>**¿Qué tipo de configuración puede tener una transmisión semiautomática?**</Keep>
 
-Puede tener dos embragues, funcionando como dos cajas de cambio dentro de una única carcasa: mientras una caja mueve el vehículo, la otra ya está lista para el siguiente cambio. Así, al seleccionar una marcha, el conductor solo desembraga una caja y embraga la otra, lo cual reduce el tiempo de respuesta.
+<Keep>Puede tener dos embragues, funcionando como dos cajas de cambio dentro de una única carcasa</Keep>: mientras una caja mueve el vehículo, la otra ya está lista para el siguiente cambio. Así, al seleccionar una marcha, el conductor solo desembraga una caja y embraga la otra, <Keep>lo cual reduce el tiempo de respuesta.</Keep>

@@ -2,41 +2,41 @@
 
 ## Palabras clave
 
-**Ajuste de espejos retrovisores:** Proceso de regular la posición de los espejos retrovisores para asegurar una visión óptima del área trasera y del área lateral del vehículo, minimizando los ángulos muertos y mejorando la seguridad en la conducción.
+<Keep>**Ajuste de espejos retrovisores:** Proceso de regular la posición de los espejos retrovisores para asegurar una visión óptima del área trasera y del área lateral del vehículo, minimizando los ángulos muertos y mejorando la seguridad en la conducción.</Keep>
 
-**Cambio de llanta:** Procedimiento para reemplazar una llanta dañada o desgastada con una llanta de repuesto. Involucra el uso de herramientas como la gata hidráulica y la llave de ranas para asegurar el nuevo neumático en el vehículo.
+<Keep>**Cambio de llanta:** Procedimiento para reemplazar una llanta dañada o desgastada con una llanta de repuesto. Involucra el uso de herramientas como la gata hidráulica y la llave de ranas para asegurar el nuevo neumático en el vehículo.</Keep>
 
-**Controles del vehículo:** Mandos y dispositivos en el interior del automóvil que permiten al conductor operar y ajustar las funciones del vehículo, como el volante, los pedales, la palanca de cambios y los interruptores para luces y limpiaparabrisas.
+<Keep>**Controles del vehículo:** Mandos y dispositivos en el interior del automóvil que permiten al conductor operar y ajustar las funciones del vehículo, como el volante, los pedales, la palanca de cambios y los interruptores para luces y limpiaparabrisas.</Keep>
 
-**Dispositivos catadióptricos:** Elementos reflectivos colocados en el vehículo para aumentar su visibilidad y ser visto por otros conductores, especialmente en condiciones de baja visibilidad.
+<Keep>**Dispositivos catadióptricos:** Elementos reflectivos colocados en el vehículo para aumentar su visibilidad y ser visto por otros conductores, especialmente en condiciones de baja visibilidad.</Keep>
 
-**Frenos:** Sistemas que permiten detener o reducir la velocidad del vehículo mediante la aplicación de fricción en las ruedas. Existen diversos tipos, incluyendo los frenos de disco y los de tambor.
+<Keep>**Frenos:** Sistemas que permiten detener o reducir la velocidad del vehículo mediante la aplicación de fricción en las ruedas. Existen diversos tipos, incluyendo los frenos de disco y los de tambor.</Keep>
 
-**Indicadores de desempeño:** Instrumentos en el panel de control del vehículo que proporcionan información sobre el funcionamiento del motor, el nivel de combustible, la temperatura del motor, entre otros.
+<Keep>**Indicadores de desempeño:** Instrumentos en el panel de control del vehículo que proporcionan información sobre el funcionamiento del motor, el nivel de combustible, la temperatura del motor, entre otros.</Keep>
 
-**Lámparas de retroceso (marcha atrás o reversa):** Luces ubicadas en la parte trasera del vehículo que se encienden automáticamente cuando el conductor pone el automóvil en reversa, indicando la intención de retroceder.
+<Keep>**Lámparas de retroceso (marcha atrás o reversa):** Luces ubicadas en la parte trasera del vehículo que se encienden automáticamente cuando el conductor pone el automóvil en reversa, indicando la intención de retroceder.</Keep>
 
-**Luces antiniebla:** Tipo de iluminación que mejora la visibilidad en condiciones de niebla densa, lluvia intensa o nieve. Se ubican en la parte delantera y trasera del vehículo para iluminar de manera más efectiva el área cercana al suelo.
+<Keep>**Luces antiniebla:** Tipo de iluminación que mejora la visibilidad en condiciones de niebla densa, lluvia intensa o nieve. Se ubican en la parte delantera y trasera del vehículo para iluminar de manera más efectiva el área cercana al suelo.</Keep>
 
-**Luces de posición:** Luces ubicadas en la parte delantera y trasera del vehículo que indican su presencia a otros conductores, especialmente en condiciones de baja visibilidad.
+<Keep>**Luces de posición:** Luces ubicadas en la parte delantera y trasera del vehículo que indican su presencia a otros conductores, especialmente en condiciones de baja visibilidad.</Keep>
 
-**Luces de placa:** Iluminación que permite que la placa de matrícula del vehículo sea visible durante la noche o en condiciones de poca luz.
+<Keep>**Luces de placa:** Iluminación que permite que la placa de matrícula del vehículo sea visible durante la noche o en condiciones de poca luz.</Keep>
 
-**Luces de frenado:** Luces ubicadas en la parte trasera del vehículo que se encienden cuando el conductor aplica los frenos, alertando a los conductores que siguen el desaceleramiento del vehículo.
+<Keep>**Luces de frenado:** Luces ubicadas en la parte trasera del vehículo que se encienden cuando el conductor aplica los frenos, alertando a los conductores que siguen el desaceleramiento del vehículo.</Keep>
 
-**Luces direccionales:** Luces que se utilizan para indicar la intención del conductor de girar a la izquierda o a la derecha, aumentando la seguridad y la previsibilidad de las maniobras.
+<Keep>**Luces direccionales:** Luces que se utilizan para indicar la intención del conductor de girar a la izquierda o a la derecha, aumentando la seguridad y la previsibilidad de las maniobras.</Keep>
 
-**Sistema ABS:** Sistema de frenos antibloqueo que previene el bloqueo de las ruedas durante una frenada brusca, ayudando a mantener el control del vehículo y a reducir la distancia de frenado en condiciones resbaladizas.
+<Keep>**Sistema ABS:** Sistema de frenos antibloqueo que previene el bloqueo de las ruedas durante una frenada brusca, ayudando a mantener el control del vehículo y a reducir la distancia de frenado en condiciones resbaladizas.</Keep>
 
-**Transmisión automática:** Tipo de transmisión que cambia automáticamente las marchas del vehículo sin intervención del conductor, proporcionando una conducción más cómoda en tráfico y en diversas condiciones de manejo.
+<Keep>**Transmisión automática:** Tipo de transmisión que cambia automáticamente las marchas del vehículo sin intervención del conductor, proporcionando una conducción más cómoda en tráfico y en diversas condiciones de manejo.</Keep>
 
-**Transmisión manual:** Tipo de transmisión que requiere que el conductor cambie las marchas del vehículo manualmente mediante el uso de una palanca de cambios y un pedal de embrague.
+<Keep>**Transmisión manual:** Tipo de transmisión que requiere que el conductor cambie las marchas del vehículo manualmente mediante el uso de una palanca de cambios y un pedal de embrague.</Keep>
 
-**Transmisión CVT:** Transmisión de variación continua que ofrece una gama continua de relaciones de transmisión sin cambios de marcha perceptibles, mejorando la eficiencia del combustible y el rendimiento.
+<Keep>**Transmisión CVT:** Transmisión de variación continua que ofrece una gama continua de relaciones de transmisión sin cambios de marcha perceptibles, mejorando la eficiencia del combustible y el rendimiento.</Keep>
 
-**Transmisión semiautomática o automatizada:** Tipo de transmisión que combina características de las transmisiones manuales y automáticas, permitiendo al conductor seleccionar marchas de forma manual o dejar que el sistema lo haga de forma automática.
+<Keep>**Transmisión semiautomática o automatizada:** Tipo de transmisión que combina características de las transmisiones manuales y automáticas, permitiendo al conductor seleccionar marchas de forma manual o dejar que el sistema lo haga de forma automática.</Keep>
 
-**Visibilidad:** Capacidad de ver y ser visto por otros conductores, mejorada mediante el uso de dispositivos como parabrisas, limpiaparabrisas y espejos retrovisores.
+<Keep>**Visibilidad:** Capacidad de ver y ser visto por otros conductores, mejorada mediante el uso de dispositivos como parabrisas, limpiaparabrisas y espejos retrovisores.</Keep>
 
 ## Ejercicio de autoevaluación
 

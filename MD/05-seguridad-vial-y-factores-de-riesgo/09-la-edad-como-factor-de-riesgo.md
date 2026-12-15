@@ -1,6 +1,6 @@
 # La Edad Como Factor de Riesgo
 
-El riesgo de sufrir un accidente es mucho más alto en jóvenes, debido al proceso de maduración y a la búsqueda de identidad. Además, perciben en menor medida el riesgo, suelen tener poca experiencia y sobrevaloran su capacidad de reacción al volante.
+<Keep>El riesgo de sufrir un accidente es mucho más alto en jóvenes, debido al proceso de maduración y a la búsqueda de identidad.</Keep> <Keep>Además, perciben en menor medida el riesgo, suelen tener poca experiencia y sobrevaloran su capacidad de reacción al volante.</Keep>
 
 ## 1. Factores de Riesgo Asociados a la Edad que Ponen a los Conductores Adolescentes en Riesgo
 
@@ -8,28 +8,28 @@ El riesgo de sufrir un accidente es mucho más alto en jóvenes, debido al proce
 
 **Factores de riesgo asociados a la edad (adolescentes)**
 
-- Percepción del riesgo, creen que todo lo pueden hacer (cerebro aún en desarrollo).
-- Quieren demostrar independencia y valentía.
-- Sobrestiman sus habilidades.
+- <Keep>Percepción del riesgo, creen que todo lo pueden hacer</Keep> (cerebro aún en desarrollo)<Keep>.</Keep>
+- <Keep>Quieren demostrar independencia y valentía.</Keep>
+- <Keep>Sobrestiman sus habilidades.</Keep>
 
-- Desean nuevas experiencias y emociones que consideran únicas (adrenalina, sensación de libertad).
-- Conducción a exceso de velocidad.
-- Rebeldía y competitividad.
+- <Keep>Desean nuevas experiencias y emociones que consideran únicas</Keep> (adrenalina, sensación de libertad)<Keep>.</Keep>
+- <Keep>Conducción a exceso de velocidad.</Keep>
+- <Keep>Rebeldía y competitividad.</Keep>
 
-- Búsqueda de identidad (imitan conductas en la búsqueda de emociones).
-- Inexperiencia, impulsividad, inmadurez.
-- Se dejan influenciar por los demás jóvenes.
-- Se distraen con facilidad.
+- <Keep>Búsqueda de identidad</Keep> (imitan conductas en la búsqueda de emociones)<Keep>.</Keep>
+- <Keep>Inexperiencia, impulsividad, inmadurez.</Keep>
+- <Keep>Se dejan influenciar por los demás jóvenes.</Keep>
+- <Keep>Se distraen con facilidad.</Keep>
 
-- No suelen utilizar los dispositivos de seguridad.
-- Exhibicionismo.
+- <Keep>No suelen utilizar los dispositivos de seguridad.</Keep>
+- <Keep>Exhibicionismo.</Keep>
 
-- Uso y abuso de alcohol y otras drogas ilícitas.
-- Vulnerables a las incitaciones y estímulos.
+- <Keep>Uso y abuso de alcohol y otras drogas ilícitas.</Keep>
+- <Keep>Vulnerables a las incitaciones y estímulos.</Keep>
 
 ## 2. La Vejez como Factor de Riesgo Potencial
 
-A medida que se envejece, las capacidades necesarias para conducir de manera segura pueden verse afectadas sin que se perciba claramente. Sin embargo, es común confiar en la experiencia para compensar estos cambios. ¿Cómo influye el envejecimiento en su conducción y qué riesgos enfrenta al subestimar estos efectos?
+<Keep>A medida que se envejece, las capacidades necesarias para conducir de manera segura pueden verse afectadas sin que se perciba claramente.</Keep> Sin embargo, es común confiar en la experiencia para compensar estos cambios. ¿Cómo influye el envejecimiento en su conducción y qué riesgos enfrenta al subestimar estos efectos?
 
 > [Imagen]
 
@@ -37,35 +37,35 @@ A medida que se envejece, las capacidades necesarias para conducir de manera seg
 
 **Afecta la conducción**
 
-Disminuciones motoras, sensoriales y cognitivas:
+<Keep>Disminuciones motoras, sensoriales y cognitivas:</Keep>
 
-- Pérdida de fuerza y coordinación.
-- Aumento del tiempo de reacción.
+- <Keep>Pérdida de fuerza y coordinación.</Keep>
+- <Keep>Aumento del tiempo de reacción.</Keep>
 
-Consecuencias:
+<Keep>Consecuencias:</Keep>
 
-- Más tiempo para identificar peligros.
-- Más tiempo para accionar los frenos.
-- Más tiempo para realizar maniobras.
-- Reducción en la percepción de riesgos.
-- Menor percepción del entorno y otros usuarios en la vía.
+- <Keep>Más tiempo para identificar peligros.</Keep>
+- <Keep>Más tiempo para accionar los frenos.</Keep>
+- <Keep>Más tiempo para realizar maniobras.</Keep>
+- <Keep>Reducción en la percepción de riesgos.</Keep>
+- <Keep>Menor percepción del entorno y otros usuarios en la vía.</Keep>
 
 **Problemas sensoriales**
 
-- **Vista:** Deterioro de la visión. Especialmente en condiciones de poca luz.
-- **Audición:** Deterioro de la audición.
+- <Keep>**Vista:** Deterioro de la visión. Especialmente en condiciones de poca luz.</Keep>
+- <Keep>**Audición:** Deterioro de la audición.</Keep>
 
-**Movilidad física**
+<Keep>**Movilidad física**</Keep>
 
-Desgaste en las articulaciones:
+<Keep>Desgaste en las articulaciones:</Keep>
 
-- Afecta la movilidad de las extremidades.
-- Dificultad para maniobrar el vehículo.
+- <Keep>Afecta la movilidad de las extremidades.</Keep>
+- <Keep>Dificultad para maniobrar el vehículo.</Keep>
 
-**Exceso de confianza**
+<Keep>**Exceso de confianza**</Keep>
 
-- Creer que la experiencia puede compensar los efectos del envejecimiento.
-- Riesgo: Subestimar los impactos reales del deterioro físico y cognitivo.
+- <Keep>Creer que la experiencia puede compensar los efectos del envejecimiento.</Keep>
+- <Keep>Riesgo: Subestimar los impactos reales del deterioro físico y cognitivo.</Keep>
 
 **Puede generar**
 
@@ -78,9 +78,9 @@ Desgaste en las articulaciones:
 
 **Problemas de salud asociados al envejecimiento**
 
-Uso de medicamentos:
+<Keep>Uso de medicamentos:</Keep>
 
-- Puede alterar la capacidad de conducción por efectos secundarios.
+- <Keep>Puede alterar la capacidad de conducción por efectos secundarios.</Keep>
 
 **Consecuencias cognitivas**
 

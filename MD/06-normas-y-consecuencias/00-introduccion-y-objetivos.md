@@ -12,7 +12,7 @@ Además, se detalla el sistema de sanciones, el cual incluye tanto medidas admin
 
 ## Objetivo general
 
-Analizar el alcance de las leyes vigentes relacionadas con la movilidad y la seguridad vial en el país, el tipo de sanciones y las medidas penales asociadas.
+<Keep>Analizar el alcance de las leyes vigentes relacionadas con la movilidad y la seguridad vial en el país, el tipo de sanciones y las medidas penales asociadas.</Keep>
 
 ## Objetivos específicos
 

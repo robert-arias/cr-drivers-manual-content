@@ -1,21 +1,21 @@
 # El Estrés y la Ira
 
-Estas condiciones pueden relacionarse con reacciones agresivas y hostiles en la conducción, ya sea por congestión vial o por maniobras de otros conductores, peatones o ciclistas.
+<Keep>Estas condiciones pueden relacionarse con reacciones agresivas y hostiles en la conducción</Keep>, ya sea por congestión vial o por maniobras de otros conductores, peatones o ciclistas<Keep>.</Keep>
 
-La ira nos impulsa a actuar y a defendernos de situaciones que percibimos como peligrosas, tanto físicas como psicológicas.
+<Keep>La ira nos impulsa a actuar y a defendernos de situaciones que percibimos como peligrosas</Keep>, tanto físicas como psicológicas<Keep>.</Keep>
 
-Sin embargo, si la ira no se controla, puede transformarse en agresividad e incluso en violencia, afectando nuestra forma de conducir.
+<Keep>Sin embargo, si la ira no se controla, puede transformarse en agresividad e incluso en violencia</Keep>, afectando nuestra forma de conducir<Keep>.</Keep>
 
 Esto altera nuestro estado de ánimo y aumenta la exposición a accidentes de tránsito.
 
-**Factores de riesgo del conductor**
+<Keep>**Factores de riesgo del conductor**</Keep>
 
-- Uso de dispositivos móviles.
-- El sueño o la somnolencia.
-- La fatiga.
-- El consumo de alcohol.
-- Otras drogas, tabaco y medicamentos.
-- La edad y la madurez.
-- La presión del grupo y relaciones de género.
-- La ira.
-- El estrés.
+- <Keep>Uso de dispositivos móviles.</Keep>
+- <Keep>El sueño o la somnolencia.</Keep>
+- <Keep>La fatiga.</Keep>
+- <Keep>El consumo de alcohol.</Keep>
+- <Keep>Otras drogas, tabaco y medicamentos.</Keep>
+- <Keep>La edad y la madurez.</Keep>
+- <Keep>La presión del grupo y relaciones de género.</Keep>
+- <Keep>La ira.</Keep>
+- <Keep>El estrés.</Keep>

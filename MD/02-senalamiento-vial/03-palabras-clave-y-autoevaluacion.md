@@ -2,37 +2,37 @@
 
 ## Palabras clave
 
-**Agujas ferroviarias:** Barreras que descienden en los cruces ferroviarios para impedir el paso de vehículos cuando un tren se aproxima.
+<Keep>**Agujas ferroviarias:** Barreras que descienden en los cruces ferroviarios para impedir el paso de vehículos cuando un tren se aproxima.</Keep>
 
-**Semáforo ferroviario:** Señal luminosa de una sola luz roja que advierte la proximidad de un tren en cruces ferroviarios. La luz parpadeante indica precaución, mientras que la luz fija indica la necesidad de detenerse.
+<Keep>**Semáforo ferroviario:** Señal luminosa de una sola luz roja que advierte la proximidad de un tren en cruces ferroviarios. La luz parpadeante indica precaución, mientras que la luz fija indica la necesidad de detenerse.</Keep>
 
-**Semáforo peatonal:** Semáforo de dos luces que regula el paso de peatones.
+<Keep>**Semáforo peatonal:** Semáforo de dos luces que regula el paso de peatones.</Keep>
 
-**Semáforo vehicular:** Dispositivo de señalización luminosa con tres colores, el cual regula el paso de vehículos y peatones.
+<Keep>**Semáforo vehicular:** Dispositivo de señalización luminosa con tres colores, el cual regula el paso de vehículos y peatones.</Keep>
 
-**Semáforo:** Dispositivo de señalización vial que regula el flujo de vehículos y peatones mediante luces de diferentes colores.
+<Keep>**Semáforo:** Dispositivo de señalización vial que regula el flujo de vehículos y peatones mediante luces de diferentes colores.</Keep>
 
-**Señal sonora:** Advertencia acústica utilizada para alertar sobre situaciones de riesgo, como la presencia de trenes o de vehículos de emergencia.
+<Keep>**Señal sonora:** Advertencia acústica utilizada para alertar sobre situaciones de riesgo, como la presencia de trenes o de vehículos de emergencia.</Keep>
 
-**Señales de información:** Señales que brindan datos útiles sobre direcciones, servicios, y otros puntos de interés.
+<Keep>**Señales de información:** Señales que brindan datos útiles sobre direcciones, servicios, y otros puntos de interés.</Keep>
 
-**Señales de prevención:** Advertencias sobre condiciones peligrosas en la vía.
+<Keep>**Señales de prevención:** Advertencias sobre condiciones peligrosas en la vía.</Keep>
 
-**Señales de reglamentación:** Señales que indican obligaciones, prohibiciones o normativas específicas.
+<Keep>**Señales de reglamentación:** Señales que indican obligaciones, prohibiciones o normativas específicas.</Keep>
 
-**Señales de tránsito:** Indicaciones visuales en la carretera para regular el tránsito
+<Keep>**Señales de tránsito:** Indicaciones visuales en la carretera para regular el tránsito</Keep>
 
-**Señales horizontales:** Señales pintadas directamente sobre la calzada, como líneas y símbolos.
+<Keep>**Señales horizontales:** Señales pintadas directamente sobre la calzada, como líneas y símbolos.</Keep>
 
-**Señales luminosas transitorias:** Dispositivos luminosos utilizados en la carretera para advertir sobre obras, peligros o situaciones de riesgo. Incluyen paneles informativos y señales móviles con luces rojas o amarillas.
+<Keep>**Señales luminosas transitorias:** Dispositivos luminosos utilizados en la carretera para advertir sobre obras, peligros o situaciones de riesgo. Incluyen paneles informativos y señales móviles con luces rojas o amarillas.</Keep>
 
-**Señales luminosas:** Señales que utilizan luces para indicar diferentes estados o instrucciones (ejemplo, semáforos).
+<Keep>**Señales luminosas:** Señales que utilizan luces para indicar diferentes estados o instrucciones (ejemplo, semáforos).</Keep>
 
-**Señales temporales:** Señales utilizadas de manera provisional en situaciones especiales como obras o accidentes.
+<Keep>**Señales temporales:** Señales utilizadas de manera provisional en situaciones especiales como obras o accidentes.</Keep>
 
-**Señales verticales:** Señales ubicadas en postes o estructuras verticales al borde de la carretera.
+<Keep>**Señales verticales:** Señales ubicadas en postes o estructuras verticales al borde de la carretera.</Keep>
 
-**Velocidad máxima:** Límite de velocidad establecido para garantizar la seguridad en diferentes tipos de vías.
+<Keep>**Velocidad máxima:** Límite de velocidad establecido para garantizar la seguridad en diferentes tipos de vías.</Keep>
 
 ## Ejercicio de autoevaluación
 

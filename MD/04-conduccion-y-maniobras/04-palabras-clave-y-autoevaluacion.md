@@ -2,41 +2,41 @@
 
 ## Palabras clave
 
-**Adelantamiento:** Maniobra de rebasar a otro vehículo que circule en el mismo sentido, asegurando que se realiza de manera segura y respetando las normas de tránsito.
+<Keep>**Adelantamiento:** Maniobra de rebasar a otro vehículo que circule en el mismo sentido</Keep>, asegurando que se realiza de manera segura y respetando las normas de tránsito<Keep>.</Keep>
 
-**Ajuste del asiento:** Proceso de modificar la posición del asiento del conductor para garantizar una postura adecuada y el alcance correcto de los controles del vehículo, contribuyendo a una conducción segura.
+<Keep>**Ajuste del asiento:** Proceso de modificar la posición del asiento del conductor para garantizar una postura adecuada y el alcance correcto de los controles del vehículo</Keep>, contribuyendo a una conducción segura<Keep>.</Keep>
 
-**Cinturón de seguridad:** Dispositivo de seguridad en el vehículo que, al ser utilizado correctamente, ayuda a absorber fuerzas en caso de un accidente y evita que los ocupantes sean expulsados del vehículo.
+<Keep>**Cinturón de seguridad:** Dispositivo de seguridad en el vehículo que, al ser utilizado correctamente, ayuda a absorber fuerzas en caso de un accidente y evita que los ocupantes sean expulsados del vehículo.</Keep>
 
-**Control:** Capacidad del conductor para manejar el vehículo de forma efectiva, manteniendo la calma y el enfoque en la conducción, especialmente durante maniobras como el avance.
+<Keep>**Control:** Capacidad del conductor para manejar el vehículo de forma efectiva</Keep>, manteniendo la calma y el enfoque en la conducción, especialmente durante maniobras como el avance<Keep>.</Keep>
 
-**Demarcación:** Líneas o señales pintadas en la vía que indican las áreas permitidas para estacionar, así como las restricciones y las regulaciones correspondientes.
+<Keep>**Demarcación:** Líneas o señales pintadas en la vía que indican las áreas permitidas para estacionar</Keep>, así como las restricciones y las regulaciones correspondientes<Keep>.</Keep>
 
-**Direccional:** Luz señalizadora que indica la intención de un conductor de girar o de cambiar de dirección, utilizada para comunicar las maniobras a otros usuarios de la vía.
+<Keep>**Direccional:** Luz señalizadora que indica la intención de un conductor de girar o de cambiar de dirección</Keep>, utilizada para comunicar las maniobras a otros usuarios de la vía<Keep>.</Keep>
 
-**Eficacia del frenado:** Capacidad del sistema de frenos de un vehículo para detenerse de manera adecuada y eficiente, influenciada por diversas variables como el estado de la carretera y la reacción del conductor.
+<Keep>**Eficacia del frenado:** Capacidad del sistema de frenos de un vehículo para detenerse de manera adecuada y eficiente</Keep>, influenciada por diversas variables como el estado de la carretera y la reacción del conductor<Keep>.</Keep>
 
-**Estacionar:** Maniobra que consiste en dejar de conducir y colocar el vehículo en un espacio destinado para ello, ya sea en paralelo, en perpendicular o en diagonal a la calle.
+<Keep>**Estacionar:** Maniobra que consiste en dejar de conducir y colocar el vehículo en un espacio destinado para ello, ya sea en paralelo, en perpendicular o en diagonal a la calle.</Keep>
 
-**Frenado anticipado:** Técnica de frenado que consiste en comenzar a aplicar poca presión sobre el pedal para disminuir la velocidad de manera gradual, evitando el riesgo de perder el control del vehículo, especialmente en condiciones de lluvia o en carreteras mojadas.
+<Keep>**Frenado anticipado:** Técnica de frenado que consiste en comenzar a aplicar poca presión sobre el pedal para disminuir la velocidad de manera gradual</Keep>, evitando el riesgo de perder el control del vehículo, especialmente en condiciones de lluvia o en carreteras mojadas<Keep>.</Keep>
 
-**Freno de mano:** Dispositivo de seguridad en los vehículos que se utiliza para mantener el vehículo estacionado o inmóvil, evitando que se desplace accidentalmente. Este freno es especialmente importante al realizar salidas en pendientes.
+<Keep>**Freno de mano:** Dispositivo de seguridad en los vehículos que se utiliza para mantener el vehículo estacionado o inmóvil, evitando que se desplace accidentalmente.</Keep> Este freno es especialmente importante al realizar salidas en pendientes.
 
-**Ingreso al flujo vehicular:** Maniobra que consiste en entrar a la vía principal desde una posición de estacionamiento o desde una entrada perpendicular, donde es crucial verificar la cercanía de otros vehículos y usuarios de la vía.
+<Keep>**Ingreso al flujo vehicular:** Maniobra que consiste en entrar a la vía principal desde una posición de estacionamiento o desde una entrada perpendicular</Keep>, donde es crucial verificar la cercanía de otros vehículos y usuarios de la vía<Keep>.</Keep>
 
-**Maniobra:** Acción o movimiento que se realiza al conducir, ya sea para acelerar, disminuir la velocidad, detenerse, esquivar obstáculos en la vía, para ingresar, salir o posicionarlo en un espacio de estacionamiento.
+<Keep>**Maniobra:** Acción o movimiento que se realiza al conducir, ya sea para acelerar, disminuir la velocidad, detenerse, esquivar obstáculos en la vía, para ingresar, salir o posicionarlo en un espacio de estacionamiento.</Keep>
 
-**Maniobra de avance:** Acción de rebasar o adelantar a otro vehículo, lo cual requiere de precauciones específicas para evitar colisiones y garantizar la seguridad durante la maniobra.
+<Keep>**Maniobra de avance:** Acción de rebasar o adelantar a otro vehículo</Keep>, lo cual requiere de precauciones específicas para evitar colisiones y garantizar la seguridad durante la maniobra<Keep>.</Keep>
 
-**Obstáculo:** Cualquier objeto o persona que pueda interferir en el camino de un vehículo al entrar o al salir de un espacio de estacionamiento.
+<Keep>**Obstáculo:** Cualquier objeto o persona que pueda interferir en el camino de un vehículo al entrar o al salir de un espacio de estacionamiento.</Keep>
 
-**Parqueo vertical:** Estacionamiento donde el vehículo se coloca de forma perpendicular a la acera, requiriendo una maniobra específica para ingresar o para salir del espacio.
+<Keep>**Parqueo vertical:** Estacionamiento donde el vehículo se coloca de forma perpendicular a la acera</Keep>, requiriendo una maniobra específica para ingresar o para salir del espacio<Keep>.</Keep>
 
-**Retrovisores:** Espejos en el vehículo que permiten al conductor observar el tráfico y los objetos que se encuentran detrás y a los lados. Los espejos se ubican en el interior y en los laterales del vehículo, son fundamentales para realizar maniobras seguras, como el adelantamiento.
+<Keep>**Retrovisores:** Espejos en el vehículo que permiten al conductor observar el tráfico y los objetos que se encuentran detrás y a los lados.</Keep> Los espejos se ubican en el interior y en los laterales del vehículo, son fundamentales para realizar maniobras seguras, como el adelantamiento.
 
-**Señalización:** Acción de indicar, con las luces direccionales o con otros medios, la intención de realizar un giro o un cambio de dirección, esencial para prevenir accidentes y para mantener la comunicación con otros conductores.
+<Keep>**Señalización:** Acción de indicar, con las luces direccionales o con otros medios, la intención de realizar un giro o un cambio de dirección</Keep>, esencial para prevenir accidentes y para mantener la comunicación con otros conductores<Keep>.</Keep>
 
-**Visibilidad:** Capacidad de ver y ser visto, crucial al realizar maniobras de estacionamiento para evitar colisiones con otros vehículos, ciclistas y peatones.
+<Keep>**Visibilidad:** Capacidad de ver y ser visto</Keep>, crucial al realizar maniobras de estacionamiento para evitar colisiones con otros vehículos, ciclistas y peatones<Keep>.</Keep>
 
 ## Ejercicio de autoevaluación
 

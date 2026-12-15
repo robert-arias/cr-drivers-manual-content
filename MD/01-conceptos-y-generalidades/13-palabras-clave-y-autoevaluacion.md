@@ -2,25 +2,25 @@
 
 ## Palabras clave
 
-**Convivencia vial:** La interacción respetuosa y segura entre los diferentes usuarios de la vía (conductores, peatones, ciclistas) que implica el cumplimiento de las normas de tránsito y la consideración de las necesidades y de los derechos de los demás.
+<Keep>**Convivencia vial:** La interacción respetuosa y segura entre los diferentes usuarios de la vía (conductores, peatones, ciclistas) que implica el cumplimiento de las normas de tránsito y la consideración de las necesidades y de los derechos de los demás.</Keep>
 
-**Cortesía:** Actitud de colaboración y respeto hacia otros usuarios de la vía, que ayuda a disminuir el estrés y a prevenir actitudes violentas.
+<Keep>**Cortesía:** Actitud de colaboración y respeto hacia otros usuarios de la vía, que ayuda a disminuir el estrés y a prevenir actitudes violentas.</Keep>
 
-**Distancia segura:** Espacio que debe mantenerse entre vehículos para evitar colisiones, especialmente en caso de frenado repentino.
+<Keep>**Distancia segura:** Espacio que debe mantenerse entre vehículos para evitar colisiones, especialmente en caso de frenado repentino.</Keep>
 
-**Impactos de los accidentes viales:** Consecuencias negativas de los accidentes de tránsito, que incluyen daños materiales, lesiones físicas y muerte, así como el impacto en la salud pública, la economía y el bienestar social.
+<Keep>**Impactos de los accidentes viales:** Consecuencias negativas de los accidentes de tránsito, que incluyen daños materiales, lesiones físicas y muerte, así como el impacto en la salud pública, la economía y el bienestar social.</Keep>
 
-**Maniobras bruscas:** Cambios repentinos y peligrosos en la dirección o en la velocidad del vehículo que pueden causar caos en el tráfico y aumentar el riesgo de accidentes.
+<Keep>**Maniobras bruscas:** Cambios repentinos y peligrosos en la dirección o en la velocidad del vehículo que pueden causar caos en el tráfico y aumentar el riesgo de accidentes.</Keep>
 
-**Mantenimiento de automóviles:** Procedimientos y tareas realizadas para asegurar que un vehículo funcione correctamente, incluyendo la revisión y el ajuste de componentes esenciales como frenos, llantas, luces y otros.
+<Keep>**Mantenimiento de automóviles:** Procedimientos y tareas realizadas para asegurar que un vehículo funcione correctamente, incluyendo la revisión y el ajuste de componentes esenciales como frenos, llantas, luces y otros.</Keep>
 
-**Movilidad segura:** Conjunto de prácticas y medidas que buscan prevenir accidentes y garantizar la seguridad de todos los usuarios de la vía, mediante la observancia de normas, el uso adecuado del equipo de protección y la adaptación a las condiciones del entorno.
+<Keep>**Movilidad segura:** Conjunto de prácticas y medidas que buscan prevenir accidentes y garantizar la seguridad de todos los usuarios de la vía, mediante la observancia de normas, el uso adecuado del equipo de protección y la adaptación a las condiciones del entorno.</Keep>
 
-**Principios del sistema seguro:** Estrategias y principios que promueven la seguridad vial mediante la identificación y mitigación de riesgos, la implementación de medidas preventivas y la creación de un entorno vial que facilite la conducción segura para todos.
+<Keep>**Principios del sistema seguro:** Estrategias y principios que promueven la seguridad vial mediante la identificación y mitigación de riesgos, la implementación de medidas preventivas y la creación de un entorno vial que facilite la conducción segura para todos.</Keep>
 
-**Regla de los 3 segundos:** Método para determinar la distancia segura entre vehículos, que consiste en contar tres segundos después de que un vehículo pase un punto fijo en la carretera.
+<Keep>**Regla de los 3 segundos:** Método para determinar la distancia segura entre vehículos, que consiste en contar tres segundos después de que un vehículo pase un punto fijo en la carretera.</Keep>
 
-**Requisitos legales para conducir:** Normativas y condiciones que una persona debe cumplir para obtener y mantener una licencia de conducir, incluyendo la presentación de documentación, la superación de pruebas teóricas y prácticas, y el cumplimiento de las leyes de tránsito.
+<Keep>**Requisitos legales para conducir:** Normativas y condiciones que una persona debe cumplir para obtener y mantener una licencia de conducir, incluyendo la presentación de documentación, la superación de pruebas teóricas y prácticas, y el cumplimiento de las leyes de tránsito.</Keep>
 
 ## Ejercicio de autoevaluación
 

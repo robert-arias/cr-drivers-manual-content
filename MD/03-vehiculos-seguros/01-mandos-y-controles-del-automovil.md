@@ -2,9 +2,9 @@
 
 ## Indicadores de Desempeño y Estado del Vehículo en el Panel de Control
 
-El panel de control, o panel de instrumentos, es una pantalla ubicada frente al conductor que muestra indicadores importantes del vehículo, como la velocidad, las revoluciones del motor y la temperatura. Estos datos ayudan a tomar decisiones y a identificar posibles problemas mecánicos. Al estar frente al conductor, permite ver la información necesaria para conducir de forma segura, sin desviar la mirada de la carretera por mucho tiempo.
+<Keep>El panel de control, o panel de instrumentos, es una pantalla ubicada frente al conductor que muestra indicadores importantes del vehículo, como la velocidad, las revoluciones del motor y la temperatura.</Keep> Estos datos ayudan a tomar decisiones y a identificar posibles problemas mecánicos. Al estar frente al conductor, permite ver la información necesaria para conducir de forma segura, sin desviar la mirada de la carretera por mucho tiempo.
 
-El panel incluye diversos indicadores representados por símbolos luminosos, números y relojes (analógicos o digitales) que facilitan la comprensión de lo que sucede con el vehículo.
+<Keep>El panel incluye diversos indicadores representados por símbolos luminosos, números y relojes (analógicos o digitales)</Keep> que facilitan la comprensión de lo que sucede con el vehículo<Keep>.</Keep>
 
 ### 1. Colores de los Símbolos
 
@@ -18,9 +18,9 @@ Para poder reconocer lo que indica su vehículo, tome en cuenta el color de los 
 
 ---
 
-Nota de atención para la conducción segura:
+<Keep>Nota de atención para la conducción segura:</Keep>
 
-Al dar ignición a su auto, se encienden algunas luces de alerta en el panel de su vehículo, pero estas deben apagarse en pocos segundos si todo funciona correctamente. En cambio, si alguna permanece encendida, indica posibles fallos a los cuales usted debe prestar atención.
+<Keep>Al dar ignición a su auto, se encienden algunas luces de alerta en el panel de su vehículo, pero estas deben apagarse en pocos segundos si todo funciona correctamente. En cambio, si alguna permanece encendida, indica posibles fallos</Keep> a los cuales usted debe prestar atención<Keep>.</Keep>
 
 ---
 
@@ -39,11 +39,11 @@ Estos indicadores permiten evaluar el funcionamiento del vehículo durante su co
 | **Temperatura del motor** | Es un termómetro presente en todos los automóviles con motores que tienen un sistema de refrigeración líquido y en algunos, con enfriamiento por aire. Generalmente, es una aguja aunque en algunos modelos aparece en pantallas digitales con valores numéricos o palabras clave que señala sobre una escala, la temperatura del motor; inmediatamente después del arranque, el indicador debe estar cerca de la parte baja de la carátula (letra C) y conforme se empieza a conducir, el indicador irá subiendo hasta ubicarse normalmente en el centro de la escala. Eventualmente el indicador podría pasar del centro de la escala, lo cual no resulta peligroso, pero es una señal para el conductor de que podría estar ocurriendo algún problema con el motor del vehículo, por lo que debe darse un control más frecuente durante la conducción. Cuando el indicador se posicione en el área roja de la escala, cerca de la letra H, se debe detener el vehículo de forma inmediata y llevar el vehículo a revisión. |
 | **Estado de la batería** | Este símbolo muestra si el \*alternador está cargando la batería, pero no indica si la batería está en mal estado.<br><br>En algunos modelos, el testigo también se enciende cuando el motor está apagado. Sin embargo, si permanece encendido con el motor en marcha, puede señalar un problema en el alternador, el cual impide cargar la batería o alimentar algunos sistemas del vehículo. Esto podría causar que la batería se descargue por completo y que el vehículo se detenga mientras está en movimiento. |
 
-\***Alternador:** componente del sistema eléctrico de un vehículo, cuya función principal es generar energía eléctrica para recargar la batería y alimentar los sistemas eléctricos mientras el motor está en funcionamiento.
+<Keep>\***Alternador:** componente del sistema eléctrico de un vehículo, cuya función principal es generar energía eléctrica para recargar la batería y alimentar los sistemas eléctricos mientras el motor está en funcionamiento.</Keep>
 
 ### 3. Indicadores para la Conducción en Carretera
 
-Son indicadores que permiten informar al conductor para adecuarse a la normativa señalada en carretera:
+<Keep>Son indicadores que permiten informar al conductor para adecuarse a la normativa señalada en carretera:</Keep>
 
 **Indicadores para la conducción en carretera**
 
@@ -56,7 +56,7 @@ Son indicadores que permiten informar al conductor para adecuarse a la normativa
 
 ## Señales de Alerta
 
-Son indicadores luminosos o sonoros que indican el funcionamiento de algunos sistemas del vehículo que son activados por el conductor, con la finalidad de mantenerlo informado y pueda realizar las correcciones en caso de ser necesario.
+<Keep>Son indicadores luminosos o sonoros que indican el funcionamiento de algunos sistemas del vehículo que son activados por el conductor</Keep>, con la finalidad de mantenerlo informado y pueda realizar las correcciones en caso de ser necesario<Keep>.</Keep>
 
 **Señales de alerta**
 
@@ -69,44 +69,44 @@ Son indicadores luminosos o sonoros que indican el funcionamiento de algunos sis
 | **Cinturón de seguridad** | Señala cuando algún ocupante no se ha colocado el cinturón de seguridad. |
 | **Activación del sistema de *airbag*** | Indica que alguna bolsa de aire no está funcionando correctamente, por lo que se debe hacer un mantenimiento para solucionar el problema.<br><br>Hay dos luces de alerta que indican esto, como se muestra en las imágenes a continuación: |
 
-**Luces encendidas**
+<Keep>**Luces encendidas**</Keep>
 
-Permiten informar a los demás usuarios de la vía la maniobra que se va a realizar, así como observar el camino durante el tránsito. Estas son algunas de ellas:
+<Keep>Permiten informar a los demás usuarios de la vía la maniobra que se va a realizar, así como observar el camino durante el tránsito. Estas son algunas de ellas:</Keep>
 
 > [Imagen]
 
-- Luz de posición
-- Luz baja
-- Luz alta
-- Luces intermitentes de emergencia
-- Luces direccionales
+- <Keep>Luz de posición</Keep>
+- <Keep>Luz baja</Keep>
+- <Keep>Luz alta</Keep>
+- <Keep>Luces intermitentes de emergencia</Keep>
+- <Keep>Luces direccionales</Keep>
 
 ### Dispositivo para Controlar la Velocidad del Vehículo
 
-**Palanca de cambios**
+<Keep>**Palanca de cambios**</Keep>
 
 > [Imagen]
 
-La palanca de cambios indica la marcha en la que se encuentra el vehículo. Suele estar ubicada entre los asientos delanteros o junto al volante, del lado derecho.
+<Keep>La palanca de cambios indica la marcha en la que se encuentra el vehículo.</Keep> Suele estar ubicada entre los asientos delanteros o junto al volante, del lado derecho.
 
-En transmisiones manuales, muestra la marcha actual o si está en posición neutral, como se muestra en la figura de vehículos con 5 o 6 marchas.
+<Keep>En transmisiones manuales, muestra la marcha actual o si está en posición neutral</Keep>, como se muestra en la figura de vehículos con 5 o 6 marchas<Keep>.</Keep>
 
 > [Imagen]
 
-En transmisiones automáticas, indica el modo de desplazamiento, como lo siguiente:
+<Keep>En transmisiones automáticas, indica el modo de desplazamiento</Keep>, como lo siguiente<Keep>:</Keep>
 
-- **P** (*Parking*): Para estacionar y sacar la llave de ignición.
-- **R** (*Reverse*): Para mover el vehículo en reversa.
-- **D** (*Drive*): Para avanzar.
-- **L1** (refiere a bajo): esta posición esta confeccionada para ofrecer una mayor potencia al motor, se utilizan tanto para enfrentar pendientes en ascenso como en descenso.
-- **S** (modo deportivo): se utiliza en carreteras con muchas curvas, mantiene las marchas cortas y da mayor potencia al salir de las curvas.
-- **L2**: ofrece mayor potencia al vehículo, se utiliza en pendientes menos pronunciadas.
+- <Keep>**P** (*Parking*): Para estacionar y sacar la llave de ignición.</Keep>
+- <Keep>**R** (*Reverse*): Para mover el vehículo en reversa.</Keep>
+- <Keep>**D** (*Drive*): Para avanzar.</Keep>
+- <Keep>**L1** (refiere a bajo): esta posición esta confeccionada para ofrecer una mayor potencia al motor, se utilizan tanto para enfrentar pendientes en ascenso como en descenso.</Keep>
+- <Keep>**S** (modo deportivo): se utiliza en carreteras con muchas curvas, mantiene las marchas cortas y da mayor potencia al salir de las curvas.</Keep>
+- <Keep>**L2**: ofrece mayor potencia al vehículo, se utiliza en pendientes menos pronunciadas.</Keep>
 
 Algunas marchas del vehículo permiten seleccionar una marcha específica para aprovechar mejor ciertos recursos. Por ejemplo, puede usar la primera marcha para moverte lentamente por un camino empinado. Otras marchas le permiten subir o bajar de velocidad, según sea necesario. La palanca de cambios automática suele estar ubicada entre los asientos delanteros o a la derecha del volante.
 
 ## Señales de Alarma
 
-Informan la necesidad de brindar mantenimiento al vehículo, no atenderlas significa poner en riesgo la seguridad de quienes van a bordo y del mismo vehículo.
+<Keep>Informan la necesidad de brindar mantenimiento al vehículo, no atenderlas significa poner en riesgo la seguridad de quienes van a bordo y del mismo vehículo.</Keep>
 
 **Señales de alarma**
 
@@ -118,7 +118,7 @@ Informan la necesidad de brindar mantenimiento al vehículo, no atenderlas signi
 | **Presión de aceite** | Se muestra en un manómetro\*, el cual ayuda a identificar la presión de aceite en el sistema. Algunos vehículos, especialmente los de carga liviana, cuentan con este indicador, algunos otros no lo tienen. |
 | **Temperatura alta del motor** | Muestra cuando el motor se sobrecalienta, si eso pasa es importante detenerse de inmediato y coordinar asistencia en carretera para mover el vehículo de forma segura hasta un taller. Hay que verificar la causa de la alta temperatura, si no el motor podría dañarse, lo cual implicaría un costo mayor en reparaciones.<br><br>Nunca abra la tapa del radiador cuando el motor esté caliente, ya que la presión del agua caliente puede hacer que esta se expulse y causar quemaduras graves. |
 
-\***Manómetro:** Instrumento para monitorear el aceite del vehículo.
+<Keep>\***Manómetro:** Instrumento para monitorear el aceite del vehículo.</Keep>
 
 | Señal | Descripción |
 |---|---|
@@ -126,7 +126,7 @@ Informan la necesidad de brindar mantenimiento al vehículo, no atenderlas signi
 | **Revisar el motor (*check engine*)** | Hay tres condiciones de alarma que se deben tener en cuenta con esta alerta:<br><br>**Luz intermitente:** una falla que se arregló (posteriormente puede revisarse mediante scanner).<br><br>**Luz permanente:** falla relacionada con rendimiento, afecta consumo de combustible y su eficiencia.<br><br>**Luz parpadeante:** Atender de inmediato, puede agravarse y perjudicar otros aspectos del vehículo. |
 | **Funcionamiento del ABS** | Se activa cuando uno o varios sensores del sistema ABS\* no funcionan correctamente o están dañados. Esto significa que hay que tener precaución al frenar para evitar desestabilizar el vehículo.<br><br>Se debe realizar el mantenimiento correctivo lo antes posible. Al encender el vehículo, esta alerta se encenderá, pero si todo está en orden, se apagará unos segundos después. |
 
-\***ABS:** Sistema antibloqueo que previene que las ruedas se bloqueen al frenar abruptamente.
+<Keep>\***ABS:** Sistema antibloqueo que previene que las ruedas se bloqueen al frenar abruptamente.</Keep>
 
 ## Actividad de aprendizaje 6
 

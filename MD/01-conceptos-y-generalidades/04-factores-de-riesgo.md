@@ -6,35 +6,31 @@ Algunos de estos factores de riesgo se relacionan con la carretera, el vehículo
 
 <Keep>La Organización Mundial de la Salud (OMS) identifica</Keep> una serie de factores que influyen en la probabilidad de sufrir lesiones causadas por el tránsito y <Keep> los divide en cuatro grupos: </Keep>
 
-<Keep>
-
 ### Exposición al riesgo
 
-- No contar con aceras, ciclovías, tipo de vías.
-- Distancias de traslado.
-- Tipo de vehículo.
-- Volumen de tránsito.
+- <Keep>No contar con aceras, ciclovías, tipo de vías.</Keep>
+- <Keep>Distancias de traslado.</Keep>
+- <Keep>Tipo de vehículo.</Keep>
+- <Keep>Volumen de tránsito.</Keep>
 
 ### Posibilidad de que ocurra un accidente
 
-- Mal estado de las carreteras.
-- Mal funcionamiento del vehículo por falta de mantenimiento preventivo.
-- Consumo de alcohol y otras drogas, velocidad excesiva, distracción.
-- Irrespeto al señalamiento vial y legislación.
-- Fatiga o con alguna distracción, entre otros.
+- <Keep>Mal estado de las carreteras.</Keep>
+- <Keep>Mal funcionamiento del vehículo por falta de mantenimiento preventivo.</Keep>
+- <Keep>Consumo de alcohol y otras drogas, velocidad excesiva, distracción.</Keep>
+- <Keep>Irrespeto al señalamiento vial y legislación.</Keep>
+- <Keep>Fatiga o con alguna distracción, entre otros.</Keep>
 
 ### Gravedad de las lesiones
 
-- No uso de dispositivos de seguridad (sistemas de retención infantil, casco, cinturón).
-- El diseño de la vía.
+- <Keep>No uso de dispositivos de seguridad (sistemas de retención infantil, casco, cinturón).</Keep>
+- <Keep>El diseño de la vía.</Keep>
 
 ### Evaluación de las lesiones después
 
-- Retrasos en la detección y atención del accidente.
-- Falta de servicios de urgencias en el lugar del accidente.
-- Traslado a centro médico.
-- Atención postraumática y rehabilitación.
-
-</Keep>
+- <Keep>Retrasos en la detección y atención del accidente.</Keep>
+- <Keep>Falta de servicios de urgencias en el lugar del accidente.</Keep>
+- <Keep>Traslado a centro médico.</Keep>
+- <Keep>Atención postraumática y rehabilitación.</Keep>
 
 Entonces, cuanto más factores de riesgo existan, hay mayor posibilidad de sufrir un accidente de tránsito con consecuencias graves, por ello es importante que usted los conozca e identifique para evitarlos al máximo.

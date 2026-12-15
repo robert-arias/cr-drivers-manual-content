@@ -10,7 +10,7 @@ Si usted dedica tiempo a estudiar el sentido y función de cada señal, notará 
 
 ## Objetivo general
 
-Diferenciar las distintas señales de tránsito según su funcionalidad y clasificación para alcanzar una conducción segura y eficiente.
+<Keep>Diferenciar las distintas señales de tránsito según su funcionalidad y clasificación para alcanzar una conducción segura y eficiente.</Keep>
 
 ## Objetivos específicos
 

@@ -2,25 +2,25 @@
 
 ## Palabras clave
 
-**Ceder el paso:** Obligación de permitir que otras personas usuarias de la vía pasen antes que usted, según las normas de tránsito.
+<Keep>**Ceder el paso:** Obligación de permitir que otras personas usuarias de la vía pasen antes que usted, según las normas de tránsito.</Keep>
 
-**Conducción temeraria:** Manejo irresponsable o peligroso que incluye exceso de velocidad, conducción bajo efectos del alcohol o de las drogas, o participación en competencias ilegales.
+<Keep>**Conducción temeraria:** Manejo irresponsable o peligroso que incluye exceso de velocidad, conducción bajo efectos del alcohol o de las drogas, o participación en competencias ilegales.</Keep>
 
-**Documentación vehicular:** Conjunto de documentos requeridos para conducir legalmente, como licencia de conducir, título de propiedad y marchamo.
+<Keep>**Documentación vehicular:** Conjunto de documentos requeridos para conducir legalmente, como licencia de conducir, título de propiedad y marchamo.</Keep>
 
-**Ley de Movilidad Peatonal:** Norma que prioriza la seguridad de los peatones y regula la construcción de aceras y facilidades para su tránsito seguro.
+<Keep>**Ley de Movilidad Peatonal:** Norma que prioriza la seguridad de los peatones y regula la construcción de aceras y facilidades para su tránsito seguro.</Keep>
 
-**Ley de Movilidad y Seguridad Ciclista:** Ley que regula la circulación de bicicletas y establece pautas para su seguridad en las vías.
+<Keep>**Ley de Movilidad y Seguridad Ciclista:** Ley que regula la circulación de bicicletas y establece pautas para su seguridad en las vías.</Keep>
 
-**Multa:** Penalización económica impuesta por las autoridades de tránsito por violaciones a las normas de tránsito.
+<Keep>**Multa:** Penalización económica impuesta por las autoridades de tránsito por violaciones a las normas de tránsito.</Keep>
 
-**Puntos en licencia:** Sistema de evaluación donde se acumulan puntos por infracciones, lo cual puede llevar a la suspensión de la licencia.
+<Keep>**Puntos en licencia:** Sistema de evaluación donde se acumulan puntos por infracciones, lo cual puede llevar a la suspensión de la licencia.</Keep>
 
-**Sanción administrativa:** Medida de castigo aplicada por las autoridades de tránsito por incumplimiento de las normas, esto puede incluir multas y suspensión de licencias.
+<Keep>**Sanción administrativa:** Medida de castigo aplicada por las autoridades de tránsito por incumplimiento de las normas, esto puede incluir multas y suspensión de licencias.</Keep>
 
-**Sanción penal:** Castigo legal que puede incluir penas de cárcel, aplicado en casos graves de infracción, como conducción bajo efectos del alcohol.
+<Keep>**Sanción penal:** Castigo legal que puede incluir penas de cárcel, aplicado en casos graves de infracción, como conducción bajo efectos del alcohol.</Keep>
 
-**Sistema de puntos:** Mecanismo que evalúa y penaliza a quien conduce en función de las infracciones cometidas, acumulando puntos que afectan la validez de sus licencias.
+<Keep>**Sistema de puntos:** Mecanismo que evalúa y penaliza a quien conduce en función de las infracciones cometidas, acumulando puntos que afectan la validez de sus licencias.</Keep>
 
 ## Ejercicio de autoevaluación
 

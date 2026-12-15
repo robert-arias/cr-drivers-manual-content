@@ -4,17 +4,15 @@
 
 La principal manera que tiene un ser humano para trasladarse es caminando. <Keep>Todas las personas somos peatones.</Keep> A veces podemos usar otros medios como la bicicleta o viajar en transporte público como pasajeros del autobús o del taxi o como pasajeros de un vehículo particular. Siendo mayores de edad, podemos aspirar a conducir un vehículo.
 
-<Keep>Pero no importa cómo nos traslademos, durante esta acción se dan situaciones que nos ponen en riesgo de sufrir un accidente, por lo cual se busca trabajar con el enfoque de sistema seguro. <Keep>_Este reconoce en la seguridad vial la existencia de una interacción entre muchos componentes que forman un sistema dinámico_</Keep>, el cual influye en la manera en que las personas se movilizan y se comportan en las vías y, en consecuencia, su nivel de exposición al riesgo<Keep>.</Keep> <Keep>Es decir, reconoce que el ser humano es vulnerable y comete errores en la vía, por lo que propone adecuar la función de las vías, su diseño, trazado y velocidad, para que sea posible evitar el fallo humano e impedir que, si se produce, tenga consecuencias fatales, lo cual permitiria una movilidad segura y sostenible.</Keep>
+<Keep>Pero no importa cómo nos traslademos, durante esta acción se dan situaciones que nos ponen en riesgo de sufrir un accidente, por lo cual se busca trabajar con el enfoque de sistema seguro.</Keep> <Keep>_Este reconoce en la seguridad vial la existencia de una interacción entre muchos componentes que forman un sistema dinámico_</Keep>, el cual influye en la manera en que las personas se movilizan y se comportan en las vías y, en consecuencia, su nivel de exposición al riesgo<Keep>.</Keep> <Keep>Es decir, reconoce que el ser humano es vulnerable y comete errores en la vía, por lo que propone adecuar la función de las vías, su diseño, trazado y velocidad, para que sea posible evitar el fallo humano e impedir que, si se produce, tenga consecuencias fatales, lo cual permitiria una movilidad segura y sostenible.</Keep>
 
-<Keep>
-La seguridad vial dentro de esta visión de sistema seguro incorpora cinco acciones para tener en cuenta:
+<Keep>La seguridad vial dentro de esta visión de sistema seguro incorpora cinco acciones para tener en cuenta:</Keep>
 
-1. Infraestructura vial segura.
-2. Vehículos más seguros.
-3. Usuarios más seguros.
-4. Mejores políticas en seguridad vial.
-5. Mejor asistencia a las víctimas.
-</Keep>
+1. <Keep>Infraestructura vial segura.</Keep>
+2. <Keep>Vehículos más seguros.</Keep>
+3. <Keep>Usuarios más seguros.</Keep>
+4. <Keep>Mejores políticas en seguridad vial.</Keep>
+5. <Keep>Mejor asistencia a las víctimas.</Keep>
 
 Para mayor comprensión, veamos un ejemplo:
 

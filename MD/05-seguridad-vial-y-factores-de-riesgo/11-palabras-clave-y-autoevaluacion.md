@@ -2,33 +2,33 @@
 
 ## Palabras clave
 
-**Alcohol:** Sustancia psicodepresora que reduce las aptitudes para realizar actividades complejas, como conducir, afectando la capacidad de reacción, la capacidad de concentración y de reacción, comprometiendo la seguridad al conducir.
+<Keep>**Alcohol:** Sustancia psicodepresora que reduce las aptitudes para realizar actividades complejas, como conducir, afectando la capacidad de reacción, la capacidad de concentración y de reacción, comprometiendo la seguridad al conducir.</Keep>
 
-**Chasis:** La estructura principal de un vehículo, sobre la cual se ensamblan todos los demás componentes.
+<Keep>**Chasis:** La estructura principal de un vehículo, sobre la cual se ensamblan todos los demás componentes.</Keep>
 
-**Cinturón de seguridad:** Un arnés diseñado para sujetar al conductor y a los pasajeros de un vehículo en caso de colisión o de frenado brusco.
+<Keep>**Cinturón de seguridad:** Un arnés diseñado para sujetar al conductor y a los pasajeros de un vehículo en caso de colisión o de frenado brusco.</Keep>
 
-**Deslumbramiento:** Dificultad para ver debido a una fuente de luz intensa, la cual puede afectar la capacidad de conducir con seguridad.
+<Keep>**Deslumbramiento:** Dificultad para ver debido a una fuente de luz intensa, la cual puede afectar la capacidad de conducir con seguridad.</Keep>
 
-**Elementos de seguridad activa:** Sistemas diseñados para prevenir accidentes, como el ABS y el control de estabilidad.
+<Keep>**Elementos de seguridad activa:** Sistemas diseñados para prevenir accidentes, como el ABS y el control de estabilidad.</Keep>
 
-**Estrés térmico:** Sensación de calor extremo y deshidratación que pueden afectar negativamente el rendimiento del conductor.
+<Keep>**Estrés térmico:** Sensación de calor extremo y deshidratación que pueden afectar negativamente el rendimiento del conductor.</Keep>
 
-**Estrés:** Reacción fisiológica y psicológica del organismo ante situaciones percibidas como amenazantes o desafiantes. Se manifiesta en tres fases: alarma, resistencia y agotamiento, y puede afectar negativamente la capacidad de conducción.
+<Keep>**Estrés:** Reacción fisiológica y psicológica del organismo ante situaciones percibidas como amenazantes o desafiantes. Se manifiesta en tres fases: alarma, resistencia y agotamiento, y puede afectar negativamente la capacidad de conducción.</Keep>
 
-**Fatiga:** Sensación de cansancio extremo que afecta tanto el rendimiento físico como mental. En la conducción, puede manifestarse como fatiga física (resultado de intensa actividad) o como fatiga mental (asociada a estrés emocional o a trabajo intelectual).
+<Keep>**Fatiga:** Sensación de cansancio extremo que afecta tanto el rendimiento físico como mental. En la conducción, puede manifestarse como fatiga física (resultado de intensa actividad) o como fatiga mental (asociada a estrés emocional o a trabajo intelectual).</Keep>
 
-**Hidroplaneamiento:** Fenómeno que ocurre cuando los neumáticos pierden contacto con la carretera debido a una capa de agua, causando pérdida de control.
+<Keep>**Hidroplaneamiento:** Fenómeno que ocurre cuando los neumáticos pierden contacto con la carretera debido a una capa de agua, causando pérdida de control.</Keep>
 
-**Hidroplaneo:** Pérdida de adherencia de la llanta debido a una capa de agua entre la llanta y la carretera, aumentando el riesgo de accidentes.
+<Keep>**Hidroplaneo:** Pérdida de adherencia de la llanta debido a una capa de agua entre la llanta y la carretera, aumentando el riesgo de accidentes.</Keep>
 
-**Percepción del riesgo:** Capacidad para entender y para evaluar las posibles consecuencias de las acciones al conducir, incluyendo el potencial de causar un accidente y la severidad de sus secuelas. Una percepción distorsionada puede llevar a decisiones inseguras.
+<Keep>**Percepción del riesgo:** Capacidad para entender y para evaluar las posibles consecuencias de las acciones al conducir, incluyendo el potencial de causar un accidente y la severidad de sus secuelas. Una percepción distorsionada puede llevar a decisiones inseguras.</Keep>
 
-**Seguridad pasiva del vehículo:** Todos los elementos de un vehículo diseñados para proteger a los ocupantes en caso de accidente, sin requerir ninguna acción por parte del conductor.
+<Keep>**Seguridad pasiva del vehículo:** Todos los elementos de un vehículo diseñados para proteger a los ocupantes en caso de accidente, sin requerir ninguna acción por parte del conductor.</Keep>
 
-**Seguridad vial:** Conjunto de normas y medidas destinadas a prevenir accidentes de tránsito.
+<Keep>**Seguridad vial:** Conjunto de normas y medidas destinadas a prevenir accidentes de tránsito.</Keep>
 
-**Sistemas de retención infantil (SRI):** Dispositivos especiales para asegurar a los niños en un vehículo, brindándoles protección adecuada según su edad y su peso.
+<Keep>**Sistemas de retención infantil (SRI):** Dispositivos especiales para asegurar a los niños en un vehículo, brindándoles protección adecuada según su edad y su peso.</Keep>
 
 ## Ejercicio de autoevaluación
 

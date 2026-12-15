@@ -10,4 +10,4 @@ Nube de palabras: temeraria, terrestres, evaluación, conducir, administrativas,
 
 Como observó, la palabra que más se destaca es LEY. Eso es debido a que el resto de los términos se relacionan con esa palabra, pues justamente ese es el tema central con el que trabajaremos en este capítulo.
 
-En Costa Rica, hasta hace pocos años contábamos solamente con la Ley de Tránsito por Vías Públicas Terrestres y Seguridad Vial, pero dado que el sistema vial se ha ampliado y se ha vuelto más complejo, fueron creadas leyes complementarias:
+<Keep>En Costa Rica, hasta hace pocos años contábamos solamente con la Ley de Tránsito por Vías Públicas Terrestres y Seguridad Vial, pero dado que el sistema vial se ha ampliado y se ha vuelto más complejo, fueron creadas leyes complementarias:</Keep>

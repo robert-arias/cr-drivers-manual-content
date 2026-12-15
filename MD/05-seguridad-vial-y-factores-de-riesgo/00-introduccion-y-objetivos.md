@@ -12,7 +12,7 @@ Los accidentes de tránsito pueden ser causados por múltiples factores, como la
 
 ## Objetivo general
 
-Promover la seguridad vial mediante el reconocimiento de los factores de riesgo y la implementación de medidas preventivas para evitar accidentes de tránsito.
+<Keep>Promover la seguridad vial mediante el reconocimiento de los factores de riesgo y la implementación de medidas preventivas para evitar accidentes de tránsito.</Keep>
 
 ## Objetivos específicos
 

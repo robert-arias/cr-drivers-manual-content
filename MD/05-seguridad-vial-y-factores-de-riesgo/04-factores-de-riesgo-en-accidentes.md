@@ -1,6 +1,6 @@
 # Factores de Riesgo que Intervienen en los Accidentes de Tránsito
 
-Como hemos ido aprendiendo, cuando conducimos, en cualquier momento podemos enfrentar condiciones inesperadas que se transformen en riesgo para nuestra seguridad vial, para la de los demás ocupantes del vehículo y para la de las otras personas presentes en el sistema vial. Por ello, siempre será fundamental, para evitar los principales riesgos en seguridad vial mientras conducimos, poner la máxima atención al volante, no distraernos y adecuar nuestra velocidad a lo que indica la señalización, siempre teniendo presente las condiciones del clima y de la vía.
+Como hemos ido aprendiendo, cuando conducimos, en cualquier momento podemos enfrentar condiciones inesperadas que se transformen en riesgo para nuestra seguridad vial, para la de los demás ocupantes del vehículo y para la de las otras personas presentes en el sistema vial. Por ello, <Keep>siempre será fundamental, para evitar los principales riesgos en seguridad vial mientras conducimos, poner la máxima atención al volante, no distraernos y adecuar nuestra velocidad a lo que indica la señalización, siempre teniendo presente las condiciones del clima y de la vía.</Keep>
 
 ## La Vía y su Entorno
 
@@ -8,18 +8,18 @@ Como hemos ido aprendiendo, cuando conducimos, en cualquier momento podemos enfr
 
 **Factores de riesgo en la vía**
 
-- **El camino impredecible:** Conducir requiere siempre la máxima atención. Mantener los ojos en la carretera y adecuar la velocidad según las señales, es esencial para evitar accidentes.
-- **La vía y su entorno:** Cada carretera tiene una velocidad máxima permitida, pensada para que el viaje sea seguro. A veces puede parecer que se puede ir más rápido, pero hacerlo es exponerse al riesgo de no poder reaccionar ante imprevistos.
-- **Peligros en la vía:** En las carreteras, puede encontrarse con huecos, baches, o incluso objetos caídos como rocas, ramas o restos de vehículos. Mantenga siempre su atención en el camino.
-- **Espacios urbanos y centros poblados:** Al circular por centros poblados, reduzca su velocidad y mantenga su atención a la presencia de ciclistas y personas, en especial menores de edad que pueden aparecer de repente en la vía.
-- **Peligros en carreteras rurales:** Fuera de las áreas pobladas, sobre todo en zonas rurales, es común la presencia de peatones, ciclistas y animales de granja o incluso animales silvestres. Esté siempre alerta para evitar accidentes.
-- **La importancia de la atención constante:** La clave para evitar accidentes está en mantener la atención constante y respetar la velocidad adecuada. Su seguridad y la de los demás dependen de ello.
+- <Keep>**El camino impredecible:** Conducir requiere siempre la máxima atención.</Keep> Mantener los ojos en la carretera y adecuar la velocidad según las señales, es esencial para evitar accidentes.
+- <Keep>**La vía y su entorno:** Cada carretera tiene una velocidad máxima permitida, pensada para que el viaje sea seguro.</Keep> A veces puede parecer que se puede ir más rápido, pero hacerlo es exponerse al riesgo de no poder reaccionar ante imprevistos.
+- <Keep>**Peligros en la vía:** En las carreteras, puede encontrarse con huecos, baches, o incluso objetos caídos como rocas, ramas o restos de vehículos.</Keep> Mantenga siempre su atención en el camino.
+- <Keep>**Espacios urbanos y centros poblados:** Al circular por centros poblados, reduzca su velocidad y mantenga su atención a la presencia de ciclistas y personas, en especial menores de edad</Keep> que pueden aparecer de repente en la vía<Keep>.</Keep>
+- <Keep>**Peligros en carreteras rurales:** Fuera de las áreas pobladas, sobre todo en zonas rurales, es común la presencia de peatones, ciclistas y animales de granja o incluso animales silvestres.</Keep> Esté siempre alerta para evitar accidentes.
+- <Keep>**La importancia de la atención constante:** La clave para evitar accidentes está en mantener la atención constante y respetar la velocidad adecuada.</Keep> Su seguridad y la de los demás dependen de ello.
 
 **¡La vida vale! Conduzca cuidadosamente**
 
 ## La Conducción en Condiciones Ambientales Adversas
 
-Costa Rica, como un país subtropical, tiene dos condiciones climáticas: la época seca y la época lluviosa, las cuales varían en tiempo y en duración cada año y según la región del país: suelen ser en meses diferentes en la zona Caribe que en la costa Pacífica o el Valle Central. Cada una de estas dos estaciones, genera condiciones climáticas especiales que influencian la manera en que conducimos y nos exponen a riesgos y a exigencias diferentes.
+<Keep>Costa Rica, como un país subtropical, tiene dos condiciones climáticas: la época seca y la época lluviosa</Keep>, las cuales varían en tiempo y en duración cada año y según la región del país: suelen ser en meses diferentes en la zona Caribe que en la costa Pacífica o el Valle Central<Keep>.</Keep> Cada una de estas dos estaciones, genera condiciones climáticas especiales que influencian la manera en que conducimos y nos exponen a riesgos y a exigencias diferentes.
 
 **Condiciones adversas en la vía**
 
@@ -35,17 +35,17 @@ Costa Rica, como un país subtropical, tiene dos condiciones climáticas: la ép
 
 ## El Vehículo y su Carga
 
-Cuando conduce, es importante que tenga en cuenta el peligro de llevar objetos sueltos en los asientos, incluso si son pequeños y parecen inofensivos. Tanto en trayectos largos como cortos, debe guardar el equipaje y los objetos pequeños en el maletero, colocándolos de forma ordenada.
+Cuando conduce, es importante que tenga en cuenta el peligro de llevar objetos sueltos en los asientos, incluso si son pequeños y parecen inofensivos. <Keep>Tanto en trayectos largos como cortos, debe guardar el equipaje y los objetos pequeños en el maletero, colocándolos de forma ordenada.</Keep>
 
-Si ignora estas recomendaciones, la seguridad de los ocupantes se reduce considerablemente, en especial en caso de una frenada brusca o de un accidente. Aunque es común dejar objetos sueltos dentro del vehículo, debe recordar que, en caso de colisión, estos pueden aumentar su peso hasta 50 veces, convirtiéndose en un peligro.
+Si ignora estas recomendaciones, la seguridad de los ocupantes se reduce considerablemente, en especial en caso de una frenada brusca o de un accidente. <Keep>Aunque es común dejar objetos sueltos dentro del vehículo, debe recordar que, en caso de colisión, estos pueden aumentar su peso hasta 50 veces, convirtiéndose en un peligro.</Keep>
 
 > [Imagen]
 
 **Riesgos de llevar objetos sueltos en los asientos**
 
-- **Mayor riesgo en frenadas:** Si el vehículo lleva peso extra, necesitarás más metros para detenerlo en una frenada brusca.
-- **Lesiones en caso de accidente:** Los objetos pequeños sueltos pueden golpearte y causar heridas graves durante una colisión.
-- **Reducción de la visibilidad:** Los objetos en la parte trasera pueden bloquear tu campo de visión hacia atrás.
+- <Keep>**Mayor riesgo en frenadas:** Si el vehículo lleva peso extra, necesitarás más metros para detenerlo en una frenada brusca.</Keep>
+- <Keep>**Lesiones en caso de accidente:** Los objetos pequeños sueltos pueden golpearte y causar heridas graves durante una colisión.</Keep>
+- <Keep>**Reducción de la visibilidad:** Los objetos en la parte trasera pueden bloquear tu campo de visión hacia atrás.</Keep>
 
 ## Actividad de aprendizaje 12
 
