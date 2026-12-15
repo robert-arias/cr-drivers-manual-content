@@ -1,0 +1,22 @@
+# Tipos de Conductor
+
+<Keep>El conductor es todo aquel que conduce o maneja algún vehículo, sea de combustible, eléctrico o híbrido, incluso una bicicleta.</Keep> Es el responsable de lo que ocurre con el vehículo que conduce y quien debe responder ante cualquier infracción a la ley de tránsito vigente, en su calidad de persona conductora de vehículo. La lay de tránsito establece la existencia de diferentes tipos de conductores para definir las responsabilidades de estos.
+
+### 1. Conductor Novato
+
+Según la ley de tránsito vigente, el conductor novato es toda persona que adquiera por primera vez su licencia de conducir y que no sobrepase los tres años de haberla obtenido. Aplica tanto para licencias tipo A, B1 y D en sus primeros 3 años.
+
+### 2. Conductor Profesional
+
+Según la misma ley, es toda persona cuya actividad laboral principal sea la conducción de vehículos a motor dedicados al transporte de mercancías o de
+personas y que haya sido acreditada con una licencia tipo B-3, B-4, C, D o E.
+
+También será conductor profesional, aquel que haya sido acreditado con su licencia tipo A-2, A-3, B-1 o B-2, y que _haya solicitado, al momento de su expedición, el agregado P (profesional)_.
+
+### 3. Conductor No Tipificado en la Ley (conductor común)
+
+Todo aquel que renueve su licencia, es decir, con más de 3 años de haberla obtenido, y no sea profesional. Acreditado con la licencia A, B1, B2.
+
+### 4 Conductor No Acreditado
+
+Aquella persona que no esta debidamente inscrita como conductor, o sea no cuenta con el tipo de licencia de conducir correspondiente para el vehículo que utiliza.

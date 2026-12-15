@@ -1,0 +1,3 @@
+# Generalidades de las Leyes Vigentes en Materia de Movilidad y Seguridad Vial
+
+seguridad ¿Movilidad 2, ep vial a ¿2eale: personas = VOS %, Y vlicencia MENCION A Eo GS penales=: AN multas Y conductoras infracciones gentes ¿Qué le llama la atención en los conceptos de la nube de palabras anterior? Como observó, la palabra que más se destaca es LEY. Eso =s debido a que el resto de los términos se relacionan con “sa palabra, pues justamente ese es el terna central con el Gus trabajaremos en este capítulo. rn Costa Rica, hasta hace pocos años contábamos solamente con la Ley de Tránsito por Vías Públicas Terrestres y Seguridad Vial, pero dado que el sistema vial se ha amPliado y se ha vuelto más complejo, fueron creudas leyes “omplementanas:
