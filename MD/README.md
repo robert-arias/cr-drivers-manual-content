@@ -47,7 +47,7 @@ esquema de contenidos del capítulo) y termina con `…-palabras-clave-y-autoeva
 (glosario del capítulo y su ejercicio de autoevaluación).
 
 `preguntas/` tiene las preguntas de práctica: un archivo `<carpeta-del-capítulo>.json` por
-capítulo, en el formato que usa `car-theory-fe`. El campo `src` de cada pregunta es el título
+capítulo, en el formato que usa `cr-drivers-manual-web`. El campo `src` de cada pregunta es el título
 de la sección de donde sale la respuesta, tal como lo muestra el sitio (sin lo marcado con
 `<Ignore>`).
 
@@ -64,7 +64,7 @@ de la sección de donde sale la respuesta, tal como lo muestra el sitio (sin lo 
 
 ### Etiquetas para el sitio
 
-El texto del libro queda intacto; estas etiquetas solo indican a `car-theory-fe` qué hacer con
+El texto del libro queda intacto; estas etiquetas solo indican a [`cr-drivers-manual-web`](https://github.com/robert-arias/cr-drivers-manual-web) qué hacer con
 él al importarlo (`npm run content:import` en ese repositorio).
 
 - `<Keep>…</Keep>` marca lo esencial: es lo que queda visible en el modo **Resumen**.
