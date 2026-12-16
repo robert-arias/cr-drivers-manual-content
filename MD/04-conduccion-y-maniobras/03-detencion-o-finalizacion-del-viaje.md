@@ -1,6 +1,6 @@
 # Detención o Finalización del Viaje
 
-## 1. Maniobras de Parar o Detenerse
+## <Ignore>1. </Ignore>Maniobras de Parar o Detenerse
 
 En medio de cualquier tipo de viaje, es posible que tengamos la necesidad de detenernos. <Keep>En todo caso, todo viaje termina con la detención del vehículo y su estacionamiento. Estas maniobras deben hacerse de manera segura y correcta</Keep>, en especial, si el estacionamiento y/o la parada es sobre la vía pública<Keep>.</Keep>
 
@@ -28,7 +28,7 @@ En medio de cualquier tipo de viaje, es posible que tengamos la necesidad de det
 
 ---
 
-## 2. Maniobras y Formas de Estacionar
+## <Ignore>2. </Ignore>Maniobras y Formas de Estacionar
 
 <Keep>Estacionar significa dejar de conducir y salir del vehículo</Keep>, este es el final de un viaje, ya sea largo o corto<Keep>. Hay dos formas de estacionar: hacia adelante o en reversa. El tipo de estacionamiento dependerá del espacio disponible, el cual puede ser paralelo a la calle, en diagonal (en batería), o perpendicular. En cualquier caso, puede elegir entre estacionar de frente o en reversa, excepto en espacios diagonales donde solo se puede de frente.</Keep> La decisión dependerá de las condiciones del lugar, las normas y la seguridad suya y la de los demás.
 
@@ -50,7 +50,7 @@ Tipos de estacionamiento según su espacio:
 
 ---
 
-## 3. Estacionar Hacia el Frente en un Espacio Vertical o Perpendicular
+## <Ignore>3. </Ignore>Estacionar Hacia el Frente en un Espacio Vertical o Perpendicular
 
 Hay una serie de recomendaciones que se deben de tomar en cuenta para realizar un estacionamiento hacia el frente en un espacio vertical o perpendicular.
 
@@ -75,7 +75,7 @@ Hay una serie de recomendaciones que se deben de tomar en cuenta para realizar u
 
 ---
 
-## 4. Estacionar Hacia Atrás o en Reversa
+## <Ignore>4. </Ignore>Estacionar Hacia Atrás o en Reversa
 
 > *"Nosotros, como seres humanos no estamos genéticamente programados para ir hacia atrás, por lo que usar la reversa es en general muy difícil cuando estás aprendiendo a conducir"*
 >
@@ -112,7 +112,7 @@ Dependiendo del espacio para estacionarse, es necesario poner atención a una se
 
 ---
 
-## 5. Señales que Regulan la Parada y el Estacionamiento
+## <Ignore>5. </Ignore>Señales que Regulan la Parada y el Estacionamiento
 
 En muchas carreteras, tanto nacionales como cantonales, especialmente dentro de las ciudades, los espacios autorizados y no autorizados para estacionar suelen estar muy bien señalizados.
 
@@ -120,7 +120,7 @@ En muchas carreteras, tanto nacionales como cantonales, especialmente dentro de 
 
 Además, los espacios para estacionar pueden cambiar en cuanto a su prohibición o autorización, según fechas y eventos especiales. <Keep>Recuerde que estacionar en una zona prohibida puede resultar en multas y, en algunos casos, en el retiro de las placas de su vehículo.</Keep>
 
-## 6. Lugares Prohibidos para Estacionar
+## <Ignore>6. </Ignore>Lugares Prohibidos para Estacionar
 
 > [Imagen]
 >
@@ -152,7 +152,7 @@ Además, los espacios para estacionar pueden cambiar en cuanto a su prohibición
 
 ---
 
-## 7. Lugares Específicamente Destinados al estacionamiento
+## <Ignore>7. </Ignore>Lugares Específicamente Destinados al estacionamiento
 
 > [Imagen]
 

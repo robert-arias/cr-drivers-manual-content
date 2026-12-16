@@ -1,6 +1,6 @@
 # La Conducción en la Vía
 
-## 1. Maniobra de Adelantamiento
+## <Ignore>1. </Ignore>Maniobra de Adelantamiento
 
 <Keep>Rebasar o adelantar a otro vehículo es una maniobra arriesgada al conducir.</Keep> Implica varios momentos y acciones que deben hacerse con seguridad, ya que un error puede causar colisiones graves. A continuación, se describen las condiciones y las estrategias clave: antes, durante y después de un adelantamiento seguro.
 
@@ -101,7 +101,7 @@ No olvide también estas recomendaciones al realizar este tipo de adelantamiento
 
 <Keep>Si no puede esquivar el obstáculo de inmediato, deténgase y encienda las luces de emergencia para advertir a los vehículos detrás de usted.</Keep> Retome la maniobra cuando sea seguro hacerlo.
 
-## 2. Cambio de Sentido de Circulación y Marcha Atrás (Reversa)
+## <Ignore>2. </Ignore>Cambio de Sentido de Circulación y Marcha Atrás (Reversa)
 
 Hay dos maniobras especiales que en algunas ocasiones debemos implementar mientras conducimos, a saber, el cambio del sentido de circulación y circular en reversa.
 
@@ -139,7 +139,7 @@ Considere para esta maniobra, los siguientes aspectos:
 - <Keep>La marcha atrás solo está permitida en tramos cortos, no mayores a 50 metros.</Keep>
 - <Keep>La infracción a esta regla conlleva una multa categoría D.</Keep>
 
-## 3. Frenado Seguro
+## <Ignore>3. </Ignore>Frenado Seguro
 
 <Keep>Durante la conducción de un vehículo, la maniobra más importante y también la de mayor riesgo es la de frenar, entendiendo que frenar significa una acción que busca disminuir la velocidad y/o detener el vehículo por completo accionando el pedal del freno.</Keep>
 
@@ -213,6 +213,8 @@ Según las condiciones de la vía, o del entorno vial, las circunstancias pueden
 - <Keep>**b.** Si ingresa a la curva a mayor velocidad, evite frenar a fondo, especialmente en curvas pronunciadas, para no perder el control y evitar un derrape</Keep>, el cual podría provocar accidentes graves, invadir el carril contrario o salirse de la carretera<Keep>.</Keep>
 - <Keep>**c.** Mantenga una velocidad que le permita frenar de manera controlada.</Keep>
 
+<Ignore>
+
 ## Actividad de aprendizaje 10
 
 \* Respuestas al final de los capítulos.
@@ -261,7 +263,9 @@ Según las condiciones de la vía, o del entorno vial, las circunstancias pueden
 
 **Reflexione sobre cómo cada uno de estos errores puede afectar su seguridad y la de las demás personas en la carretera. Practicar la identificación y corrección de errores es fundamental para convertirse en un conductor más responsable y consciente.**
 
-## 4. Intersecciones
+</Ignore>
+
+## <Ignore>4. </Ignore>Intersecciones
 
 <Keep>Es el lugar donde se encuentran dos o más caminos o carreteras. Una de ellas es la principal y la otra es secundaria. En estas intersecciones, siempre tiene prioridad la persona que circula por la vía principal</Keep>, pero debe prestar atención a las señales y a los semáforos que indican quién debe pasar primero<Keep>.</Keep>
 
@@ -337,7 +341,7 @@ Es esencial que respete las señales de tránsito para evitar accidentes, lesion
 
 <Keep>En algunas, especialmente donde hay pasos para peatones, ciclistas o trenes, puede haber semáforos intermitentes con luz amarilla o roja, para advertir a las personas conductoras que deben reducir la velocidad y estar más atentas</Keep>, dado que hay usuarios más vulnerables<Keep>.</Keep>
 
-## 5. Rotonda
+## <Ignore>5. </Ignore>Rotonda
 
 <Keep>Es una intersección donde varias vías se encuentran alrededor de un círculo con una isla en el centro. Sirve para dirigir el tránsito de manera más ordenada y segura</Keep>, especialmente en zonas con mucho tránsito, pues obliga a los vehículos a reducir la velocidad.
 
@@ -379,7 +383,7 @@ Es esencial que respete las señales de tránsito para evitar accidentes, lesion
 
 <Keep>**Recuerde:** Los vehículos de emergencia siempre tienen prioridad, en cualquier intersección o rotonda.</Keep>
 
-## 6. Circulación por Puentes y Túneles
+## <Ignore>6. </Ignore>Circulación por Puentes y Túneles
 
 > [Imagen]
 
@@ -397,7 +401,7 @@ Es esencial que respete las señales de tránsito para evitar accidentes, lesion
 
 La alta velocidad en estos lugares aumenta el riesgo de accidentes. <Keep>Si su vehículo está varado, las personas del mismo deben mantenerse alejadas y usar un chaleco reflectante para ser visibles</Keep>, especialmente de noche o con poca luz<Keep>. En túneles, permanezca dentro del vehículo a menos que sea peligroso.</Keep>
 
-## 7. Conducción Nocturna
+## <Ignore>7. </Ignore>Conducción Nocturna
 
 <Keep>Las horas de poca luz, especialmente durante la noche, son las más complicadas y peligrosas para usted al conducir.</Keep> En la oscuridad, resulta más difícil ver peatones, ciclistas, obstáculos en la carretera y otros peligros. Esto dificulta la aplicación de maniobras seguras, como reducir la velocidad o evitar un obstáculo.
 
@@ -437,7 +441,7 @@ La razón principal es que su vista depende de la luz: cuanto menos hay, menos p
 
 > [Imagen]
 
-## 8. La Conducción en Carreteras de Velocidad (Autopistas)
+## <Ignore>8. </Ignore>La Conducción en Carreteras de Velocidad (Autopistas)
 
 <Keep>En Costa Rica no tenemos autopistas como en otros países, pero sí hay muchas carreteras donde se puede circular a más de 80 km/h. Estas son consideradas carreteras de velocidad</Keep> y por eso es importante seguir algunas recomendaciones para conducir de manera segura en ellas<Keep>.</Keep>
 
@@ -469,7 +473,7 @@ La razón principal es que su vista depende de la luz: cuanto menos hay, menos p
 
 ---
 
-## 9. Puestos de Control o de Peaje
+## <Ignore>9. </Ignore>Puestos de Control o de Peaje
 
 Algunas carreteras de velocidad tienen puestos de control policial y/o de peajes.
 
@@ -492,7 +496,7 @@ Algunas carreteras de velocidad tienen puestos de control policial y/o de peajes
 - <Keep>**b.** Siga las instrucciones de las autoridades de forma exacta.</Keep>
 - <Keep>**c.** Si le piden detenerse, encienda las luces de emergencia y tenga a mano toda la documentación necesaria del vehículo y la suya</Keep> para facilitar el proceso y continuar su viaje rápidamente<Keep>.</Keep>
 
-## 10. Utilización del Carril de Aceleración
+## <Ignore>10. </Ignore>Utilización del Carril de Aceleración
 
 > [Imagen]
 
@@ -500,19 +504,19 @@ Algunas carreteras de velocidad tienen puestos de control policial y/o de peajes
 
 <Keep>Este carril es útil para que usted pueda acelerar hasta la velocidad máxima antes de entrar a la autopista.</Keep> De esta forma, no obligará a los demás vehículos a frenar o a disminuir su velocidad. <Keep>Por eso, cuando esté en un carril de aceleración, debe permanecer en él hasta que sea seguro incorporarse al flujo de tránsito normal.</Keep>
 
-## 11. Utilización de Carriles Dentro de la Autopista
+## <Ignore>11. </Ignore>Utilización de Carriles Dentro de la Autopista
 
 <Keep>En carreteras de velocidad con más de dos carriles por sentido de circulación, siempre debemos mantenernos en el carril derecho o externo. El carril izquierdo o interno solo se debe utilizar para adelantar, siguiendo las mismas técnicas señaladas en el apartado correspondiente.</Keep>
 
 > [Imagen]
 
-## 12. Utilización del Espaldón
+## <Ignore>12. </Ignore>Utilización del Espaldón
 
 <Keep>En una carretera de velocidad, solo debe usar el espaldón para detenerse en caso de emergencia. Cuando lo haga, encienda las luces de emergencia para indicar su maniobra.</Keep> Procure detenerse con suficiente antelación para evitar un choque con los vehículos que vienen detrás suyo. <Keep>Además, mantenga las luces encendidas mientras esté estacionado.</Keep>
 
 > [Imagen]
 
-## 13. Acerca de las Velocidades Máximas, Mínimas y Reducción de Velocidad
+## <Ignore>13. </Ignore>Acerca de las Velocidades Máximas, Mínimas y Reducción de Velocidad
 
 Conocer y seguir las normas de velocidad en las autopistas es crucial para la seguridad. A continuación, se detallan las velocidades máximas y mínimas permitidas, así como recomendaciones para reducir la velocidad de forma segura.
 
@@ -537,6 +541,8 @@ Conocer y seguir las normas de velocidad en las autopistas es crucial para la se
 - <Keep>Si necesita bajar la velocidad o detenerse, encienda las luces de emergencia.</Keep>
 
 <Keep>En condiciones normales, por ejemplo, cuando se está cerca de una intersección</Keep>, por la cual se saldrá a una carretera de velocidad<Keep>, hay que disminuir la velocidad desde mucho antes y de manera paulatina, indicando con el direccional la intención de tomar la siguiente desviación.</Keep>
+
+<Ignore>
 
 ## Actividad de aprendizaje 11
 
@@ -569,7 +575,9 @@ Finalmente, llega a un **túnel**. Sabe que la visibilidad puede ser un problema
 7. Describa cómo actuó al entrar en el túnel y por qué es necesario encender las luces.
 8. Al finalizar su viaje, ¿qué reflexiones tiene sobre las reglas de conducción, y cómo estas afectan su experiencia al conducir?
 
-## 14. La Parada y el Estacionamiento
+</Ignore>
+
+## <Ignore>14. </Ignore>La Parada y el Estacionamiento
 
 > [Imagen]
 
@@ -590,13 +598,13 @@ Finalmente, llega a un **túnel**. Sabe que la visibilidad puede ser un problema
 > - Colóquese el chaleco
 > - 50 m
 
-## 15. La Salida de una Carretera de Velocidad
+## <Ignore>15. </Ignore>La Salida de una Carretera de Velocidad
 
 > [Imagen]
 
 <Keep>Cuando esté cerca de una intersección donde saldrá de la autopista, recuerde anunciar su maniobra con el direccional adecuado y con suficiente anticipación. Disminuya la velocidad de manera gradual</Keep> hasta alcanzar una velocidad segura para hacer el giro o para ingresar a una calle lateral, evitando frenar de forma brusca<Keep>.</Keep>
 
-## 16. Circulación en Vías Congestionadas (Presas)
+## <Ignore>16. </Ignore>Circulación en Vías Congestionadas (Presas)
 
 > [Imagen]
 
@@ -629,7 +637,7 @@ Es por ello que, cuando estamos en una vía muy congestionada, se recomienda seg
 
 ---
 
-## 17. Distancia Segura entre Vehículos: Frontal y Lateral
+## <Ignore>17. </Ignore>Distancia Segura entre Vehículos: Frontal y Lateral
 
 <Keep>La distancia segura es el espacio que se debe dejar con el vehículo que circula al frente para evitar colisionar con él (en caso de frenado de emergencia), teniendo en cuenta: el tiempo de reacción del conductor, la velocidad de circulación, la adherencia de los neumáticos con la superficie de rodamiento y la capacidad de frenado del vehículo.</Keep>
 
@@ -649,7 +657,7 @@ Es por ello que, cuando estamos en una vía muy congestionada, se recomienda seg
 
 <Keep>En vías estrechas, siempre circule a baja velocidad. Si se aproxima un vehículo en sentido contrario, tome medidas para garantizar la distancia lateral segura. Si es necesario, detenga su vehículo al costado de la carretera y ceda el paso.</Keep>
 
-## 18. Atención y Percepción del Entorno y Riesgos Potenciales
+## <Ignore>18. </Ignore>Atención y Percepción del Entorno y Riesgos Potenciales
 
 > [Imagen]
 

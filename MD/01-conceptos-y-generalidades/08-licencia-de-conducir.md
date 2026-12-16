@@ -189,7 +189,7 @@ El Estado emite una licencia, la cual es un permiso que faculta a una persona a 
 
 <Keep>Si las personas incumplen las normas y tienen comportamientos riesgosos en carretera, las autoridades están facultadas para aplicar multas que además pueden acumular puntos y suspender su licencia de conducir.</Keep>
 
-### 1. Acumulación de Puntos
+### <Ignore>1. </Ignore>Acumulación de Puntos
 
 <Keep>Consiste en la acumulación de puntos en función de las infracciones cometidas, como mecanismo de control o medidas correctivas para enmendar el comportamiento</Keep> y fomentar las conductas que fortalezcan la seguridad vial<Keep>.</Keep>
 
@@ -209,7 +209,7 @@ El Estado emite una licencia, la cual es un permiso que faculta a una persona a 
 
 ---
 
-### 2. Suspensión de la Licencia de Conducción
+### <Ignore>2. </Ignore>Suspensión de la Licencia de Conducción
 
 <Keep>Si se acumula la totalidad de los puntos, esto afectará la validez de todas las licencias que posea y no estará facultado para conducir durante doce meses, pero podrá reducir este plazo a seis meses si demuestra de manera fehaciente y por medios idóneos ante el COSEVI, que laboralmente depende de la conducción de vehículos automotores como subsistencia. Así mismo si es la primera suspensión, podrá solicitar a Cosevi la reducción del plazo de suspensión mediante el cumplimiento de horas de trabajo comunitario.</Keep>
 
@@ -237,7 +237,7 @@ Nota de atención para la conducción segura:
 
 ---
 
-### 3. Restricción
+### <Ignore>3. </Ignore>Restricción
 
 <Keep>Quien acumule 5 puntos o más sin la suspensión, debe realizar trabajo comunal o un curso para renovar su licencia, ya que la acumulación parcial establece una restricción al momento de renovarla.</Keep> El sistema de puntos funciona de la siguiente forma:
 
@@ -339,6 +339,8 @@ Hay reglas y normas establecidas en la ley de tránsito que indican:
 
 <Keep>El incumplimiento de dichas normas conlleva la aplicación de multas.</Keep>
 
+<Ignore>
+
 ## Actividad de aprendizaje 3
 
 \* Respuestas al final de los capítulos.
@@ -356,3 +358,5 @@ Unos meses después, María fue detenida en un control rutinario de tránsito. E
 1. ¿Cuáles documentos y distintivos le solicitaron a María?
 2. ¿Cuáles requisitos incumplió María con respecto a su vehículo y a su documentación personal?
 3. ¿Qué recomendaciones le daría a María para ponerse al día con los requisitos para poder circular legalmente con su camioneta?
+
+</Ignore>

@@ -18,7 +18,7 @@
 
 Otro elemento que se utiliza en vehículos de alta gama es como complemento de los espejos son las cámaras de alta definición que apoyan a la conducción de manera activa o bajo ciertas condiciones de manejo. Algunas cuentan con un sistema operativo que brinda soporte ante circunstancias de deslumbramiento y maniobras de entrada o salida a vías.
 
-### 1. Tipos de Espejos Retrovisores y/o Cámaras Retrovisores y su Uso
+### <Ignore>1. </Ignore>Tipos de Espejos Retrovisores y/o Cámaras Retrovisores y su Uso
 
 **Dispositivos retrovisores**
 
@@ -72,13 +72,13 @@ Otro elemento que se utiliza en vehículos de alta gama es como complemento de l
 - <Keep>Equipadas con un sistema que reduce el deslumbramiento de otros vehículos.</Keep>
 - Asisten durante maniobras de adelantamiento y en la entrada/salida a vías.
 
-### 2. Ajuste de los Espejos Retrovisores
+### <Ignore>2. </Ignore>Ajuste de los Espejos Retrovisores
 
 <Keep>Los espejos retrovisores y las cámaras laterales siempre deben ajustarse antes de iniciar el viaje, verificando también su buen funcionamiento. El ángulo de visión debe estar adecuado a la altura de la persona que conduce.</Keep>
 
 <Keep>Es importante recalcar que estos espejos son para asistir a la persona que conduce</Keep> durante la conducción, por lo que <Keep>no deben manipularse para conveniencia del copiloto u otros ocupantes del vehículo</Keep> y solo deben manipularse por ellos cuando la persona que conduce lo solicite y siempre a conveniencia de la conducción segura<Keep>.</Keep>
 
-### 3. El Ángulo Muerto (Punto Ciego)
+### <Ignore>3. </Ignore>El Ángulo Muerto (Punto Ciego)
 
 A continuación, encontrará una serie de preguntas y respuestas clave sobre los puntos ciegos en los vehículos. Estos puntos, aunque no siempre visibles desde el puesto de conducción, pueden representar un riesgo significativo en la carretera. Conocer su ubicación, las estrategias para reducirlos y las tecnologías actuales que ayudan a minimizarlos puede ser fundamental para una conducción más segura y consciente.
 
@@ -119,6 +119,8 @@ A continuación, encontrará una serie de preguntas y respuestas clave sobre los
 
 <Keep>No, los puntos ciegos solo pueden reducirse, no eliminarse completamente.</Keep> Por eso, la precaución y la atención en carretera son siempre responsabilidad de la persona conductora, ya que el exceso de confianza puede llevar a siniestros.
 
+<Ignore>
+
 ## Actividad de aprendizaje 7
 
 \* Respuestas al final de los capítulos.
@@ -137,3 +139,5 @@ A continuación, encontrará una serie de preguntas y respuestas clave sobre los
 | Dispositivo móvil sujeto sobre el parabrisas que se utiliza para evitar el deslumbramiento por los rayos del sol. | |
 | Permiten ampliar la visibilidad lateral, facilitando detectar un vehículo al hacer la salida o en intersecciones donde la visibilidad no es óptima. | |
 | Esta cámara se activa al poner la marcha de reversa y asiste al conductor en maniobras de aparcamiento, ofreciendo un apoyo visual y sonoro. | |
+
+</Ignore>

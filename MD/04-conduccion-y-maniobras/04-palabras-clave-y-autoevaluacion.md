@@ -1,3 +1,5 @@
+<Ignore>
+
 # Palabras Clave y Ejercicio de Autoevaluación
 
 ## Palabras clave
@@ -139,3 +141,5 @@
 | Estacionar en diagonal. | ( ) | 3. Se realiza desde una distancia lateral de al menos 3 metros de otros vehículos. |
 | Señalización al estacionar. | ( ) | 4. Consiste en ubicar el vehículo a un mínimo de 60 cm de cada extremo del espacio. |
 | Espacios prohibidos para estacionar. | ( ) | 5. Incluye lugares como frente a entradas de centros educativos y a menos de 5 metros de un hidrante. |
+
+</Ignore>

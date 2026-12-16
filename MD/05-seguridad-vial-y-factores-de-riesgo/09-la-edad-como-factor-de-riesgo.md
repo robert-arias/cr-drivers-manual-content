@@ -2,7 +2,7 @@
 
 <Keep>El riesgo de sufrir un accidente es mucho más alto en jóvenes, debido al proceso de maduración y a la búsqueda de identidad.</Keep> <Keep>Además, perciben en menor medida el riesgo, suelen tener poca experiencia y sobrevaloran su capacidad de reacción al volante.</Keep>
 
-## 1. Factores de Riesgo Asociados a la Edad que Ponen a los Conductores Adolescentes en Riesgo
+## <Ignore>1. </Ignore>Factores de Riesgo Asociados a la Edad que Ponen a los Conductores Adolescentes en Riesgo
 
 > [Imagen]
 
@@ -27,7 +27,7 @@
 - <Keep>Uso y abuso de alcohol y otras drogas ilícitas.</Keep>
 - <Keep>Vulnerables a las incitaciones y estímulos.</Keep>
 
-## 2. La Vejez como Factor de Riesgo Potencial
+## <Ignore>2. </Ignore>La Vejez como Factor de Riesgo Potencial
 
 <Keep>A medida que se envejece, las capacidades necesarias para conducir de manera segura pueden verse afectadas sin que se perciba claramente.</Keep> Sin embargo, es común confiar en la experiencia para compensar estos cambios. ¿Cómo influye el envejecimiento en su conducción y qué riesgos enfrenta al subestimar estos efectos?
 
@@ -88,6 +88,8 @@
 - Necesidad de más tiempo para reaccionar ante situaciones peligrosas.
 - Más tiempo para: Identificar el peligro; activar los frenos y realizar maniobras.
 - Menor percepción del entorno y de otros usuarios en la vía.
+
+<Ignore>
 
 ## Actividad de aprendizaje 13
 
@@ -190,3 +192,5 @@ ______________________________
 **Aquí anote sus conclusiones en relación con el tema estudiado:**
 
 ______________________________
+
+</Ignore>

@@ -12,7 +12,7 @@ Se profundizará en cada uno de ellos, con el fin de comprender sus característ
 
 ## Previo al Abordaje y la Preparación del Viaje
 
-### 1. Primeros Pasos al Abordar un Vehículo
+### <Ignore>1. </Ignore>Primeros Pasos al Abordar un Vehículo
 
 <Keep>Antes de abordar su automóvil, revise y asegúrese de lo siguiente:</Keep>
 
@@ -86,7 +86,7 @@ En los carros manuales, los pedales de freno, de acelerador y de embrague pueden
 
 <Keep>Mantener ambas manos en el volante en la posición: "diez horas con diez minutos" (10:10), para un control seguro del vehículo durante la conducción</Keep>, lo cual permitirá realizar las maniobras necesarias con comodidad<Keep>.</Keep>
 
-### 2. Arranque y Salida
+### <Ignore>2. </Ignore>Arranque y Salida
 
 <Keep>Ya verificadas todas las condiciones previas y que usted se ha asegurado de que el cinturón de seguridad está abrochado y de que no hay obstáculos cerca del vehículo, puede arrancar el motor.</Keep> Para hacerlo, gire la llave hacia arriba hasta que el motor encienda. En la mayoría de los autos, basta con girar la llave y soltarla después de uno o dos segundos. En los vehículos más modernos, use el botón de arranque, que funciona al acercar el llavero electrónico y presionar el botón durante uno o dos segundos.
 
@@ -131,6 +131,8 @@ Cuando necesite salir en una pendiente, ya sea hacia arriba o hacia abajo, es im
 > [Imagen]
 
 <Keep>Asegúrese de ingresar al flujo vehicular sin que los demás vehículos tengan que frenar bruscamente.</Keep> <Keep>Una vez dentro, ajuste su velocidad a la de los demás vehículos</Keep> para evitar que tengan que hacer maniobras riesgosas debido a su acción<Keep>.</Keep>
+
+<Ignore>
 
 ## Actividad de aprendizaje 9
 
@@ -181,3 +183,5 @@ Cuando necesite salir en una pendiente, ya sea hacia arriba o hacia abajo, es im
    *Lo que aprendí:*
 
    *¿De qué me sirve esto para mi conducción?*
+
+</Ignore>

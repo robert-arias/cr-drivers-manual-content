@@ -14,7 +14,7 @@ Además, las señales de tránsito funcionan como un sistema de comunicación, a
 
 Estas señales son muchas, por ello se agrupan según sus funciones particulares y los mensajes que transmiten.
 
-### 1. Señales de Reglamentación
+### <Ignore>1. </Ignore>Señales de Reglamentación
 
 <Keep>Indican las obligaciones, las prohibiciones o las normativas que se debe seguir. En su mayoría de forma rectangular, de fondo blanco, con símbolos y letras color negro y círculo rojo que rodea el símbolo En caso de indicar prohibición, al círculo lo cruza una barra. Excepciones: la señal de ALTO que es octogonal con letras blancas y la señal de CEDA EL PASO es triangular, algunas señales no tienen el color rojo y la señal de discapacidad es color azul con el pictograma en color blanco.</Keep>
 
@@ -52,7 +52,7 @@ Estas señales son muchas, por ello se agrupan según sus funciones particulares
 - <Keep>DOBLE VIA ADELANTE</Keep>
 - <Keep>CEDA A CICLISTAS</Keep>
 
-### 2. Señales de Prevención
+### <Ignore>2. </Ignore>Señales de Prevención
 
 <Keep>Advierten al usuario la existencia de un real o potencial peligro u obstáculo. En su mayoría de forma cuadrada, fondo amarillo y leyenda o símbolo negro. Sin embargo, si se refieren a peligros por obras en la vía, el color del fondo es naranja y su colocación es temporal.</Keep>
 
@@ -86,7 +86,7 @@ Estas señales son muchas, por ello se agrupan según sus funciones particulares
 - <Keep>Barril</Keep>
 - <Keep>Cono</Keep>
 
-### 3. Señales de Información
+### <Ignore>3. </Ignore>Señales de Información
 
 <Keep>Nos orientan o informan durante el recorrido por la vía</Keep>, facilitando información que puede ser de su interés y utilidad, para usar la vía de una forma más segura, simple y directa<Keep>. Sus formas y colores varían dependiendo de su fin: si son colocadas en carreteras importantes o de gran velocidad son de mayor tamaño, fondo verde y leyenda blanca. En otras carreteras no principales son de fondo blanco, leyenda y borde negro, exceptuando las de servicio y turismo que tienen fondo y letra azul con ribete color blanco. Áreas silvestres y parques nacionales se presentan con fondo café. En caso de presentar una barra inclinada color rojo, implica una prohibición.</Keep>
 
@@ -282,6 +282,8 @@ Estas señales horizontales son algo más que líneas pintadas en el pavimento, 
 
 <Keep>Se conocen como "reductores de velocidad"</Keep> y en todos los casos, se trata con ellos de disminuir la velocidad por alguna razón que requiere su atención al entorno vial<Keep>.</Keep>
 
+<Ignore>
+
 ## Actividad de aprendizaje 5
 
 \* Respuestas al final de los capítulos.
@@ -297,6 +299,8 @@ Estas señales horizontales son algo más que líneas pintadas en el pavimento, 
 3. Me encuentra pintada en la calzada, y con mis líneas blancas o amarillas, ayudo a saber por dónde ir y cómo comportarse en la carretera. ¿Quién soy?
 4. Mi forma de triángulo, rectángulo o cuadrado y mis colores brillantes le guían y le dan seguridad en la carretera, especialmente de noche. ¿Quién soy?
 5. Estoy hecho de concreto o asfalto, soy conocido como "muerto", y obligo a disminuir la velocidad en zonas donde hay peatones y ciclistas. ¿Quién soy?
+
+</Ignore>
 
 ## Señales Luminosas
 

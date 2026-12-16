@@ -47,6 +47,8 @@ Si ignora estas recomendaciones, la seguridad de los ocupantes se reduce conside
 - <Keep>**Lesiones en caso de accidente:** Los objetos pequeños sueltos pueden golpearte y causar heridas graves durante una colisión.</Keep>
 - <Keep>**Reducción de la visibilidad:** Los objetos en la parte trasera pueden bloquear tu campo de visión hacia atrás.</Keep>
 
+<Ignore>
+
 ## Actividad de aprendizaje 12
 
 \* Respuestas al final de los capítulos.
@@ -74,3 +76,5 @@ Si ignora estas recomendaciones, la seguridad de los ocupantes se reduce conside
 | Salidas de calle de difícil visión. | |
 
 Al conocer los riesgos y tomar las medidas adecuadas, se disfruta de la experiencia de conducir de manera segura.
+
+</Ignore>

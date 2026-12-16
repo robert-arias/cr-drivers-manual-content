@@ -1,3 +1,5 @@
+<Ignore>
+
 # Palabras Clave y Ejercicio de Autoevaluación
 
 ## Palabras clave
@@ -70,3 +72,5 @@ Cada señal y advertencia en su trayecto ayudaron a Leonel a tener una experienc
 | [Imagen] | | |
 | [Imagen] | | |
 | [Imagen] | | |
+
+</Ignore>

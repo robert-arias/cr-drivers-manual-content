@@ -33,23 +33,23 @@ Tener buenas acciones en la carretera, incluso cuando estamos tensos, mejora el 
 
 <Keep>Son todas aquellas personas que se encuentran en mayor riesgo de sufrir lesiones graves o la muerte cuando están involucradas en un accidente de tránsito.</Keep> A continuación, se señalarán algunos aspectos importantes sobre ellas:
 
-### 1. Peatones
+### <Ignore>1. </Ignore>Peatones
 
 Usted es una persona vulnerable cuando circula como peatón, pues corre el riesgo de sufrir lesiones graves o incluso perder la vida si es atropellada. Esto ocurre porque el cuerpo humano no está diseñado para soportar el impacto de vehículos más pesados, como carros, motocicletas o incluso bicicletas. <Keep>Si usted es impactado por un objeto que viaja a más de 25 km/h, puede sufrir lesiones graves o permanentes. A velocidades superiores de 40 km/h, en caso de un atropello, la probabilidad de sobrevivir disminuye a menos del 90%.</Keep>
 
 <Keep>Dentro de este grupo de peatones, hay personas aún más vulnerables, como los niños, los adultos mayores, las personas con discapacidad y las mujeres embarazadas. Por eso, cuando usted conduce, debe estar especialmente alerta y tener mucho cuidado en zonas donde haya peatones, sobre todo cerca de escuelas, centros de salud, barrios y residenciales.</Keep>
 
-### 2. Ciclistas
+### <Ignore>2. </Ignore>Ciclistas
 
 <Keep>El segundo grupo más expuesto a sufrir lesiones graves en un accidente de tránsito son los ciclistas.</Keep> Al igual que los peatones, su cuerpo está completamente expuesto a los impactos que ocurren durante un choque, una caída o al chocar contra un objeto. <Keep>La posibilidad de que un ciclista sufra lesiones graves o incluso de que muera es similar a la de los peatones: a mayor velocidad, mayor es el riesgo de lesiones.</Keep>
 
-### 3. Motociclistas
+### <Ignore>3. </Ignore>Motociclistas
 
 <Keep>Aunque las bicimotos, las motocicletas, los triciclos y/o los cuadriciclos tienen muchas ventajas, también tienen características que aumentan el riesgo de accidentes y por eso sus usuarios son considerados vulnerables.</Keep> Estos vehículos ligeros tienen solo dos ruedas, pueden alcanzar altas velocidades, son pequeños y, a veces, son difíciles de ver para otros conductores. <Keep>Además, no cuentan con una estructura externa que proteja a quienes viajan en ellos.</Keep>
 
 Por estas razones, en caso de un accidente, las personas en bicimotos, motocicletas, triciclos y cuadriciclos suelen resultar más heridas. <Keep>Incluso una caída leve a baja velocidad puede causar lesiones graves.</Keep> Un choque con un automóvil, aunque sea pequeño, puede llevar a amputaciones, sino otras lesiones igualmente graves. <Keep>Y un golpe en la cabeza a más de 40 km/h, incluso con casco, puede provocar daños permanentes.</Keep>
 
-### 4. Las personas menores de edad
+### <Ignore>4. </Ignore>Las personas menores de edad
 
 <Keep>Los niños son los más vulnerables en cualquier situación y, en la carretera, tienen un mayor riesgo de sufrir lesiones en un accidente.</Keep> Esto se debe a que son más pequeños y su crecimiento no ha terminado, lo cual significa que sus huesos aún están en desarrollo. Además, su capacidad para entender los peligros en la vía es limitada, lo que los hace propensos a sufrir lesiones graves, incluso en accidentes leves.
 
@@ -62,7 +62,7 @@ Por estas razones, en caso de un accidente, las personas en bicimotos, motocicle
 
 La responsabilidad aumenta si se llevan niños como pasajeros. <Keep>La persona que conduce tiene la responsabilidad moral y legal de asegurarse de que el niño viaje de la forma más segura posible, teniendo en cuenta su tamaño, peso y edad.</Keep>
 
-### 5. Personas Adultas Mayores
+### <Ignore>5. </Ignore>Personas Adultas Mayores
 
 <Keep>Los adultos mayores son un grupo con mayor riesgo de atropello.</Keep> Con el paso del tiempo, el cuerpo humano sufre desgastes físicos y emocionales que afectan tanto las capacidades físicas como cognitivas, tanto en hombres como en mujeres. Por ejemplo, es común que la velocidad al caminar disminuya, que haya problemas de visión y de articulaciones, especialmente en las rodillas, así como una reducción en la fuerza muscular. Todo esto puede aumentar el riesgo de atropellos o lesiones graves en un accidente de tráfico.
 
@@ -70,7 +70,7 @@ En Costa Rica, la población de adultos mayores está creciendo rápidamente. <K
 
 <Keep>Es importante recordar que, incluso si el semáforo está en verde, se debe dar prioridad a los peatones adultos mayores</Keep>, ya que su velocidad para cruzar puede ser más lenta, especialmente si utilizan un bastón, andadera o alguna otra ayuda para caminar<Keep>.</Keep>
 
-### 6. Personas con Discapacidad
+### <Ignore>6. </Ignore>Personas con Discapacidad
 
 <Keep>Las personas con discapacidad pueden tener limitaciones en los sentidos, como la vista o el oído, debido a razones genéticas, enfermedades o accidentes. Otras pueden enfrentar dificultades físicas, como problemas de movilidad por lesiones en las extremidades.</Keep>
 
@@ -179,6 +179,8 @@ Al conducir, la atención es muy importante para estar listos para hacer maniobr
 
 **RECUERDE:** La seguridad de todos los usuarios de las vías depende de la responsabilidad y el respeto mutuo en la carretera.
 
+<Ignore>
+
 ## Actividad de aprendizaje 4
 
 \* Respuestas al final de los capítulos.
@@ -199,3 +201,5 @@ Al conducir, la atención es muy importante para estar listos para hacer maniobr
 10. Para evitar un accidente de tránsito, se debe ceder el \_\_\_\_\_\_\_\_\_\_ a peatones.
 11. [ícono: ciclista] y motociclistas deben evitar maniobras peligrosas, no cambiar de carril de forma \_\_\_\_\_\_\_\_\_\_.
 12. Toda persona que va a conducir es responsable de asegurarse que su [ícono: carro] está en las mejores \_\_\_\_\_\_\_\_\_\_ mecánicas y que tiene la \_\_\_\_\_\_\_\_\_\_ en regla.
+
+</Ignore>

@@ -1,3 +1,5 @@
+<Ignore>
+
 # Palabras Clave y Ejercicio de Autoevaluación
 
 ## Palabras clave
@@ -60,3 +62,5 @@
 | Revisar la presión de los neumáticos. | ( ) | 1. Reducción del consumo de combustible. |
 | Mantener una velocidad constante. | ( ) | 2. Mejorar la estabilidad del vehículo. |
 | Conducir a baja velocidad en condiciones de lluvia. | ( ) | 3. Mayor seguridad en condiciones resbaladizas. |
+
+</Ignore>

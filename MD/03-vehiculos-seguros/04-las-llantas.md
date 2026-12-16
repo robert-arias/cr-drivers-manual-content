@@ -183,6 +183,8 @@ En algún momento durante un viaje, puede que necesitemos cambiar una llanta en 
 
 ---
 
+<Ignore>
+
 ## Actividad de aprendizaje 8
 
 \* Respuestas al final de los capítulos.
@@ -221,3 +223,5 @@ En algún momento durante un viaje, puede que necesitemos cambiar una llanta en 
 10. Elección de lugar para cambiar una llanta: Usted necesita cambiar una llanta de su vehículo durante un viaje. ¿Dónde debería realizar el cambio para garantizar la seguridad?
     - ( ) **Opción A:** En un lugar plano y regular, fuera de la carretera, asegurándose de calzar el vehículo si está en una pendiente.
     - ( ) **Opción B:** En una pendiente para facilitar el acceso a las herramientas.
+
+</Ignore>

@@ -2,7 +2,7 @@
 
 <Keep>Se le dice "factores distractores" a todo aquello que nos obliga a desviar la atención de la actividad central que estamos realizando, la cual es conducir.</Keep> Existen diferentes formas de distracción que pueden generar graves consecuencias al conducir:
 
-## 1. Uso de Dispositivos Móviles (Celular)
+## <Ignore>1. </Ignore>Uso de Dispositivos Móviles (Celular)
 
 > [Imagen]
 
@@ -20,7 +20,7 @@ Para mantener la atención en la conducción, considere los siguientes consejos:
 
 <Keep>Si utiliza el celular como navegador, hágalo solo para planificar su viaje</Keep>, evitando que se convierta en un distractor<Keep>.</Keep>
 
-## 2. Manipulación de Reproductores de Música
+## <Ignore>2. </Ignore>Manipulación de Reproductores de Música
 
 <Keep>Mientras conduce, el hecho de sintonizar una emisora de radio, cambiar un CD o pasar de canción, lo pone en riesgo, ya que puede apartar la vista de la carretera y la mano del volante.</Keep> Tome en cuenta lo siguiente al escuchar música:
 
@@ -37,7 +37,7 @@ La música tiene un papel significativo en la conducción, puesto que puede func
 
 ---
 
-## 3. Otros ocupantes del vehículo
+## <Ignore>3. </Ignore>Otros ocupantes del vehículo
 
 Cuando conducimos con pasajeros, es muy importante que tengamos algunas reglas claras que nos puedan ayudar a prevenir muchas situaciones que pueden terminar en accidentes de tránsito con severas consecuencias. Hay algunas diferencias que se deben tomar en cuenta, dependiendo de las características de los ocupantes.
 

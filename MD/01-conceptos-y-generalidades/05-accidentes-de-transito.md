@@ -16,7 +16,6 @@ Además, es importante conocer los principales tipos de accidentes de tránsito:
 
 <Keep>Vehículo deja de ir sobre sus llantas, perdiendo su posición en la calzada y se voltea.</Keep>
 
-
 ### Atropello
 
 > [Imagen]
@@ -25,19 +24,19 @@ Además, es importante conocer los principales tipos de accidentes de tránsito:
 
 En cuanto a las colisiones o choques, los más comunes son:
 
-### 1. Choque de Frente
+### <Ignore>1. </Ignore>Choque de Frente
 
 <Keep>Es la invasión de carril izquierdo al realizar un adelantamiento, es la principal causa para que ocurra este choque.</Keep>
 
 > [Imagen]
 
-### 2. Colisión Trasera
+### <Ignore>2. </Ignore>Colisión Trasera
 
 <Keep>Es muy común, sucede por no guardar la distancia, por distracción del conductor o por exceso de velocidad que no permite frenar a tiempo.</Keep>
 
 > [Imagen]
 
-### 3. Colisión Lateral
+### <Ignore>3. </Ignore>Colisión Lateral
 
 <Keep>Sucede cuando un vehículo colisiona por el costado izquierdo o derecho a otro vehículo, al momento de realizar la maniobra.</Keep>
 
@@ -52,6 +51,8 @@ En cuanto a las colisiones o choques, los más comunes son:
 Esta herramienta permite a los conductores resolver la situación de forma ágil y evitar congestionamientos, especialmente en zonas urbanas o durante las horas pico.
 
 <Keep>Para **descargar el formulario DAM** y conocer las condiciones específicas para su aplicación, le recomendamos visitar el sitio web oficial del **Instituto Nacional de Seguros (INS)**.</Keep>
+
+<Ignore>
 
 ## Actividad de aprendizaje 1
 
@@ -71,3 +72,5 @@ Mientras Julián intentaba evitar un bache, perdió el control de su auto y resb
 2. Acciones que pudieron prevenir el accidente
 3. Consecuencias
 4. Medidas a tomar
+
+</Ignore>

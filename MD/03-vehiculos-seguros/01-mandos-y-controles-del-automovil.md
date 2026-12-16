@@ -6,7 +6,7 @@
 
 <Keep>El panel incluye diversos indicadores representados por símbolos luminosos, números y relojes (analógicos o digitales)</Keep> que facilitan la comprensión de lo que sucede con el vehículo<Keep>.</Keep>
 
-### 1. Colores de los Símbolos
+### <Ignore>1. </Ignore>Colores de los Símbolos
 
 Para poder reconocer lo que indica su vehículo, tome en cuenta el color de los indicadores más comunes en los vehículos:
 
@@ -24,7 +24,7 @@ Para poder reconocer lo que indica su vehículo, tome en cuenta el color de los 
 
 ---
 
-### 2. Funcionamiento del Vehículo
+### <Ignore>2. </Ignore>Funcionamiento del Vehículo
 
 Estos indicadores permiten evaluar el funcionamiento del vehículo durante su conducción, colaborando para la toma de decisiones.
 
@@ -41,7 +41,7 @@ Estos indicadores permiten evaluar el funcionamiento del vehículo durante su co
 
 <Keep>\***Alternador:** componente del sistema eléctrico de un vehículo, cuya función principal es generar energía eléctrica para recargar la batería y alimentar los sistemas eléctricos mientras el motor está en funcionamiento.</Keep>
 
-### 3. Indicadores para la Conducción en Carretera
+### <Ignore>3. </Ignore>Indicadores para la Conducción en Carretera
 
 <Keep>Son indicadores que permiten informar al conductor para adecuarse a la normativa señalada en carretera:</Keep>
 
@@ -128,6 +128,8 @@ Algunas marchas del vehículo permiten seleccionar una marcha específica para a
 
 <Keep>\***ABS:** Sistema antibloqueo que previene que las ruedas se bloqueen al frenar abruptamente.</Keep>
 
+<Ignore>
+
 ## Actividad de aprendizaje 6
 
 \* Respuestas al final de los capítulos.
@@ -195,3 +197,5 @@ Algunas marchas del vehículo permiten seleccionar una marcha específica para a
 *Al comenzar a conducir, escucha un sonido de advertencia y ve una luz en el panel de control que parece indicar un problema con los pasajeros: ¿Cuál es el indicador o el instrumento que debe revisar para asegurarse de que todos los ocupantes estén usando el cinturón de seguridad?*
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+</Ignore>

@@ -1,3 +1,5 @@
+<Ignore>
+
 # Palabras Clave y Ejercicio de Autoevaluación
 
 ## Palabras clave
@@ -118,3 +120,5 @@ En relación con el tema de las leyes, sanciones y multas, me comprometo a lo si
 ¿Cómo influyen estas leyes en su forma de conducir o de moverse por las vías públicas?
 
 ¿Qué desafíos enfrenta para cumplir con estas leyes y cómo se propone superarlos?
+
+</Ignore>

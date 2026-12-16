@@ -20,7 +20,7 @@ Nota de atención:
 
 Entre los dispositivos principales de la seguridad pasiva, tenemos:
 
-### 1. Cinturón de Seguridad
+### <Ignore>1. </Ignore>Cinturón de Seguridad
 
 Para entender la importancia del cinturón de seguridad, es fundamental saber qué sucede dentro del vehículo durante un accidente. Si usted no lleva puesto el cinturón, se moverá a la misma velocidad que el automóvil antes del impacto. Esto significa que podría ser lanzado hacia adelante contra el parabrisas, los asientos delanteros o, incluso, salir del vehículo por completo.
 
@@ -41,7 +41,7 @@ Para entender la importancia del cinturón de seguridad, es fundamental saber qu
 - <Keep>Llevarlo holgado</Keep> porque la función del cinturón es protegerle<Keep>.</Keep>
 - <Keep>Inclinar demasiado el respaldo del asiento hacia atrás, porque frente a un impacto podría deslizarse por debajo del cinturón.</Keep>
 
-### 2. El Airbag (Bolsa de Aire)
+### <Ignore>2. </Ignore>El Airbag (Bolsa de Aire)
 
 Las siguientes preguntas pueden responder muchas de sus inquietudes acerca de este importante dispositivo para su seguridad a la hora de conducir automóvil:
 
@@ -65,13 +65,13 @@ Las siguientes preguntas pueden responder muchas de sus inquietudes acerca de es
 
 <Keep>Para que el airbag funcione correctamente, las personas deben sentarse de manera adecuada en el asiento.</Keep> <Keep>No deben sentarse de forma incorrecta, como con los pies en el tablero o recostados</Keep>, ya que esto puede causar lesiones graves y afectar el funcionamiento del airbag<Keep>.</Keep>
 
-### 3. Apoyacabezas
+### <Ignore>3. </Ignore>Apoyacabezas
 
 <Keep>El apoyacabezas es un elemento de seguridad pasivo</Keep> que se encuentra colocado encima del respaldar del asiento, <Keep>cuya función es brindar soporte y protección al cuello y a la cabeza de los ocupantes del vehículo en caso de un impacto o frenazo brusco, ayudando a prevenir lesiones cervicales como el latigazo cervical.</Keep>
 
 <Keep>Es importante que el apoyacabezas esté bien posicionado para cumplir con su función, es decir, que la parte superior de este debe estar a la altura de la nuca del ocupante y no de sus hombros</Keep>, para que en caso de accidente pueda retener la cabeza y evitar lesiones graves<Keep>.</Keep> Puede explorar más sobre este tema en el capítulo 4 de este manual.
 
-### 4. Sistemas de Retención Infantil (SRI)
+### <Ignore>4. </Ignore>Sistemas de Retención Infantil (SRI)
 
 <Keep>El lugar más seguro para los niños menores de 13 años es el asiento trasero, sentados en un sistema de retención infantil.</Keep> Estos son dispositivos que cumplen la función de proteger la seguridad de los menores de edad, en cualquier tipo de viaje que se realice e independientemente de la distancia que se recorra.
 
@@ -177,7 +177,7 @@ Existen diferentes tipos de SRI, los cuales se estudiarán a continuación:
 
 <Keep>Cuando compre un SRI, asegúrese de que esté homologado, es decir, que cumpla con las normas de seguridad. Los SRI pueden estar certificados bajo dos normas europeas reconocidas: la ECE R44/04 y la ECE R129.</Keep> Verifique siempre la etiqueta y el manual del dispositivo para confirmar que cumple con estas certificaciones.
 
-### 5. Chasis y Carrocería
+### <Ignore>5. </Ignore>Chasis y Carrocería
 
 > [Imagen]
 
@@ -187,6 +187,6 @@ Estos materiales también hacen que los carros sean más livianos, lo cual es im
 
 <Keep>Si el impacto es muy grande, la carrocería por sí sola no es suficiente. En ese momento, entra en acción el chasis o la estructura del carro.</Keep> Los ocupantes están protegidos dentro de una "jaula", diseñada para soportar grandes impactos sin deformarse o para deformarse de manera controlada. En esta parte del vehículo, se utilizan materiales mucho más duros y resistentes que en el exterior.
 
-### 6. Los Cristales (Parabrisas y Vidrios Laterales)
+### <Ignore>6. </Ignore>Los Cristales (Parabrisas y Vidrios Laterales)
 
 <Keep>Todos los vehículos tienen vidrios de seguridad, los cuales son mucho más resistentes que los vidrios normales.</Keep> <Keep>En caso de un accidente o de un golpe fuerte, estos vidrios se rompen en miles de pequeños fragmentos, lo que evita que se produzcan astillas</Keep> y así protege a las personas dentro del carro de posibles cortaduras u otras lesiones<Keep>.</Keep>

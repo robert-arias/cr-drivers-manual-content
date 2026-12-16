@@ -46,6 +46,11 @@ Cada capítulo empieza con `00-introduccion-y-objetivos.md` (introducción, obje
 esquema de contenidos del capítulo) y termina con `…-palabras-clave-y-autoevaluacion.md`
 (glosario del capítulo y su ejercicio de autoevaluación).
 
+`preguntas/` tiene las preguntas de práctica: un archivo `<carpeta-del-capítulo>.json` por
+capítulo, en el formato que usa `car-theory-fe`. El campo `src` de cada pregunta es el título
+de la sección de donde sale la respuesta, tal como lo muestra el sitio (sin lo marcado con
+`<Ignore>`).
+
 ## Convenciones
 
 - `> [Imagen]` marca una fotografía, señal, diagrama o infografía. Si la imagen lleva texto,
@@ -56,6 +61,19 @@ esquema de contenidos del capítulo) y termina con `…-palabras-clave-y-autoeva
   viñetas, se separan con `<br>`.
 - Las **actividades de aprendizaje** y los **ejercicios de autoevaluación** se transcriben
   sin responder: los paréntesis `( )` y las líneas `____` quedan vacíos, como en el libro.
+
+### Etiquetas para el sitio
+
+El texto del libro queda intacto; estas etiquetas solo indican a `car-theory-fe` qué hacer con
+él al importarlo (`npm run content:import` en ese repositorio).
+
+- `<Keep>…</Keep>` marca lo esencial: es lo que queda visible en el modo **Resumen**.
+  Va dentro de un párrafo o de una viñeta, nunca alrededor de varios bloques.
+- `<Ignore>…</Ignore>` marca lo que no se publica en el sitio. En línea, por ejemplo la
+  numeración de un título: `## <Ignore>4. </Ignore>Intersecciones`. Como bloque, con
+  `<Ignore>` y `</Ignore>` cada una en su propia línea, rodeadas de líneas en blanco: así van
+  las actividades de aprendizaje y el archivo final de palabras clave y autoevaluación de
+  cada capítulo. Una etiqueta sin pareja hace fallar la importación.
 
 ## Limitaciones (importante)
 

@@ -122,7 +122,7 @@ Durante fines de semana y días festivos, algunas rutas externas que conectan co
 
 Estar en medio de un denso tráfico vehicular puede ser estresante y mentalmente agotador, en especial al final de la jornada laboral o cuando se tiene prisa por llegar a un destino.
 
-### 1. Consejos para Mantener una Actitud Positiva al Conducir en Congestión Vial
+### <Ignore>1. </Ignore>Consejos para Mantener una Actitud Positiva al Conducir en Congestión Vial
 
 <Keep>**Evite:**</Keep>
 
@@ -130,7 +130,7 @@ Estar en medio de un denso tráfico vehicular puede ser estresante y mentalmente
 - <Keep>Acelerar de manera agresiva o frenar bruscamente</Keep>, pues esto aumenta el riesgo de colisiones y el gasto de combustible, además de contaminar el medio ambiente<Keep>.</Keep>
 - <Keep>Realizar maniobras bruscas o cambios constantes de carril</Keep>, puesto que esto solo incrementa el caos vial y la frustración<Keep>.</Keep>
 
-### 2. Pautas para una Conducción Segura e Inteligente en Vías Congestionadas
+### <Ignore>2. </Ignore>Pautas para una Conducción Segura e Inteligente en Vías Congestionadas
 
 #### Recomendaciones para circular en PRESAS
 
@@ -143,7 +143,7 @@ Estar en medio de un denso tráfico vehicular puede ser estresante y mentalmente
 - <Keep>Evite acelerar innecesariamente.</Keep>
 - <Keep>Reduzca el frenado brusco y avance utilizando la fuerza del motor en la marcha más baja (en primera).</Keep>
 
-### 3. Evite la Obstrucción de Intersecciones
+### <Ignore>3. </Ignore>Evite la Obstrucción de Intersecciones
 
 <Keep>Preste atención a los tiempos de los semáforos para calcular si puede avanzar sin quedarse atascado.</Keep>
 
@@ -176,7 +176,7 @@ Estar en medio de un denso tráfico vehicular puede ser estresante y mentalmente
 
 A continuación, se estudiarán con más detalle cada uno de esos aspectos:
 
-### 1. La velocidad de circulación
+### <Ignore>1. </Ignore>La velocidad de circulación
 
 <Keep>Para establecer la distancia segura, se debe tomar en cuenta siempre la regla de los 3 segundos:</Keep>
 
@@ -196,7 +196,7 @@ A continuación, se estudiarán con más detalle cada uno de esos aspectos:
 
 <Keep>Se debe saber siempre que en cuanto mayor sea la velocidad de circulación, mayor debe ser la distancia de seguridad.</Keep>
 
-### 2. La adherencia de los neumáticos con la calzada
+### <Ignore>2. </Ignore>La adherencia de los neumáticos con la calzada
 
 ---
 

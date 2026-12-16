@@ -1,3 +1,5 @@
+<Ignore>
+
 # Palabras Clave y Ejercicio de Autoevaluación
 
 ## Palabras clave
@@ -90,3 +92,5 @@
 | No intervenir ni manipular a la víctima. | ( ) | 1. Si se puede llegar a un acuerdo sin intervención de las autoridades. |
 | Tomar fotografías de la escena del accidente. | ( ) | 2. Para documentar los daños materiales. |
 | Mantener la calma y dialogar con la otra persona involucrada. | ( ) | 3. Si no tenemos entrenamiento en primeros auxilios. |
+
+</Ignore>

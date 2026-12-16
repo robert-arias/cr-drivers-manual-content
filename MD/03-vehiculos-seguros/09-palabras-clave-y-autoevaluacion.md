@@ -1,3 +1,5 @@
+<Ignore>
+
 # Palabras Clave y Ejercicio de Autoevaluación
 
 ## Palabras clave
@@ -139,3 +141,5 @@ Tipo de mantenimiento:
 **17.** La transmisión CVT proporciona cambios de marcha definidos y secuenciales en comparación con una transmisión automática tradicional.
 
 ( ) Verdadero. ( ) Falso.
+
+</Ignore>

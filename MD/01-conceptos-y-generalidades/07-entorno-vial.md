@@ -118,6 +118,8 @@ Conocer las partes del entorno vial le ayudará a ubicarse en la vía al transit
 
 Esta información sobre los tipos de vías y sus características permite que usted al conducir pueda identificar la clase de vía utilizada y cuáles son las mejores formas de transitar sobre ella.
 
+<Ignore>
+
 ## Actividad de aprendizaje 2
 
 \* Respuestas al final de los capítulos.
@@ -133,3 +135,5 @@ Esta información sobre los tipos de vías y sus características permite que us
 | 3 [Imagen] | ( ) Carretera primaria. |
 | 4 [Imagen] | ( ) Calle local. |
 | 5 [Imagen] | ( ) Carretera secundaria. |
+
+</Ignore>
