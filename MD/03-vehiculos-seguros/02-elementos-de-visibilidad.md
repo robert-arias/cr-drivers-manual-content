@@ -90,9 +90,9 @@ A continuación, encontrará una serie de preguntas y respuestas clave sobre los
 
 <Keep>Los puntos ciegos pueden encontrarse en distintas áreas, como las siguientes:</Keep>
 
-- <Keep>a. Parte delantera en vehículos altos y con capó.</Keep>
-- <Keep>b. Laterales, fuera del campo de visión de los espejos retrovisores.</Keep>
-- <Keep>c. Parte trasera del vehículo, especialmente en áreas no cubiertas por el espejo retrovisor.</Keep>
+- <Keep><Ignore>a. </Ignore>Parte delantera en vehículos altos y con capó.</Keep>
+- <Keep><Ignore>b. </Ignore>Laterales, fuera del campo de visión de los espejos retrovisores.</Keep>
+- <Keep><Ignore>c. </Ignore>Parte trasera del vehículo, especialmente en áreas no cubiertas por el espejo retrovisor.</Keep>
 
 > [Imagen]
 
@@ -100,10 +100,10 @@ A continuación, encontrará una serie de preguntas y respuestas clave sobre los
 
 <Keep>Los puntos ciegos se pueden reducir con las siguientes acciones:</Keep>
 
-- <Keep>a. Colocar espejos adicionales en la parte frontal o en la ventana trasera.</Keep>
-- <Keep>b. Usar cámaras para visualizar áreas no visibles.</Keep>
-- <Keep>c. Observar de manera directa por las ventanas laterales antes de maniobrar.</Keep>
-- <Keep>d. Colocar espejos (ojo de pescado) para una visión panorámica.</Keep>
+- <Keep><Ignore>a. </Ignore>Colocar espejos adicionales en la parte frontal o en la ventana trasera.</Keep>
+- <Keep><Ignore>b. </Ignore>Usar cámaras para visualizar áreas no visibles.</Keep>
+- <Keep><Ignore>c. </Ignore>Observar de manera directa por las ventanas laterales antes de maniobrar.</Keep>
+- <Keep><Ignore>d. </Ignore>Colocar espejos (ojo de pescado) para una visión panorámica.</Keep>
 
 > [Imagen]
 

@@ -273,9 +273,9 @@ Según las condiciones de la vía, o del entorno vial, las circunstancias pueden
 
 > [Imagen]
 
-- <Keep>**a. A nivel:** Están al mismo nivel en las carreteras y pueden tener señales o semáforos.</Keep>
-- <Keep>**b. Elevadas:** En estas, un camino pasa por encima o debajo de otro.</Keep>
-- <Keep>**c. Con rotondas:** Son lugares donde el tránsito circula en un círculo alrededor de un área central.</Keep>
+- <Keep>**<Ignore>a. </Ignore>A nivel:** Están al mismo nivel en las carreteras y pueden tener señales o semáforos.</Keep>
+- <Keep>**<Ignore>b. </Ignore>Elevadas:** En estas, un camino pasa por encima o debajo de otro.</Keep>
+- <Keep>**<Ignore>c. </Ignore>Con rotondas:** Son lugares donde el tránsito circula en un círculo alrededor de un área central.</Keep>
 
 ### Circulación en intersecciones: zona de conflicto
 

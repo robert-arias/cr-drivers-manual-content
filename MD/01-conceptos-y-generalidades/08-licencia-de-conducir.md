@@ -23,14 +23,14 @@ Antes de conducir cualquier tipo de vehículo, es necesario conocer los requisit
 
 <Keep>El permiso temporal de aprendizaje se otorga a aquellas personas aspirantes a conducir, quienes necesitan practicar de manera segura la conducción de un vehículo. Para obtener este permiso, con una vigencia de tres meses, se deben cumplir los siguientes requisitos:</Keep>
 
-- <Keep>a. Saber leer y escribir</Keep> (hay cursos especiales con apoyos educativos)<Keep>.</Keep>
-- <Keep>b. Aprobar el Curso Básico de Educación Vial.</Keep>
-- <Keep>c. Suscribir una póliza de seguro con cobertura de responsabilidad civil.</Keep>
-- <Keep>d. No tener multas y sanciones por infracciones a la ley de tránsito vigente (infracciones indicadas en el artículo 143 de la Ley de tránsito y 254 bis del código penal).</Keep>
-- <Keep>e. Mientras usa el permiso temporal debe manejar acompañado por una persona que posea una licencia de conductor del mismo tipo o superior a la que aspira, la cual deberá encontrarse vigente y haberse obtenido al menos con cinco años de antelación.</Keep>
-- <Keep>f. Ser mayor de dieciocho años, excepto lo dispuesto para la licencia A-1.</Keep>
-- <Keep>g. Presentar un dictamen médico general.</Keep>
-- <Keep>h. Cumplir con los requerimientos mínimos de la licencia que se trate.</Keep>
+- <Keep><Ignore>a. </Ignore>Saber leer y escribir</Keep> (hay cursos especiales con apoyos educativos)<Keep>.</Keep>
+- <Keep><Ignore>b. </Ignore>Aprobar el Curso Básico de Educación Vial.</Keep>
+- <Keep><Ignore>c. </Ignore>Suscribir una póliza de seguro con cobertura de responsabilidad civil.</Keep>
+- <Keep><Ignore>d. </Ignore>No tener multas y sanciones por infracciones a la ley de tránsito vigente (infracciones indicadas en el artículo 143 de la Ley de tránsito y 254 bis del código penal).</Keep>
+- <Keep><Ignore>e. </Ignore>Mientras usa el permiso temporal debe manejar acompañado por una persona que posea una licencia de conductor del mismo tipo o superior a la que aspira, la cual deberá encontrarse vigente y haberse obtenido al menos con cinco años de antelación.</Keep>
+- <Keep><Ignore>f. </Ignore>Ser mayor de dieciocho años, excepto lo dispuesto para la licencia A-1.</Keep>
+- <Keep><Ignore>g. </Ignore>Presentar un dictamen médico general.</Keep>
+- <Keep><Ignore>h. </Ignore>Cumplir con los requerimientos mínimos de la licencia que se trate.</Keep>
 
 ---
 
@@ -197,9 +197,9 @@ El Estado emite una licencia, la cual es un permiso que faculta a una persona a 
 
 <Keep>Este proceso de acumulación se establecerá de acuerdo con el rango de vigencia de la licencia</Keep>, según las disposiciones establecidas en la ley de tránsito vigente<Keep>:</Keep>
 
-- <Keep>a. Una licencia se expide por seis años, el conductor tendrá un máximo a acumular de doce puntos durante este periodo.</Keep>
-- <Keep>b. Si la licencia se expide por cuatro años, tendrá un máximo a acumular de ocho puntos durante este período.</Keep>
-- <Keep>c. Si la vigencia es de tres años, el conductor tendrá un máximo a acumular de seis puntos durante este período.</Keep>
+- <Keep><Ignore>a. </Ignore>Una licencia se expide por seis años, el conductor tendrá un máximo a acumular de doce puntos durante este periodo.</Keep>
+- <Keep><Ignore>b. </Ignore>Si la licencia se expide por cuatro años, tendrá un máximo a acumular de ocho puntos durante este período.</Keep>
+- <Keep><Ignore>c. </Ignore>Si la vigencia es de tres años, el conductor tendrá un máximo a acumular de seis puntos durante este período.</Keep>
 
 ---
 
@@ -215,9 +215,9 @@ El Estado emite una licencia, la cual es un permiso que faculta a una persona a 
 
 <Keep>Si el conductor acumula por segunda vez la totalidad de los puntos, no podrá conducir durante veinticuatro meses, contados desde la firmeza de la sanción. Una vez que haya transcurrido el plazo de suspensión</Keep> o el cumplimiento de las horas de trabajo comunitario en una entidad pública o de bien social; <Keep>podrá cumplir con alguno de los requisitos establecidos por la ley de tránsito vigente para poder reacreditarse como conductor, entre estos requisitos están:</Keep>
 
-- <Keep>a. Un curso de sensibilización y reeducación vial.</Keep>
-- <Keep>b. Un programa de tratamiento de adicciones para el control de consumo de alcohol, sustancias estupefacientes, psicotrópicas o drogas enervantes, si procede.</Keep>
-- <Keep>c. Un programa para el control de conductas violentas y tratamiento psicológico, si procede.</Keep>
+- <Keep><Ignore>a. </Ignore>Un curso de sensibilización y reeducación vial.</Keep>
+- <Keep><Ignore>b. </Ignore>Un programa de tratamiento de adicciones para el control de consumo de alcohol, sustancias estupefacientes, psicotrópicas o drogas enervantes, si procede.</Keep>
+- <Keep><Ignore>c. </Ignore>Un programa para el control de conductas violentas y tratamiento psicológico, si procede.</Keep>
 
 <Keep>Importante tener claro que no es la licencia la que se suspende, sino que se inhabilita al conductor que comete la infracción; es decir, un conductor puede poseer varios tipos de licencias y cometer la infracción con una de ellas, en ese momento la persona queda suspendida de manejar cualquier vehículo.</Keep>
 
@@ -279,26 +279,26 @@ Nota de atención para la conducción segura:
 
 ## Documentos Necesarios para Circular
 
-<Keep>Además de la licencia de conducir, la cual debe estar vigente y sin infracciones ni suspensiones, el vehículo por conducir debe estar vigente con una serie de documentos que son requisito legal. Estos, garantizan que el vehículo cumple con las condiciones mínimas de seguridad para circular por las vías</Keep>, disminuyendo el riesgo por fallos mecánicos que pudieran ocasionar siniestros viales con daños materiales y/o lesiones en las personas<Keep>.</Keep>
+<Keep>Además de la licencia de conducir, la cual debe estar vigente y sin infracciones ni suspensiones, el vehículo por conducir debe estar vigente con una serie de documentos que son requisito legal.</Keep> Estos, garantizan que el vehículo cumple con las condiciones mínimas de seguridad para circular por las vías, disminuyendo el riesgo por fallos mecánicos que pudieran ocasionar siniestros viales con daños materiales y/o lesiones en las personas.
 
 Los documentos requeridos son los siguientes:
 
-- <Keep>**Título de propiedad físico o digital:** La propiedad de los vehículos se comprueba mediante su inscripción en el Registro Nacional. El Registro otorgará al propietario: el correspondiente título de propiedad, las placas de matrícula y el dispositivo de identificación.</Keep>
+- <Keep>**Título de propiedad físico o digital:**</Keep> La propiedad de los vehículos se comprueba mediante su inscripción en el Registro Nacional. El Registro otorgará al propietario: el correspondiente título de propiedad, las placas de matrícula y el dispositivo de identificación.
 
-> [Imagen]
+  > [Imagen]
 
-<Keep>Dicho documento deberá contener lo siguiente:</Keep>
+  Dicho documento deberá contener lo siguiente:
 
-- <Keep>a. El nombre y el número de identificación del propietario.</Keep>
-- <Keep>b. La marca, el año, el modelo, la carrocería, el número de motor, el número de matrícula, el número de serie, el número de VIN, el chasis o la serie del vehículo, y el color del vehículo, además del número de personas que pueden viajar.</Keep>
+  - <Keep><Ignore>a. </Ignore>El nombre y el número de identificación del propietario.</Keep>
+  - <Keep><Ignore>b. </Ignore>La marca, el año, el modelo, la carrocería, el número de motor, el número de matrícula, el número de serie, el número de VIN, el chasis o la serie del vehículo, y el color del vehículo, además del número de personas que pueden viajar.</Keep>
 
-- <Keep>**Inspección Técnica Vehicular (IVE):** La IVE comprende la verificación mecánica, eléctrica, electrónica en los sistemas del vehículo, registral, de sus emisiones contaminantes y lo relativo a los dispositivos de seguridad activa y pasiva</Keep>, según lo establecido en la Ley de Tránsito por Vías Públicas Terrestres y sus reformas<Keep>.</Keep>
+- <Keep>**Inspección Técnica Vehicular (IVE):**</Keep> La IVE comprende la verificación mecánica, eléctrica, electrónica en los sistemas del vehículo, registral, de sus emisiones contaminantes y lo relativo a los dispositivos de seguridad activa y pasiva, según lo establecido en la Ley de Tránsito por Vías Públicas Terrestres y sus reformas.
 
-> [Imagen]
+  > [Imagen]
 
-- <Keep>**Marchamo y derecho de circulación:** El marchamo es un pago obligatorio de un seguro para vehículos, el cual se cancela una vez al año al Instituto Nacional de Seguros (INS). Es un requisito indispensable para que todo conductor pueda transitar. El derecho de circulación es el derecho que se obtiene luego de pagar los rubros fijados por ley para la circulación de vehículos, durante un período de un año.</Keep>
+- <Keep>**Marchamo y derecho de circulación:** El marchamo es un pago obligatorio de un seguro para vehículos, el cual se cancela una vez al año al Instituto Nacional de Seguros (INS).</Keep> Es un requisito indispensable para que todo conductor pueda transitar. <Keep>El derecho de circulación es el derecho que se obtiene luego de pagar los rubros fijados por ley para la circulación de vehículos, durante un período de un año.</Keep>
 
-> [Imagen]
+  > [Imagen]
 
 Otros requisitos legales tienen que ver con la posibilidad de identificar cada vehículo de manera segura, reconociendo su carácter único. A continuación, se indican los identificadores que todo vehículo debe tener y que se puedan verificar.
 
@@ -332,10 +332,10 @@ En cuanto a los distintivos que deben tener los vehículos son los siguientes:
 
 Hay reglas y normas establecidas en la ley de tránsito que indican:
 
-- <Keep>a. Está prohibido poner la placa metálica en otro lugar que no sea el diseñado para este fin.</Keep>
-- <Keep>b. Las placas deben estar en posición horizontal con su identificación hacia afuera y visible para poder leer sus caracteres.</Keep>
-- <Keep>c. Está prohibido poner sobre la placa cualquier tipo de pantalla (aunque sea transparente), obstrucción o elemento que dificulte la plena identificación de la placa, por simple vista o por dispositivos electrónicos de vigilancia en carretera.</Keep>
-- <Keep>d. Está prohibido tener dispositivos modulares que permitan cambiar de posición las placas.</Keep>
+- <Keep><Ignore>a. </Ignore>Está prohibido poner la placa metálica en otro lugar que no sea el diseñado para este fin.</Keep>
+- <Keep><Ignore>b. </Ignore>Las placas deben estar en posición horizontal con su identificación hacia afuera y visible para poder leer sus caracteres.</Keep>
+- <Keep><Ignore>c. </Ignore>Está prohibido poner sobre la placa cualquier tipo de pantalla (aunque sea transparente), obstrucción o elemento que dificulte la plena identificación de la placa, por simple vista o por dispositivos electrónicos de vigilancia en carretera.</Keep>
+- <Keep><Ignore>d. </Ignore>Está prohibido tener dispositivos modulares que permitan cambiar de posición las placas.</Keep>
 
 <Keep>El incumplimiento de dichas normas conlleva la aplicación de multas.</Keep>
 
