@@ -10,7 +10,7 @@ name: Notify the site
 on:
   push:
     branches: [main]
-    paths: ['MD/**']
+    paths: ['MD/**', 'questions/**', 'README.md']
   workflow_dispatch:
 
 permissions: {}

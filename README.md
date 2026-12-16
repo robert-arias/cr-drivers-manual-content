@@ -4,8 +4,8 @@ Transcripción a Markdown del **Manual para aspirante a conductor de automóvil*
 (MOPT · Consejo de Seguridad Vial – COSEVI · Dirección General de Educación Vial, 1.ª edición,
 2026 · ISBN 978-9977-61-062-7), para estudiar el examen teórico.
 
-Idioma: **español**. Fuente: `Manual carro cosevi.pdf` (324 páginas fotografiadas, sin texto
-seleccionable).
+Idioma: **español**. Fuente: un PDF de 324 páginas fotografiadas, sin texto seleccionable (no
+incluido en el repositorio).
 
 ## Cómo se generó
 
@@ -23,30 +23,31 @@ seleccionable).
      repetido por páginas escaneadas más de una vez.
 
    Los preliminares y el capítulo 01 hasta `04-factores-de-riesgo.md` se revisaron a mano;
-   el resto, de `01-conceptos-y-generalidades/05-accidentes-de-transito.md` en adelante, con
+   el resto, de `MD/01-conceptos-y-generalidades/05-accidentes-de-transito.md` en adelante, con
    ayuda de un modelo de lenguaje que leyó las páginas del escaneo.
 
 ## Estructura
 
-Una **carpeta por capítulo**; dentro, un **archivo `.md` por sección**, numerado (`00-`,
-`01-`, …) en el orden de lectura del libro. Cada archivo empieza con un título `#`, y los
-apartados y sub-apartados del libro aparecen como `##` / `###`.
+El texto del libro está en `MD/`: una **carpeta por capítulo**; dentro, un **archivo `.md`
+por sección**, numerado (`00-`, `01-`, …) en el orden de lectura del libro. Cada archivo
+empieza con un título `#`, y los apartados y sub-apartados del libro aparecen como `##` /
+`###`.
 
 | Carpeta | Capítulo | Páginas del libro |
 |---|---|---|
-| `00-preliminares/` | Presentación e Introducción | — |
-| `01-conceptos-y-generalidades/` | 01 · Conceptos y Generalidades para una Conducción Segura | hasta 83 |
-| `02-senalamiento-vial/` | 02 · Señalamiento Vial | 85–108 |
-| `03-vehiculos-seguros/` | 03 · Vehículos Seguros: Características y Elementos de Seguridad del Vehículo | 109–165 |
-| `04-conduccion-y-maniobras/` | 04 · Conducción y Maniobras Seguras en Carretera | 167–248 |
-| `05-seguridad-vial-y-factores-de-riesgo/` | 05 · Seguridad Vial, Factores de Riesgo y Prevención de Accidentes de Tránsito | 249–294 |
-| `06-normas-y-consecuencias/` | 06 · Normas y Consecuencias en la Ley de Tránsito: Seguridad y Regulaciones | 295–317 |
+| `MD/00-preliminares/` | Presentación e Introducción | — |
+| `MD/01-conceptos-y-generalidades/` | 01 · Conceptos y Generalidades para una Conducción Segura | hasta 83 |
+| `MD/02-senalamiento-vial/` | 02 · Señalamiento Vial | 85–108 |
+| `MD/03-vehiculos-seguros/` | 03 · Vehículos Seguros: Características y Elementos de Seguridad del Vehículo | 109–165 |
+| `MD/04-conduccion-y-maniobras/` | 04 · Conducción y Maniobras Seguras en Carretera | 167–248 |
+| `MD/05-seguridad-vial-y-factores-de-riesgo/` | 05 · Seguridad Vial, Factores de Riesgo y Prevención de Accidentes de Tránsito | 249–294 |
+| `MD/06-normas-y-consecuencias/` | 06 · Normas y Consecuencias en la Ley de Tránsito: Seguridad y Regulaciones | 295–317 |
 
 Cada capítulo empieza con `00-introduccion-y-objetivos.md` (introducción, objetivos y el
 esquema de contenidos del capítulo) y termina con `…-palabras-clave-y-autoevaluacion.md`
 (glosario del capítulo y su ejercicio de autoevaluación).
 
-`preguntas/` tiene las preguntas de práctica: un archivo `<carpeta-del-capítulo>.json` por
+`questions/` tiene las preguntas de práctica: un archivo `<carpeta-del-capítulo>.json` por
 capítulo, en el formato que usa `cr-drivers-manual-web`. El campo `src` de cada pregunta es el título
 de la sección de donde sale la respuesta, tal como lo muestra el sitio (sin lo marcado con
 `<Ignore>`).
