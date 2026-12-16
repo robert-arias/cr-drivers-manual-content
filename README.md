@@ -45,7 +45,9 @@ empieza con un título `#`, y los apartados y sub-apartados del libro aparecen c
 
 Cada capítulo empieza con `00-introduccion-y-objetivos.md` (introducción, objetivos y el
 esquema de contenidos del capítulo) y termina con `…-palabras-clave-y-autoevaluacion.md`
-(glosario del capítulo y su ejercicio de autoevaluación).
+(glosario del capítulo y su ejercicio de autoevaluación). El sitio no publica la introducción
+como sección: solo toma de ella la primera oración de `## Introducción` para describir el
+capítulo.
 
 `questions/` tiene las preguntas de práctica: un archivo `<carpeta-del-capítulo>.json` por
 capítulo, en el formato que usa `cr-drivers-manual-web`. El campo `src` de cada pregunta es el título

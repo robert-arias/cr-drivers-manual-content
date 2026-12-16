@@ -2,35 +2,6 @@
   "chapter": "06-normas-y-consecuencias",
   "questions": [
     {
-      "id": "06-001",
-      "q": "Según el manual, ¿qué dos leyes complementan a la Ley de Tránsito por Vías Públicas Terrestres y Seguridad Vial en el marco legal de la movilidad?",
-      "options": [
-        {
-          "id": "a",
-          "text": "La Ley de Movilidad Peatonal y la Ley 7600"
-        },
-        {
-          "id": "b",
-          "text": "La Ley de Movilidad y Seguridad Ciclista y la Ley de Movilidad Peatonal"
-        },
-        {
-          "id": "c",
-          "text": "La Ley de Movilidad y Seguridad Ciclista y el Código Penal"
-        },
-        {
-          "id": "d",
-          "text": "La Ley de Movilidad Peatonal y la Ley de Transporte Público"
-        }
-      ],
-      "answer": "b",
-      "why": "El manual indica que la Ley de Tránsito, \"junto con otras normativas complementarias como la Ley de Movilidad y Seguridad Ciclista y la Ley de Movilidad Peatonal\", forma el marco legal.",
-      "src": "Introducción y Objetivos",
-      "d": 1,
-      "tags": [
-        "leyes"
-      ]
-    },
-    {
       "id": "06-002",
       "q": "¿Por qué se crearon leyes complementarias a la Ley de Tránsito por Vías Públicas Terrestres y Seguridad Vial, según el manual?",
       "options": [

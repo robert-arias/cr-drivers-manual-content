@@ -2,35 +2,6 @@
   "chapter": "03-vehiculos-seguros",
   "questions": [
     {
-      "id": "03-001",
-      "q": "Según el manual, ¿qué aminora los imprevistos para una persona que conduce de forma segura?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Conducir siempre a baja velocidad"
-        },
-        {
-          "id": "b",
-          "text": "El mantenimiento preventivo del vehículo"
-        },
-        {
-          "id": "c",
-          "text": "Cambiar de vehículo cada pocos años"
-        },
-        {
-          "id": "d",
-          "text": "Llevar siempre una llanta de repuesto nueva"
-        }
-      ],
-      "answer": "b",
-      "why": "La introducción indica que quien conduce de forma segura conoce su vehículo, «pues es consciente de que el mantenimiento preventivo aminora imprevistos».",
-      "src": "Introducción y Objetivos",
-      "d": 1,
-      "tags": [
-        "mantenimiento"
-      ]
-    },
-    {
       "id": "03-002",
       "q": "En el panel de instrumentos, ¿qué indica un símbolo luminoso de color rojo?",
       "options": [

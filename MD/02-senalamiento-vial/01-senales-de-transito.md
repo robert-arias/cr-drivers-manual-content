@@ -20,108 +20,17 @@ Estas señales son muchas, por ello se agrupan según sus funciones particulares
 
 > [Imagen]
 
-- <Keep>ALTO</Keep>
-- <Keep>CEDA EL PASO</Keep>
-- <Keep>60 KPH — VELOCIDAD MAXIMA</Keep>
-- <Keep>PARADA DE AUTOBUSES</Keep>
-- <Keep>PARADA DE TAXIS</Keep>
-- <Keep>CAMIONES VIA DERECHA</Keep>
-- <Keep>ESTACIONAMIENTO UNA HORA 6AM - 6PM</Keep>
-- <Keep>SE PERMITE VIRAR EN U</Keep>
-- <Keep>PEATONES POR LA IZQUIERDA</Keep>
-- <Keep>NO HAY PASO</Keep>
-- <Keep>10 TONS — PESO MAXIMO POR VEHICULO</Keep>
-- <Keep>MANTENGA SU DERECHA</Keep>
-- <Keep>FIN DE VELOCIDAD RESTRINGIDA</Keep>
-- <Keep>USE CINTURON DE SEGURIDAD</Keep>
-- <Keep>NO BOTAR BASURA</Keep>
-- <Keep>NO CICLISTAS</Keep>
-- <Keep>3m — ALTURA MAXIMA</Keep>
-- <Keep>1.8 m — ANCHO MAXIMA</Keep>
-- <Keep>NO ADELANTAR</Keep>
-- <Keep>NO VIRAR EN U</Keep>
-- <Keep>NO VIRAR A LA IZQUIERDA</Keep>
-- <Keep>NO ESTACIONAR</Keep>
-- <Keep>SILENCIO</Keep>
-- <Keep>NO VIRAR A LA [texto cortado en el escaneo]</Keep>
-- <Keep>UNA VIA (flecha a la izquierda)</Keep>
-- <Keep>UNA VIA (flecha a la derecha)</Keep>
-- <Keep>25 KPH</Keep>
-- <Keep>PROHIBIDO ESTACIONAR Y DETENERSE</Keep>
-- <Keep>SIGA CON PRECAUCION</Keep>
-- <Keep>DOBLE VIA ADELANTE</Keep>
-- <Keep>CEDA A CICLISTAS</Keep>
-
 ### <Ignore>2. </Ignore>Señales de Prevención
 
 <Keep>Advierten al usuario la existencia de un real o potencial peligro u obstáculo. En su mayoría de forma cuadrada, fondo amarillo y leyenda o símbolo negro. Sin embargo, si se refieren a peligros por obras en la vía, el color del fondo es naranja y su colocación es temporal.</Keep>
 
 > [Imagen]
 
-- <Keep>INTERSECCIÓN ADELANTE</Keep>
-- <Keep>DERRUMBES EN LA VIA</Keep>
-- <Keep>CALLE SIN SALIDA</Keep>
-- <Keep>DESPACIO</Keep>
-- <Keep>CURVA ADELANTE</Keep>
-- <Keep>SALIDA DE CAMIONES</Keep>
-- <Keep>CARRETERA EN CONSTRUCCION ADELANTE</Keep>
-- <Keep>ASFALTO FRESCO</Keep>
-- <Keep>VIA IZQUIERDA CERRADA ADELANTE</Keep>
-- <Keep>VIA DERECHA CERRADA ADELANTE</Keep>
-- <Keep>TRABAJOS EN LA CARRETERA</Keep>
-- <Keep>CARRETERA EN CONSTRUCCION</Keep>
-- <Keep>UNA VIA ADELANTE</Keep>
-- <Keep>MAQUINARIA TRABAJANDO ADELANTE</Keep>
-- <Keep>CAMINO CERRADO ADELANTE</Keep>
-- <Keep>RUTA PROVISIONAL ADELANTE</Keep>
-- <Keep>DESVIO ADELANTE</Keep>
-- <Keep>TRABAJOS EN LA CARRETERA ADELANTE</Keep>
-- <Keep>TRABAJOS EN ESPALDON ADELANTE</Keep>
-- <Keep>INICIA TRAMO EN REPARACION A 500 m.</Keep>
-- <Keep>TERMINA TRAMO EN REPARACION</Keep>
-- <Keep>DESVIO (flecha a la izquierda)</Keep>
-- <Keep>DESVIO (flecha a la derecha)</Keep>
-- <Keep>Barricada</Keep>
-- <Keep>Panel</Keep>
-- <Keep>Barril</Keep>
-- <Keep>Cono</Keep>
-
 ### <Ignore>3. </Ignore>Señales de Información
 
 <Keep>Nos orientan o informan durante el recorrido por la vía</Keep>, facilitando información que puede ser de su interés y utilidad, para usar la vía de una forma más segura, simple y directa<Keep>. Sus formas y colores varían dependiendo de su fin: si son colocadas en carreteras importantes o de gran velocidad son de mayor tamaño, fondo verde y leyenda blanca. En otras carreteras no principales son de fondo blanco, leyenda y borde negro, exceptuando las de servicio y turismo que tienen fondo y letra azul con ribete color blanco. Áreas silvestres y parques nacionales se presentan con fondo café. En caso de presentar una barra inclinada color rojo, implica una prohibición.</Keep>
 
 > [Imagen]
-
-- <Keep>COSTA RICA</Keep>
-- <Keep>COSTA RICA — CA-1</Keep>
-- <Keep>COSTA RICA — 6</Keep>
-- <Keep>COSTA RICA — 200</Keep>
-- <Keep>COSTA RICA — 711</Keep>
-- <Keep>CANTONAL — 18</Keep>
-- <Keep>HACIA</Keep>
-- <Keep>TERMINA</Keep>
-- <Keep>TEMPORAL</Keep>
-- <Keep>AVENIDA 2</Keep>
-- <Keep>CALLE 10</Keep>
-- <Keep>RIO TEMPISQUE</Keep>
-- <Keep>GUAPILES 60 / SIQUIRRES 100 / LIMON 161</Keep>
-- <Keep>km 240 / km 365 / km 65 / km 5</Keep>
-- <Keep>ALAJUELA / SAN RAMON / PUNTARENAS</Keep>
-- <Keep>SAN ANTONIO 1 / SAN JOAQUIN 2 / AEROPUERTO 4</Keep>
-- <Keep>TRES RIOS DESPACIO 40 KPH</Keep>
-- <Keep>CURRIDABAT / TRES RIOS / CARTAGO</Keep>
-- <Keep>ARTESANIA</Keep>
-- <Keep>HOTEL</Keep>
-- <Keep>TALLER MECANICO</Keep>
-- <Keep>GASOLINERA</Keep>
-- <Keep>AEROPUERTO</Keep>
-- <Keep>LAGO</Keep>
-- <Keep>SOL Y PLAYA</Keep>
-- <Keep>CRUZ ROJA</Keep>
-- <Keep>RESTAURANTE</Keep>
-- <Keep>TELEFONO</Keep>
-- <Keep>AREA RECREATIVA</Keep>
-- <Keep>BALNEARIO</Keep>
 
 ## Señales Horizontales
 
@@ -197,11 +106,6 @@ Estas son las demarcaciones que más frecuentemente se ven sobre la vía:
 
 > [Imagen]
 
-- Mayor flujo peatonal
-- Zona de seguridad
-- Zona de paso
-- Menor flujo peatonal
-
 <Keep>Facilitan el paso de peatones en intersecciones donde existe conflicto entre vehículos y peatones.</Keep> Se pueden encontrar señalizadas de dos formas según la cantidad de peatones
 
 <Keep>**Zona de paso:** Líneas paralelas contiguas, para menor flujo peatonal.</Keep>
@@ -218,18 +122,11 @@ Estas son las demarcaciones que más frecuentemente se ven sobre la vía:
 
 > [Imagen]
 
-- <Keep>FXC</Keep>
-- <Keep>ALTO</Keep>
-- <Keep>40 KPH</Keep>
-
 <Keep>Previenen situaciones, regulan y guían el tránsito. Las encontramos de color blanco.</Keep>
 
 #### Carril central de giro izquierdo
 
 > [Imagen]
-
-- Carril de giro izquierdo
-- SOLO
 
 <Keep>Permite realizar maniobra de giro izquierdo con seguridad para facilitar la fluidez vial.</Keep>
 
@@ -238,8 +135,6 @@ Estas son las demarcaciones que más frecuentemente se ven sobre la vía:
 #### Carril exclusivo para buses
 
 > [Imagen]
-
-- <Keep>SOLO BUS</Keep>
 
 <Keep>Designado para vehículos de alta ocupación como autobuses, se demarca un rombo color blanco. Regulado por horario.</Keep>
 
@@ -258,8 +153,6 @@ Estas son las demarcaciones que más frecuentemente se ven sobre la vía:
 #### Ciclo vía
 
 > [Imagen]
-
-- SOLO
 
 <Keep>Se demarca con color blanco en forma de bicicleta.</Keep>
 

@@ -10,7 +10,8 @@ the Markdown conventions and the known gaps of the transcription. Read it first.
 
 - `MD/<NN-chapter>/<NN-section>.md`: one folder per chapter, one file per section, in the
   book's reading order. Each file starts with a `# Title`. `MD/00-preliminares/` is not
-  published.
+  published, and neither is each chapter's `00-introduccion-y-objetivos.md`: the site only
+  takes the chapter's blurb from the first sentence under its `## Introducción`.
 - `questions/<NN-chapter>.json`: the practice questions of one chapter, in the site's format.
 - `README.md`: its chapter table (`` | `MD/NN-folder/` | NN · Title | … ``) is where the site
   takes each chapter's title from, so keep that format.
